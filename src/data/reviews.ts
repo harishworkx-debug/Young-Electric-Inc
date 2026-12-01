@@ -1,5 +1,17 @@
 export const reviews = [
   {
+    name: 'Barry Lewisohn',
+    date: '4 days ago',
+    rating: 5,
+    text: 'Excellent work and very neat. Reasonable price.'
+  },
+  {
+    name: 'Alan Modest',
+    date: 'a month ago',
+    rating: 5,
+    text: 'Jake did a great job. I have recommended him to several people in my community. He is neat, knows his “stuff” and is reasonable. I would never hesitate to refer him.'
+  },
+  {
     name: 'Marc Rosen',
     date: '4 months ago',
     rating: 5,
