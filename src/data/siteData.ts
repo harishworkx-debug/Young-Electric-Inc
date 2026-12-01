@@ -778,8 +778,8 @@ export const services: Service[] = [
     title: 'Outlet Repair Boca Raton, FL',
     shortTitle: 'Outlet Repair',
     h1: 'Outlet Repair & Replacement in Boca Raton, FL',
-    metaTitle: 'Outlet Repair Boca Raton FL | Young Electric Inc',
-    metaDescription: 'Need outlet repair or GFCI installation in Boca Raton, FL? Andy & Jake Young diagnose dead receptacles, burning outlets, and tripped GFCIs. Call 561-363-0946.',
+    metaTitle: 'GFCI Outlet Repair & Replacement Boca Raton, FL | Young Electric Inc',
+    metaDescription: 'GFCI outlet not working or tripping? Licensed electricians Andy & Jake Young provide same-day GFCI repair, outlet replacement & 240V installations in Boca Raton & Delray Beach. Call 561-363-0946.',
     heroImage: images.outletInstall,
     heroImageAlt: 'Electrician repairing a wall receptacle in a residential Boca Raton, FL home',
     icon: 'Plug',
@@ -1297,8 +1297,8 @@ export const services: Service[] = [
     title: 'Circuit Breaker Repair Boca Raton, FL',
     shortTitle: 'Breaker Repair',
     h1: 'Circuit Breaker Repair & Replacement in Boca Raton, FL',
-    metaTitle: 'Circuit Breaker Repair & Replacement Boca Raton, FL | Young Electric Inc',
-    metaDescription: 'Need circuit breaker repair or replacement in Boca Raton, FL? Andy & Jake Young diagnose tripping breakers, burnt busbars, and AFCI faults. Call 561-363-0946.',
+    metaTitle: 'Circuit Breaker Repair & Tripping Breaker Fix Boca Raton, FL | Young Electric Inc',
+    metaDescription: 'Circuit breaker keeps tripping? Licensed master electricians Andy & Jake Young diagnose tripped breakers, replace faulty OEM breakers & repair panels in Boca Raton. Call 561-363-0946.',
     heroImage: images.panelCloseup,
     heroImageAlt: 'Close-up of circuit breakers in an electrical panel in a Boca Raton, FL home',
     icon: 'Cpu',
@@ -1589,16 +1589,16 @@ export const services: Service[] = [
 
   {
     slug: 'generator-installation-boca-raton-fl',
-    title: 'Generator Hookup & Interlock Boca Raton, FL',
+    title: 'Home Backup & Generac Generator Installation Boca Raton, FL',
     shortTitle: 'Generator Installation',
-    h1: 'Generator Hookup & Interlock Kits in Boca Raton, FL',
-    metaTitle: 'Generator Interlock & Hookup Boca Raton, FL | Hurricane Power | Young Electric Inc',
-    metaDescription: 'Safely connect your portable hurricane generator to your home panel. Andy & Jake Young install 30A/50A generator interlocks in Boca Raton. Call 561-363-0946.',
+    h1: 'Home Backup, Generac & Standby Generator Installation in Boca Raton, FL',
+    metaTitle: 'Generator Installation Boca Raton, FL | Generac & Backup Power | Young Electric Inc',
+    metaDescription: 'Need a home backup or Generac standby generator in Boca Raton or Parkland? Andy & Jake Young handle generator installation, transfer switches, interlocks & service. Call 561-363-0946.',
     heroImage: images.generator,
-    heroImageAlt: 'Residential standby generator installation in a South Florida residential neighborhood',
+    heroImageAlt: 'Residential Generac standby and backup generator installation in Boca Raton, FL',
     icon: 'Flame',
-    ctaText: 'Call for Generator Hookup',
-    intro: 'During South Florida hurricane season, tropical storms and hurricanes can knock out utility power for days or even weeks. Running hazardous extension cords through cracked windows creates severe tripping, shock, and carbon monoxide hazards, and only powers a handful of small items. A professional generator interlock kit and exterior power inlet box allows you to plug your portable generator directly into your main electrical panel. You can safely power your central air conditioner, refrigerator, well pump, lights, and outlets from your existing wall switches without dangerous backfeeding. Young Electric Inc installs safe, code-compliant 30-amp and 50-amp generator connections across Boca Raton.',
+    ctaText: 'Call for Generator Service',
+    intro: 'During South Florida hurricane season, tropical storms can knock out FPL utility power for days or weeks. Whether you need a whole-home Generac standby generator with an automatic transfer switch (ATS) or a 30A/50A portable generator interlock kit and exterior inlet box, Young Electric Inc delivers code-compliant backup power solutions across Boca Raton and Parkland. Master electricians Andy and Jake Young handle generator electrical hookups, load calculations, transfer switches, and ongoing generator service so you can safely power your central AC, refrigerator, and essential circuits without dangerous backfeeding.',
     benefits: [
       { title: 'Safe Utility Interlock Mechanism', desc: 'Mechanical interlock physically prevents generator power and FPL utility power from being energized simultaneously.', icon: 'ShieldCheck' },
       { title: 'Power Essential Circuits or Whole House', desc: 'Run your refrigerator, lighting, outlets, fans, and central air conditioner directly from your main breaker panel.', icon: 'Zap' },
@@ -1677,7 +1677,8 @@ export const services: Service[] = [
     ],
     faqs: [
       { q: 'Can a portable generator run my central air conditioning?', a: 'Yes, if sized properly. Modern 9,000W to 12,000W portable generators can start and run a 3-ton to 4-ton central air conditioner, especially when paired with an AC Soft Starter (which reduces compressor starting surge by up to 70%). During our consultation, we calculate your exact starting and running loads.' },
-      { q: 'What is the difference between an interlock kit and a transfer switch?', a: 'A traditional transfer switch only powers 6 to 10 pre-selected circuits wired into a secondary box. An interlock kit installs directly on your main panel, allowing you to power ANY circuit in your entire home on demand, simply by toggling breakers as needed.' }
+      { q: 'What is the difference between an interlock kit and a transfer switch?', a: 'A traditional transfer switch only powers 6 to 10 pre-selected circuits wired into a secondary box. An interlock kit installs directly on your main panel, allowing you to power ANY circuit in your entire home on demand, simply by toggling breakers as needed.' },
+      { q: 'Do you install and service Generac home backup generators in Boca Raton and Parkland?', a: 'Yes. We provide complete electrical installation, automatic transfer switch (ATS) wiring, load-shedding module setup, and electrical troubleshooting for Generac and standby home backup generators across Boca Raton, Parkland (33076), and Delray Beach.' }
     ],
     relatedServices: ['electrical-panel-service-boca-raton-fl', 'surge-protection-boca-raton-fl', 'breaker-repair-boca-raton-fl', 'residential-wiring-boca-raton-fl']
   },
@@ -1927,7 +1928,7 @@ export const locations: Location[] = [
     state: 'Florida',
     stateAbbr: 'FL',
     tagline: 'Expert Residential Electricians Serving Delray Beach Neighborhoods',
-    description: 'Delray Beach features a distinctive mix of historic mid-century cottages near Pineapple Grove and Lake Ida, coastal waterfront residences along the Intracoastal, and active adult communities like Kings Point. Each neighborhood presents unique electrical considerations—from ungrounded 2-prong circuits to marine corrosion. Young Electric provides dependable, licensed electrical services tailored specifically to Delray Beach homes.',
+    description: 'Delray Beach features a distinctive mix of historic mid-century cottages near Pineapple Grove and Lake Ida, coastal waterfront residences along the Intracoastal, and active adult communities like Kings Point. Each neighborhood presents unique electrical considerations—from ungrounded 2-prong circuits to marine corrosion. Young Electric provides dependable, licensed electrical services in Delray Beach, FL, including electrical outlet installation, ceiling fan installation, whole-home surge protection, and electrical panel repair.',
     nearbyAreas: ['Pineapple Grove', 'Lake Ida', 'Tropic Isle', 'Kings Point', 'Marina Historic District', 'Sherwood Park', 'Seagate', 'Delaire Country Club'],
     electricalProfile: {
       housingAge: '1950s–1970s historic cottages and ranch homes alongside modern luxury rebuilds',
@@ -2011,7 +2012,7 @@ export const locations: Location[] = [
     state: 'Florida',
     stateAbbr: 'FL',
     tagline: 'Reliable Electrical Contractors Serving Deerfield Beach, FL',
-    description: 'Located directly south of Boca Raton across the Hillsboro Canal, Deerfield Beach encompasses coastal neighborhoods like The Cove and large residential communities like Century Village. High ambient humidity, ocean salt spray, and aging electrical infrastructure in older subdivisions make expert electrical troubleshooting vital. Young Electric brings over 10 years of South Florida experience to every Deerfield Beach service call.',
+    description: 'Located directly south of Boca Raton across the Hillsboro Canal, Deerfield Beach encompasses coastal neighborhoods like The Cove and large residential communities like Century Village. High ambient humidity, ocean salt spray, and aging electrical infrastructure in older subdivisions make expert electrical troubleshooting vital. Young Electric brings over 10 years of South Florida experience to every Deerfield Beach service call—specializing in electrical panel replacement, EV charger installation, lighting upgrades, and fast electrical repairs.',
     nearbyAreas: ['The Cove', 'Century Village', 'Deerfield Island', 'Waterways', 'Crystal Lake', 'Riverview', 'Stowe Mountain'],
     electricalProfile: {
       housingAge: '1960s–1980s waterfront and inland homes alongside 55+ multi-unit buildings',
@@ -2179,7 +2180,7 @@ export const locations: Location[] = [
     state: 'Florida',
     stateAbbr: 'FL',
     tagline: 'High-Capacity Luxury Electrical Solutions for Parkland Estates',
-    description: 'Parkland is renowned for its expansive equestrian properties, gated golf communities, and newer luxury developments such as Parkland Golf & Country Club, Heron Bay, MiraLago, and Watercrest. These large-scale homes have substantial power requirements—often requiring 300A to 400A services, dual EV chargers, whole-house standby generator interlocks, and extensive outdoor architectural lighting. Young Electric delivers premium, code-exceeding electrical craftsmanship for Parkland homeowners.',
+    description: 'Parkland (33076) is renowned for its expansive equestrian properties, gated golf communities, and newer luxury developments such as Parkland Golf & Country Club, Heron Bay, MiraLago, and Watercrest. These large-scale homes have substantial power requirements—often requiring 200A to 400A electrical panel upgrades and replacements, Level 2 EV charger installations, Generac standby generator and backup power hookups, and extensive outdoor architectural lighting. Young Electric delivers premium, code-exceeding electrical craftsmanship for Parkland homeowners.',
     nearbyAreas: ['Heron Bay', 'Pine Tree Estates', 'Parkland Golf & Country Club', 'Watercrest', 'MiraLago', 'Parkland Reserve', 'Fox Ridge', 'Tall Pines'],
     electricalProfile: {
       housingAge: 'Late 1990s through 2020s modern custom luxury estates and sprawling ranch acreage',
@@ -2263,7 +2264,7 @@ export const locations: Location[] = [
     state: 'Florida',
     stateAbbr: 'FL',
     tagline: 'Coastal & Residential Electrical Experts in Pompano Beach, FL',
-    description: 'Pompano Beach is experiencing rapid revitalization alongside its historic beachside and waterfront communities. From coastal cottages in Hillsboro Shores and canal-front properties with boat lifts in Garden Isles to established inland neighborhoods like Palm Aire, electrical demands are uniquely influenced by South Florida coastal conditions. Young Electric provides code-compliant, weather-resilient residential electrical services throughout Pompano Beach.',
+    description: 'Pompano Beach is experiencing rapid revitalization alongside its historic beachside and waterfront communities. From coastal cottages in Hillsboro Shores and canal-front properties with boat lifts in Garden Isles to established inland neighborhoods like Palm Aire, electrical demands are uniquely influenced by South Florida coastal conditions. Young Electric provides code-compliant, weather-resilient residential electrical services throughout Pompano Beach, including electrical panel replacement, 200A panel upgrades, surge protection, and 24/7 emergency repairs.',
     nearbyAreas: ['Hillsboro Shores', 'Pompano Beach Highlands', 'Palm Aire', 'Cypress Lakes', 'Collier City', 'Garden Isles', 'Harbor Village', 'Leisureville'],
     electricalProfile: {
       housingAge: '1950s–1970s coastal cottages, waterfront canal homes, and mid-century condos',
@@ -2431,7 +2432,7 @@ export const locations: Location[] = [
     state: 'Florida',
     stateAbbr: 'FL',
     tagline: 'Trusted Home Electrical Repair & Upgrades in Boynton Beach, FL',
-    description: 'Boynton Beach is a thriving community encompassing premier active adult neighborhoods such as Valencia Lakes and Valencia Reserve, family developments along the Lyons Road corridor like Canyon Isles, and established golf communities like Aberdeen and Hunters Run. Homeowners in Boynton Beach rely on Young Electric for transparent pricing, meticulous attention to code, and prompt local service from a father-and-son team.',
+    description: 'Boynton Beach is a thriving community encompassing premier active adult neighborhoods such as Valencia Lakes and Valencia Reserve, family developments along the Lyons Road corridor like Canyon Isles, and established golf communities like Aberdeen and Hunters Run. Homeowners in Boynton Beach rely on Young Electric for licensed electrical outlet installation, ceiling fan and light fixture installation, panel upgrades, and transparent flat-rate pricing from a father-and-son team.',
     nearbyAreas: ['Canyon Isles', 'Canyon Lakes', 'Valencia Lakes', 'Valencia Reserve', 'Aberdeen', 'Hunters Run', 'Quail Ridge', 'Leisureville'],
     electricalProfile: {
       housingAge: '1970s–1980s golf communities alongside 2000s–2020s modern master-planned developments',

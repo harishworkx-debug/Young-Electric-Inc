@@ -561,5 +561,35 @@ export const blogPosts: BlogPost[] = [
       '## Emergency Electrical Service in Boca Raton',
       'Facing storm damage, a ripped weatherhead, or water in your electrical panel? Call Andy and Jake Young at **561-363-0946** for rapid [emergency electrical service in Boca Raton](/emergency-electrician-boca-raton-fl).'
     ]
+  },
+  // =========================================================================
+  // 12. GENERAC & HOME BACKUP GENERATOR INSTALLATION BOCA RATON & PARKLAND
+  // =========================================================================
+  {
+    slug: 'home-backup-generac-generator-boca-raton',
+    title: 'Home Backup & Generac Standby Generator Installation in Boca Raton & Parkland',
+    excerpt: 'Compare Generac whole-home standby generators vs. 50A portable generator interlocks in Boca Raton & Parkland. Learn sizing, transfer switch wiring, and permit requirements.',
+    date: '2026-12-01',
+    readTime: '7 min read',
+    category: 'Hurricane Preparedness',
+    author: 'Young Electric Inc (Andy & Jake Young)',
+    imageUrl: '/images/generator-installation-boca-raton.jpg',
+    content: [
+      'When tropical storms or hurricanes knock out Florida Power & Light (FPL) service across Palm Beach and Broward Counties, having a reliable home backup generator is essential—especially for keeping central air conditioning, refrigerators, and medical equipment running.',
+      'Whether you are considering a permanent **Generac standby generator** or a **50-amp portable generator interlock kit** in Boca Raton or Parkland, understanding the electrical requirements helps you choose the safest, most cost-effective setup.',
+      '## Standby Generac Generator vs. Portable Generator Interlock',
+      '### 1. Whole-Home Standby Generators (Generac & Kohler)',
+      'A permanent standby generator sits outside on a concrete pad and connects to natural gas or liquid propane. When FPL power drops, an **Automatic Transfer Switch (ATS)** detects the outage within seconds, starts the generator, and transfers your home’s electrical load automatically.',
+      '- **Best for:** Large homes in Parkland (33076), West Boca, and coastal Boca Raton that want hands-free, automatic backup power.',
+      '- **Electrical Scope:** Requires a 200A service-rated automatic transfer switch, load-shedding modules for dual AC units, and dedicated feeder wiring.',
+      '### 2. 30A / 50A Portable Generator Interlock & Inlet Box',
+      'A mechanical interlock kit installed on your main electrical panel lets you safely power any circuit in your home—including central AC when paired with an AC soft-starter—using a 7,500W to 12,000W portable generator.',
+      '- **Best for:** Homeowners seeking whole-panel flexibility for thousands less than a permanent standby system.',
+      '- **Safety:** Physically prevents utility and generator power from being energized simultaneously, eliminating lethal backfeeding.',
+      '## Permits & Florida Building Code Requirements',
+      'In Boca Raton, Parkland, and Delray Beach, both standby transfer switches and portable generator interlock kits require a municipal electrical permit and inspection. Master electricians Andy and Jake Young handle all load calculations, permitting, and testing.',
+      '## Schedule Your Generator Consultation',
+      'Ready to prepare your home before the next storm? Call Young Electric Inc at **561-363-0946** or visit our [Boca Raton generator installation page](/generator-installation-boca-raton-fl) for upfront flat-rate pricing.'
+    ]
   }
 ];

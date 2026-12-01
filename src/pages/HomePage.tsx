@@ -43,8 +43,8 @@ export default function HomePage() {
   return (
     <>
       <SEO
-        title="Young Electric Inc | Residential Electrician in Boca Raton, FL"
-        description="Young Electric Inc is Boca Raton's trusted family-owned residential electrician. Master electricians Andy & Jake Young provide upfront flat pricing, 200A panels & EV chargers. Call 561-363-0946."
+        title="Young Electric Inc | Licensed Electrician in Boca Raton, FL"
+        description="Looking for a licensed electrician in Boca Raton, FL? Master electricians Andy & Jake Young offer same-day repairs, 200A panel upgrades, EV chargers & Generac backup generators. Upfront flat pricing. Call 561-363-0946."
         canonicalPath="/"
         schema={[localBusinessSchema, faqSchema, serviceSchema]}
       />
