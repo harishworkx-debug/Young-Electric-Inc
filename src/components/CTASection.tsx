@@ -9,7 +9,7 @@ type CTASectionProps = {
 
 export default function CTASection({
   title = 'Need a Residential Electrician in Boca Raton?',
-  description = 'Call 561-363-0946 now to speak directly with master electricians Andy or Jake Young. Honest diagnostics, transparent flat-rate pricing, and guaranteed code compliance.',
+  description = 'Call 561-363-0946 now to speak directly with master electricians Ung Electric. Honest diagnostics, transparent flat-rate pricing, and guaranteed code compliance.',
 }: CTASectionProps) {
   return (
     <section className="relative overflow-hidden bg-gradient-to-br from-primary-800 via-primary-900 to-neutral-900 py-16 md:py-20">
@@ -45,13 +45,16 @@ export default function CTASection({
             </div>
             <div className="flex items-center justify-center gap-2 text-neutral-200">
               <ShieldCheck className="h-4 w-4 text-accent-400 flex-shrink-0" />
-              <span>FL Certified & $2M Insured</span>
+              <span>Independent Local Providers</span>
             </div>
             <div className="flex items-center justify-center gap-2 text-neutral-200">
               <Phone className="h-4 w-4 text-accent-400 flex-shrink-0" />
-              <span>Owner On Every Service Call</span>
+              <span>Fast Phone Connection</span>
             </div>
           </div>
+          <p className="mt-6 text-xs text-neutral-300/90 max-w-2xl mx-auto">
+            <strong>Referral Disclosure:</strong> {site.name} is a referral service that connects callers with independent local providers and may receive compensation from providers.
+          </p>
         </div>
       </div>
     </section>

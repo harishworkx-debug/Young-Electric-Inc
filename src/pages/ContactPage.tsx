@@ -27,7 +27,7 @@ export default function ContactPage() {
     <>
       <SEO
         title={`Contact ${site.name} | Licensed Electrician Boca Raton, FL`}
-        description={`Contact Ung Electric directly at 561-363-0946. Speak with owners Andy or Jake Young. Licensed Florida electrical contractor serving Boca Raton, Delray Beach, Parkland, Coral Springs, and South Florida.`}
+        description={`Contact Ung Electric directly at 561-363-0946. Speak with owners Ung Electric. Licensed Florida electrical contractor serving Boca Raton, Delray Beach, Parkland, Coral Springs, and South Florida.`}
         canonicalPath="/contact"
         schema={[localBusinessSchema]}
       />
@@ -40,13 +40,13 @@ export default function ContactPage() {
             <Breadcrumbs items={[{ name: 'Contact', url: '/contact' }]} theme="dark" />
             <span className="inline-flex items-center gap-2 rounded-full bg-accent-400/20 backdrop-blur-sm px-4 py-1.5 text-xs font-semibold text-accent-300 border border-accent-400/30 mb-6">
               <Phone className="h-3.5 w-3.5" />
-              Direct Owner Contact • Speak With Andy or Jake
+              Direct Owner Contact • Speak With our local team
             </span>
             <h1 className="font-display text-3xl sm:text-4xl lg:text-5xl font-bold mb-4 text-balance leading-tight">
               Contact Ung Electric
             </h1>
             <p className="text-lg text-neutral-200 mb-8 leading-relaxed">
-              Have an electrical emergency, planning a 200A panel upgrade, or need an EV charger installed? Speak directly with master electricians Andy or Jake Young.
+              Have an electrical emergency, planning a 200A panel upgrade, or need an EV charger installed? Speak directly with master electricians Ung Electric.
             </p>
             <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
               <a 
@@ -79,7 +79,7 @@ export default function ContactPage() {
                   Fast, Dependable Communication
                 </h2>
                 <p className="text-neutral-600 text-sm leading-relaxed mb-6">
-                  At Ung Electric, you speak directly with the electricians who evaluate and complete the work. We provide upfront flat-rate pricing, clear timelines, and immediate phone diagnostics.
+                  At Ung Electric, you speak directly with the electricians who evaluate and complete the work. We provide transparent estimates, clear timelines, and immediate phone diagnostics.
                 </p>
               </div>
 
@@ -97,7 +97,7 @@ export default function ContactPage() {
                   <div>
                     <p className="text-xs text-neutral-500 font-medium">Direct Phone (Fastest Response)</p>
                     <p className="text-xl font-bold text-neutral-900 group-hover:text-primary-600 transition-colors">{site.phone}</p>
-                    <p className="text-xs text-success-700 font-semibold mt-0.5">Call or Text • Speak with Andy or Jake</p>
+                    <p className="text-xs text-success-700 font-semibold mt-0.5">Call or Text • Speak with our local team</p>
                   </div>
                 </a>
 
@@ -140,38 +140,6 @@ export default function ContactPage() {
                   </div>
                 </div>
               </div>
-
-              {/* Verified Contractor Credentials Card */}
-              <div className="p-6 bg-neutral-50 rounded-2xl border border-neutral-200 text-xs text-neutral-700 space-y-3 shadow-sm">
-                <div className="flex items-center justify-between">
-                  <div className="flex items-center gap-2">
-                    <ShieldCheck className="h-5 w-5 text-success-600" />
-                    <h3 className="font-bold text-sm text-neutral-900">Contractor Credentials</h3>
-                  </div>
-                  <div className="flex items-center gap-1 text-amber-500 font-bold">
-                    <Star className="h-3.5 w-3.5 fill-current" />
-                    <span>{site.rating} (47 Google Reviews)</span>
-                  </div>
-                </div>
-                <div className="grid grid-cols-2 gap-3 pt-2 border-t border-neutral-200">
-                  <div>
-                    <strong className="text-neutral-900 block">Licensing:</strong>
-                    <span>{site.licenseStatus}</span>
-                  </div>
-                  <div>
-                    <strong className="text-neutral-900 block">Insurance:</strong>
-                    <span>{site.insuranceCoverage}</span>
-                  </div>
-                  <div>
-                    <strong className="text-neutral-900 block">Owners:</strong>
-                    <span>{site.owners}</span>
-                  </div>
-                  <div>
-                    <strong className="text-neutral-900 block">Scope:</strong>
-                    <span>100% Residential Specialists</span>
-                  </div>
-                </div>
-              </div>
             </div>
 
             {/* Right 7 Cols: Online Quote Request Form & Map */}
@@ -184,7 +152,7 @@ export default function ContactPage() {
                   Request an Upfront Quote or Service Walkthrough
                 </h3>
                 <p className="text-xs sm:text-sm text-neutral-600 mb-6 leading-relaxed">
-                  Fill out this brief form and Andy or Jake Young will call you directly to discuss your project, confirm details, and provide transparent flat-rate pricing.
+                  Fill out this brief form and Ung Electric will call you directly to discuss your project, confirm details, and provide transparent flat-rate pricing.
                 </p>
 
                 {submitted ? (
@@ -194,7 +162,7 @@ export default function ContactPage() {
                     </div>
                     <h4 className="text-lg font-bold text-success-900">Thank You, {formData.name || 'Valued Customer'}!</h4>
                     <p className="text-sm text-success-800 leading-relaxed max-w-md mx-auto">
-                      Your request has been received directly by master electricians Andy and Jake Young. We will review your project details and contact you shortly at <strong>{formData.phone || 'your phone number'}</strong>.
+                      Your request has been received directly by master electricians Ung Electric. We will review your project details and contact you shortly at <strong>{formData.phone || 'your phone number'}</strong>.
                     </p>
                     <p className="text-xs text-neutral-600 pt-2">
                       Need immediate help? Call us directly at <a href={site.phoneRaw} className="font-bold text-primary-700 underline">{site.phone}</a>.
@@ -300,7 +268,7 @@ export default function ContactPage() {
                       Submit Service Request
                     </button>
                     <p className="text-center text-xs text-neutral-500">
-                      We respect your privacy. No spam or marketing lists—you speak directly with Andy or Jake Young.
+                      Referral Disclosure: {site.name} is a referral service that connects callers with independent local providers and may receive compensation from providers.
                     </p>
                   </form>
                 )}

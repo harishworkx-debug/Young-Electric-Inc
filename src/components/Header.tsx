@@ -52,7 +52,6 @@ export default function Header() {
               </div>
               <div>
                 <span className="block font-display font-bold text-lg lg:text-xl text-neutral-900 leading-tight">Ung Electric</span>
-                <span className="block text-xs text-neutral-500 leading-tight">Licensed Residential Electrical Contractor</span>
               </div>
             </Link>
 

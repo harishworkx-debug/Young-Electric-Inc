@@ -72,7 +72,7 @@ export default function ServicePage({ service }: { service: Service }) {
     {
       step: 1,
       title: 'Comprehensive Safety Diagnosis',
-      description: 'Andy or Jake inspects the circuit, takes voltage and load measurements, and tests device integrity to pinpoint the root issue.'
+      description: 'our local team inspects the circuit, takes voltage and load measurements, and tests device integrity to pinpoint the root issue.'
     },
     {
       step: 2,
@@ -187,7 +187,7 @@ export default function ServicePage({ service }: { service: Service }) {
               </div>
               <div className="flex items-center gap-2">
                 <DollarSign className="h-4 w-4 text-accent-400 flex-shrink-0" />
-                <span>Upfront Flat-Rate Pricing</span>
+                <span>Transparent Estimates</span>
               </div>
               <div className="flex items-center gap-2">
                 <Clock className="h-4 w-4 text-accent-400 flex-shrink-0" />
@@ -301,7 +301,7 @@ export default function ServicePage({ service }: { service: Service }) {
               Our 4-Step Professional Service Process
             </h2>
             <p className="mt-3 text-neutral-600 text-sm">
-              We eliminate guesswork with a proven, transparent workflow executed directly by Andy or Jake Young:
+              We eliminate guesswork with a proven, transparent workflow executed directly by Ung Electric:
             </p>
           </div>
 
@@ -340,7 +340,7 @@ export default function ServicePage({ service }: { service: Service }) {
                 Recent {service.shortTitle} Projects in South Florida
               </h2>
               <p className="text-sm text-neutral-600 leading-relaxed">
-                Genuine residential projects completed by Andy & Jake Young across Boca Raton and neighboring communities:
+                Genuine residential projects completed by Ung Electric across Boca Raton and neighboring communities:
               </p>
             </div>
 
@@ -415,10 +415,10 @@ export default function ServicePage({ service }: { service: Service }) {
                 </h2>
               </div>
               <Link 
-                to="/reviews"
+                to="/contact"
                 className="inline-flex items-center gap-1.5 text-sm font-semibold text-primary-600 hover:text-primary-800 transition-colors"
               >
-                Read All 47 Google Reviews <ArrowRight className="h-4 w-4" />
+                Request Service <ArrowRight className="h-4 w-4" />
               </Link>
             </div>
 
@@ -564,7 +564,7 @@ export default function ServicePage({ service }: { service: Service }) {
                 {/* Direct Call Card */}
                 <div className="card p-6 bg-primary-900 text-white shadow-xl">
                   <span className="text-xs font-bold uppercase tracking-wider text-accent-400">Direct Contractor Contact</span>
-                  <h3 className="font-display font-bold text-xl mt-1 mb-2">Speak With Andy or Jake Young</h3>
+                  <h3 className="font-display font-bold text-xl mt-1 mb-2">Speak With Ung Electric</h3>
                   <p className="text-primary-100 text-xs mb-5 leading-relaxed">
                     Have questions about {service.shortTitle.toLowerCase()}? Get honest advice and an upfront quote directly from our master electricians.
                   </p>
@@ -654,7 +654,7 @@ export default function ServicePage({ service }: { service: Service }) {
       {/* CTA Section */}
       <CTASection
         title={`Need ${service.shortTitle} in Boca Raton?`}
-        description="Call 561-363-0946 now to speak directly with Andy or Jake Young. Upfront flat-rate pricing, 1-year workmanship warranty, and prompt residential service."
+        description="Call 561-363-0946 now to speak directly with Ung Electric. Upfront flat-rate pricing, 1-year workmanship warranty, and prompt residential service."
       />
     </>
   );

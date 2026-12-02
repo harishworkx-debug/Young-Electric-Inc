@@ -43,7 +43,7 @@ export default function HomePage() {
     <>
       <SEO
         title="Ung Electric | Licensed Electrician in Boca Raton, FL"
-        description="Looking for a licensed electrician in Boca Raton, FL? Master electricians Andy & Jake Young offer same-day repairs, 200A panel upgrades, EV chargers & Generac backup generators. Upfront flat pricing. Call 561-363-0946."
+        description="Looking for a licensed electrician in Boca Raton, FL? Master electricians Ung Electric offer same-day repairs, 200A panel upgrades, EV chargers & Generac backup generators. Upfront flat pricing. Call 561-363-0946."
         canonicalPath="/"
         schema={[localBusinessSchema, faqSchema, serviceSchema]}
       />
@@ -75,7 +75,7 @@ export default function HomePage() {
               <span className="text-accent-400">Ung Electric</span> — Residential Electrician in Boca Raton
             </h1>
             <p className="text-lg lg:text-xl text-neutral-200 mb-8 leading-relaxed max-w-2xl">
-              Ung Electric is your top-rated residential electrical contractor in Boca Raton. Founded and operated by master electricians Andy and Jake Young, we provide reliable home repairs, 200A panel upgrades, EV chargers, and 24/7 emergency service.
+              Ung Electric is your top-rated residential electrical contractor in Boca Raton. Founded and operated by master electricians Ung Electric, we provide reliable home repairs, 200A panel upgrades, EV chargers, and 24/7 emergency service.
             </p>
 
             <div className="flex flex-col sm:flex-row items-start sm:items-center gap-4 mb-10">
@@ -104,7 +104,7 @@ export default function HomePage() {
               </div>
               <div className="flex items-center gap-2 text-neutral-200">
                 <ShieldCheck className="h-5 w-5 text-accent-400" />
-                Upfront Flat-Rate Pricing
+                Transparent Estimates
               </div>
             </div>
           </div>
@@ -116,12 +116,8 @@ export default function HomePage() {
         <div className="container-page py-6">
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 text-center">
             <div className="flex flex-col items-center gap-1">
-              <div className="flex items-center gap-1 text-accent-400">
-                {[...Array(5)].map((_, i) => <Star key={i} className="h-5 w-5" fill="currentColor" />)}
-              </div>
-              <Link to="/reviews" className="text-sm text-neutral-700 font-semibold hover:text-primary-600 transition-colors">
-                4.9 ★ (47 Google Reviews)
-              </Link>
+              <ShieldCheck className="h-6 w-6 text-primary-600" />
+              <p className="text-sm text-neutral-600 font-medium">Local Provider Network</p>
             </div>
             <div className="flex flex-col items-center gap-1">
               <Zap className="h-6 w-6 text-primary-600" />
@@ -150,7 +146,7 @@ export default function HomePage() {
               </h2>
               <div className="space-y-4 text-neutral-600 leading-relaxed">
                 <p>
-                  Ung Electric is a premier residential electrical contractor serving South Florida homeowners. Run by Andy and Jake Young, we provide professional, reliable, and code-compliant electrical craftsmanship. Our experienced team is ready to handle all your home electrical needs.
+                  Ung Electric is a premier residential electrical contractor serving South Florida homeowners. Run by Ung Electric, we provide professional, reliable, and code-compliant electrical craftsmanship. Our experienced team is ready to handle all your home electrical needs.
                 </p>
                 <p>
                   Whether you need <Link to="/electrical-repair-boca-raton-fl" className="text-primary-600 hover:underline">electrical repair in Boca Raton</Link>, a full <Link to="/electrical-panel-service-boca-raton-fl" className="text-primary-600 hover:underline">electrical panel replacement in Boca Raton</Link>, an EV charger installed, or emergency assistance, you work directly with our master electricians.
@@ -162,7 +158,7 @@ export default function HomePage() {
 
               <div className="mt-8 space-y-3">
                 {[
-                  'Direct service by licensed master electricians Andy & Jake',
+                  'Direct service by licensed master electricians our local team',
                   'Dedicated residential electrical services only',
                   'Fast response for emergency electrical needs',
                   'Serving Boca Raton and surrounding South Florida communities',
@@ -247,14 +243,14 @@ export default function HomePage() {
             <span className="text-sm font-bold uppercase tracking-wider text-primary-600">Simple Process</span>
             <h2 className="mt-2 text-3xl md:text-4xl font-bold text-neutral-900">How It Works</h2>
             <p className="mt-4 text-lg text-neutral-600 max-w-2xl mx-auto">
-              Scheduling professional electrical service with Andy and Jake Young is straightforward:
+              Scheduling professional electrical service with Ung Electric is straightforward:
             </p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {[
               { num: '1', title: 'Call Us', desc: 'Dial 561-363-0946 and tell us about your electrical repair or project.', icon: Phone },
-              { num: '2', title: 'Direct Assessment', desc: 'Speak directly with master electricians Andy or Jake for upfront pricing.', icon: Zap },
+              { num: '2', title: 'Direct Assessment', desc: 'Speak directly with master electricians our local team for upfront pricing.', icon: Zap },
               { num: '3', title: 'Expert Service', desc: 'We complete the job cleanly, safely to code, and provide full warranty coverage.', icon: CheckCircle2 },
             ].map((step) => (
               <div key={step.num} className="text-center relative">

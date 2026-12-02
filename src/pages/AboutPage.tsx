@@ -13,7 +13,7 @@ export default function AboutPage() {
     <>
       <SEO
         title={`About ${site.name} | Family-Owned Licensed Electricians in Boca Raton, FL`}
-        description={`Learn about Ung Electric, a family-owned electrical contractor run by Andy and Jake Young. Over 10 years serving Boca Raton and South Florida with certified licensing, $2M insurance, and 5-star workmanship.`}
+        description={`Learn about Ung Electric, a family-owned electrical contractor run by Ung Electric. Over 10 years serving Boca Raton and South Florida with certified licensing, $2M insurance, and 5-star workmanship.`}
         canonicalPath="/about"
       />
 
@@ -27,10 +27,10 @@ export default function AboutPage() {
               Family-Owned & Operated Electrical Contractor
             </span>
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold font-display leading-tight mb-6 text-balance">
-              Who We Are: Dedicated Craftsmanship by Andy & Jake Young
+              Who We Are: Dedicated Craftsmanship by Ung Electric
             </h1>
             <p className="text-lg text-neutral-200 leading-relaxed mb-8">
-              Ung Electric is not a broker, lead referral network, or distant franchise. We are a licensed, family-operated residential electrical contractor based in Boca Raton, Florida. When you call our office, you speak directly with Andy or Jake Young—the electricians who personally inspect, repair, and guarantee your home’s electrical system.
+              Ung Electric is not a broker, lead referral network, or distant franchise. We are a licensed, family-operated residential electrical contractor based in Boca Raton, Florida. When you call our office, you speak directly with Ung Electric—the electricians who personally inspect, repair, and guarantee your home’s electrical system.
             </p>
             <div className="flex flex-wrap gap-4">
               <a 
@@ -39,7 +39,7 @@ export default function AboutPage() {
                 className="btn-call text-lg px-8 py-4"
               >
                 <Phone className="h-5 w-5" />
-                Call Andy & Jake: {site.phone}
+                Call our local team: {site.phone}
               </a>
               <Link to="/contact" className="btn-outline text-white border-white/40 hover:border-accent-400 hover:text-accent-400 text-lg px-8 py-4">
                 Verify Credentials
@@ -113,10 +113,10 @@ export default function AboutPage() {
               </h2>
               <div className="space-y-4 text-neutral-700 leading-relaxed text-sm sm:text-base">
                 <p>
-                  For over a decade, Andy Young and his son Jake have served homeowners across Boca Raton, Delray Beach, Parkland, Coral Springs, and neighboring South Florida communities. Having seen homeowners struggle with national franchise dispatchers and commissioned salespeople pushing unnecessary panel overhauls, Andy and Jake founded Ung Electric on a simpler, more honest foundation.
+                  For over a decade, Ung Electric and his son our team have served homeowners across Boca Raton, Delray Beach, Parkland, Coral Springs, and neighboring South Florida communities. Having seen homeowners struggle with national franchise dispatchers and commissioned salespeople pushing unnecessary panel overhauls, our local team founded Ung Electric on a simpler, more honest foundation.
                 </p>
                 <p>
-                  When you invite Ung Electric into your home, you are working directly with the business owners. Jake handles field diagnosis and installations with obsessive attention to wire-dressing, torque specs, and code compliance. Andy oversees customer care, load calculations, and municipal permitting.
+                  When you invite Ung Electric into your home, you are working directly with the business owners. our team handles field diagnosis and installations with obsessive attention to wire-dressing, torque specs, and code compliance. our team oversees customer care, load calculations, and municipal permitting.
                 </p>
                 <p>
                   We focus exclusively on <strong>residential electrical services</strong>. By keeping our team nimble, specialized, and family-operated, we offer personal accountability that large commercial outfits and lead-referral middlemen simply cannot match.
@@ -145,7 +145,7 @@ export default function AboutPage() {
               <div className="absolute -inset-4 bg-gradient-to-br from-primary-100 to-accent-100 rounded-3xl -z-10 blur-2xl opacity-60" />
               <img
                 src={images.heroElectrician}
-                alt="Master electrician Andy and Jake Young inspecting residential electrical panel in South Florida"
+                alt="Master electrician Ung Electric inspecting residential electrical panel in South Florida"
                 className="rounded-2xl shadow-2xl w-full aspect-[4/3] object-cover"
                 loading="eager"
                 width="800"
@@ -209,7 +209,7 @@ export default function AboutPage() {
               Real Reviews from Real Homeowners
             </h2>
             <p className="mt-2 text-sm text-neutral-600">
-              Read verified feedback from customers who have hired Andy and Jake for their residential electrical needs:
+              Read verified feedback from customers who have hired our local team for their residential electrical needs:
             </p>
           </div>
 
@@ -233,18 +233,12 @@ export default function AboutPage() {
               </div>
             ))}
           </div>
-
-          <div className="text-center mt-8">
-            <Link to="/reviews" className="btn-outline">
-              Read All 47+ Customer Reviews
-            </Link>
-          </div>
         </div>
       </section>
 
       <CTASection
         title="Ready to Work with Licensed Professionals Who Care?"
-        description="Call 561-363-0946 now to speak directly with Andy or Jake Young. We provide prompt diagnostics, upfront flat-rate pricing, and guaranteed electrical workmanship."
+        description="Call 561-363-0946 now to speak directly with Ung Electric. We provide prompt diagnostics, transparent estimates, and guaranteed electrical workmanship."
       />
     </>
   );

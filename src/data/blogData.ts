@@ -23,13 +23,13 @@ export const blogPosts: BlogPost[] = [
     date: '2026-10-20',
     readTime: '8 min read',
     category: 'Safety & Inspections',
-    author: 'Ung Electric (Andy & Jake Young)',
+    author: 'Ung Electric (Ung Electric)',
     imageUrl: '/images/electrical-safety-inspection-checklist.jpg',
     content: [
       'Your home’s electrical system is almost entirely concealed behind drywall, above ceiling insulation, and within metal enclosures. Because wiring problems are hidden from plain sight, electrical hazards frequently smolder undetected until a breaker fails to trip, an outlet sparks, or an insurance underwriting inspector issues a cancellation notice.',
       'In South Florida, residential electrical infrastructure operates under extreme environmental duress: attic temperatures regularly exceed 135°F, ambient humidity accelerates oxidation on brass terminal screws, and coastal salt air corrodes exterior meter enclosures. Understanding when to schedule an inspection—and knowing what master electricians look for—is essential for both family safety and protecting your property investment.',
       '## The Comprehensive Electrical Inspection Checklist',
-      'When master electricians Andy or Jake Young perform a residential electrical inspection in Boca Raton, we evaluate every tier of your power infrastructure against current **National Electrical Code (NEC)** and **Florida Building Code** standards:',
+      'When master electricians Ung Electric perform a residential electrical inspection in Boca Raton, we evaluate every tier of your power infrastructure against current **National Electrical Code (NEC)** and **Florida Building Code** standards:',
       '### 1. Exterior Utility Service & Meter Base',
       '- **Weatherhead & Service Riser:** Inspecting for cracked weatherheads, missing mastic seals, and water intrusion pathways entering conduit.',
       '- **Meter Enclosure:** Checking for coastal corrosion, rusted lugs, proper bonding to the grounding electrode, and unmetered utility tap safety.',
@@ -68,7 +68,7 @@ export const blogPosts: BlogPost[] = [
       'If your home is over 20 to 30 years old, Florida property insurers (Citizens, Heritage, Florida Peninsula, Universal) mandate a satisfactory 4-Point Inspection before issuing coverage. Electrical systems represent the #1 reason homes fail.',
       'If your panel contains Federal Pacific, Zinsco, or Challenger hardware, underwriters will reject coverage until a certified [electrical panel replacement](/electrical-panel-service-boca-raton-fl) is completed.',
       '## Schedule Your South Florida Safety Inspection',
-      'Whether you are buying a home, selling property, or securing insurance renewal, don\'t leave your electrical safety to chance. Schedule a comprehensive [electrical inspection in Boca Raton](/electrical-inspection-boca-raton-fl) with Andy and Jake Young by calling **561-363-0946**.'
+      'Whether you are buying a home, selling property, or securing insurance renewal, don\'t leave your electrical safety to chance. Schedule a comprehensive [electrical inspection in Boca Raton](/electrical-inspection-boca-raton-fl) with Ung Electric by calling **561-363-0946**.'
     ]
   },
 
@@ -82,7 +82,7 @@ export const blogPosts: BlogPost[] = [
     date: '2026-10-18',
     readTime: '7 min read',
     category: 'Surge & Storm Defense',
-    author: 'Ung Electric (Andy & Jake Young)',
+    author: 'Ung Electric (Ung Electric)',
     imageUrl: '/images/whole-home-surge-protector.jpg',
     content: [
       'South Florida is officially recognized by the National Oceanic and Atmospheric Administration (NOAA) as the lightning capital of North America. With over 1.2 million cloud-to-ground lightning strikes recorded annually across the state, homeowners in Palm Beach and Broward Counties face extreme risks from transient voltage spikes.',
@@ -118,7 +118,7 @@ export const blogPosts: BlogPost[] = [
       '## The 2020/2023 NEC Code Mandate',
       'Recognizing the critical importance of surge suppression, the **National Electrical Code (NEC Article 230.67)** mandated that all new residential electrical services and panel upgrades must include an approved Type 1 or Type 2 surge protective device. Florida Building Codes enforce this mandate.',
       '## Safeguard Your South Florida Home',
-      'Don\'t wait for a summer lightning storm to destroy your air conditioner and appliances. Explore our [whole-home surge protection service in Boca Raton](/surge-protection-boca-raton-fl) or call Andy and Jake Young at **561-363-0946** to schedule your installation.'
+      'Don\'t wait for a summer lightning storm to destroy your air conditioner and appliances. Explore our [whole-home surge protection service in Boca Raton](/surge-protection-boca-raton-fl) or call Ung Electric at **561-363-0946** to schedule your installation.'
     ]
   },
 
@@ -132,7 +132,7 @@ export const blogPosts: BlogPost[] = [
     date: '2026-10-15',
     readTime: '9 min read',
     category: 'Pricing & Guides',
-    author: 'Ung Electric (Andy & Jake Young)',
+    author: 'Ung Electric (Ung Electric)',
     imageUrl: images.floridaHome,
     content: [
       'One of the most common questions homeowners ask when facing an electrical problem is: *"How much will an electrician cost to fix this?"*',
@@ -141,7 +141,7 @@ export const blogPosts: BlogPost[] = [
       '### The Pitfalls of Open-Ended Hourly Rates ("Time & Materials")',
       'Some contractors quote an hourly rate (typically $125 to $195 per hour) plus parts. The fundamental problem for the homeowner is financial uncertainty: you have no way of knowing whether a technician will take 1 hour or 5 hours to trace a circuit fault. If a technician works slowly, is inexperienced, or makes multiple trips to the supply warehouse, you pay for their inefficiency.',
       '### The Upfront Flat-Rate Advantage (What Ung Electric Uses)',
-      'At Ung Electric, we operate exclusively on **Upfront Flat-Rate Pricing**. After Andy or Jake evaluates your electrical issue on-site, we quote you a firm, guaranteed price before any tools touch your wiring. You know the exact total cost down to the penny—regardless of how long the repair takes.',
+      'At Ung Electric, we operate exclusively on **Transparent Estimates**. After our local team evaluates your electrical issue on-site, we quote you a firm, guaranteed price before any tools touch your wiring. You know the exact total cost down to the penny—regardless of how long the repair takes.',
       '## Distinguishing the Diagnostic Service-Call Fee From Job Costs',
       'A common area of customer confusion is the difference between a **diagnostic service fee** and the **actual repair cost**:',
       '- **Diagnostic Service-Call Fee ($99):** Covers sending a fully equipped mobile service vehicle operated by a licensed master electrician to your home with diagnostic instrumentation (thermal imaging cameras, digital circuit analyzers, multi-meters). Our master electrician evaluates your circuits, identifies the root cause, and provides a guaranteed flat-rate solution.',
@@ -186,7 +186,7 @@ export const blogPosts: BlogPost[] = [
       'While hiring an unlicensed handyman may appear to save $50, electrical work carries extreme liability in Florida. Unlicensed handymen cannot legally pull permits, cannot coordinate FPL utility disconnects, and carry no workers’ compensation insurance—leaving you personally liable for jobsite injuries.',
       'Crucially, unpermitted electrical work can **void your Florida property insurance coverage** if an electrical fire occurs. Always hire a State of Florida Certified Electrical Contractor.',
       '## Request an Honest Upfront Quote',
-      'For dependable, upfront pricing with zero surprises, call Andy and Jake Young at **561-363-0946** or visit our [electrical repair service in Boca Raton](/electrical-repair-boca-raton-fl).'
+      'For dependable, upfront pricing with zero surprises, call Ung Electric at **561-363-0946** or visit our [electrical repair service in Boca Raton](/electrical-repair-boca-raton-fl).'
     ]
   },
 
@@ -200,12 +200,12 @@ export const blogPosts: BlogPost[] = [
     date: '2026-10-12',
     readTime: '8 min read',
     category: 'Panels & Breakers',
-    author: 'Ung Electric (Andy & Jake Young)',
+    author: 'Ung Electric (Ung Electric)',
     imageUrl: images.panelCloseup,
     content: [
       'Your electrical panel (breaker box) is the central nervous system of your home’s power infrastructure. Every kilowatt of electricity powering your air conditioning, kitchen appliances, water heater, and electronics flows through this single metal enclosure.',
       'Under optimal conditions, electrical panels have an operational lifespan of 25 to 30 years. However, in South Florida’s demanding climate—characterized by intense humidity, salt air, and relentless summer air conditioning loads—panels degrade significantly faster.',
-      'Below, master electricians Andy and Jake Young provide a comprehensive symptom checklist, explain the professional evaluation process, review uninsurable panel brands, and outline the steps for a seamless 200A upgrade.',
+      'Below, master electricians Ung Electric provide a comprehensive symptom checklist, explain the professional evaluation process, review uninsurable panel brands, and outline the steps for a seamless 200A upgrade.',
       '## Complete Electrical Panel Symptom Checklist',
       'Review your breaker panel against this diagnostic symptom checklist. If your home exhibits any of these signs, professional evaluation is strongly advised:',
       '- **Audible Buzzing, Sizzling, or Humming:** Circuit breakers should operate in total silence. A continuous buzzing or crackling sound indicates active electrical micro-arcing between breaker clips and the busbar.',
@@ -239,7 +239,7 @@ export const blogPosts: BlogPost[] = [
       '- **Municipal Permitting:** All panel replacements legally require permits from the City of Boca Raton Building Department or Palm Beach County. We prepare calculations, pull permits, and attend the city inspector walkthrough.',
       '- **HOA Documentation:** We provide stamped technical load diagrams and specification cut sheets for your HOA Architectural Review Board.',
       '## Schedule Your Panel Evaluation Today',
-      'Don’t risk insurance cancellation or an electrical fire. Explore our [electrical panel replacement service in Boca Raton](/electrical-panel-service-boca-raton-fl) or call Andy and Jake Young at **561-363-0946** for an upfront, honest evaluation.'
+      'Don’t risk insurance cancellation or an electrical fire. Explore our [electrical panel replacement service in Boca Raton](/electrical-panel-service-boca-raton-fl) or call Ung Electric at **561-363-0946** for an upfront, honest evaluation.'
     ]
   },
 
@@ -253,7 +253,7 @@ export const blogPosts: BlogPost[] = [
     date: '2026-10-10',
     readTime: '8 min read',
     category: 'EV Charging',
-    author: 'Ung Electric (Andy & Jake Young)',
+    author: 'Ung Electric (Ung Electric)',
     imageUrl: images.floridaHome2,
     content: [
       'Congratulations on purchasing your new electric vehicle! Whether you drive a Tesla Model Y, Rivian R1T, Ford Mustang Mach-E, Porsche Taycan, or Hyundai Ioniq, driving electric in South Florida is clean, convenient, and cost-effective.',
@@ -293,7 +293,7 @@ export const blogPosts: BlogPost[] = [
       '## Municipal Permitting in Boca Raton & South Florida',
       'The City of Boca Raton Building Department, Palm Beach County, and Broward County legally require an electrical building permit for all new 240V EV charging circuits. Ung Electric handles all permit paperwork and meets the city inspector for sign-off. Permitted installation also ensures eligibility for FPL EVolution off-peak charging rebates.',
       '## Schedule Your Professional EV Charger Installation',
-      'Protect your home and vehicle with professional installation. Explore our [EV charger installation service in Boca Raton](/ev-charger-installation-boca-raton-fl) or call Andy and Jake Young at **561-363-0946** for an upfront flat-rate quote.'
+      'Protect your home and vehicle with professional installation. Explore our [EV charger installation service in Boca Raton](/ev-charger-installation-boca-raton-fl) or call Ung Electric at **561-363-0946** for an upfront flat-rate quote.'
     ]
   },
 
@@ -307,7 +307,7 @@ export const blogPosts: BlogPost[] = [
     date: '2026-10-21',
     readTime: '8 min read',
     category: 'Pricing & Guides',
-    author: 'Ung Electric (Andy & Jake Young)',
+    author: 'Ung Electric (Ung Electric)',
     imageUrl: images.heroPanel,
     content: [
       'Replacing an electrical panel is one of the most critical structural and safety investments you can make in your Boca Raton home. Whether your panel is buzzing, maxed out with tandem breakers, or flagged for mandatory replacement by an insurance underwriting inspection, knowing the exact investment required is essential.',
@@ -331,7 +331,7 @@ export const blogPosts: BlogPost[] = [
       'Many Boca Raton homeowners replace their electrical panels specifically because Citizens Property Insurance or private carriers threaten cancellation over Federal Pacific, Zinsco, or Challenger panels.',
       'Postponing replacement often results in forced placement into expensive high-risk surplus lines insurance policies that cost $2,000 to $4,000 *more* annually. Upgrading your panel pays for itself quickly through lower insurance premiums and guaranteed policy renewal.',
       '## Schedule Your Upfront Panel Estimate',
-      'Ready to upgrade your home’s electrical foundation? Visit our [electrical panel replacement service in Boca Raton](/electrical-panel-service-boca-raton-fl) or call Andy and Jake Young at **561-363-0946** to schedule your free on-site load evaluation.'
+      'Ready to upgrade your home’s electrical foundation? Visit our [electrical panel replacement service in Boca Raton](/electrical-panel-service-boca-raton-fl) or call Ung Electric at **561-363-0946** to schedule your free on-site load evaluation.'
     ]
   },
 
@@ -345,7 +345,7 @@ export const blogPosts: BlogPost[] = [
     date: '2026-10-19',
     readTime: '7 min read',
     category: 'EV Charging',
-    author: 'Ung Electric (Andy & Jake Young)',
+    author: 'Ung Electric (Ung Electric)',
     imageUrl: images.evCharger,
     content: [
       'Electric vehicle adoption is skyrocketing in Boca Raton, from downtown condos to master-planned communities like The Bridges, Woodfield Country Club, and Boca Falls. However, installing a high-voltage Level 2 charging station involves specific municipal building codes, utility rules, and HOA covenants.',
@@ -366,13 +366,13 @@ export const blogPosts: BlogPost[] = [
       'National Electrical Code Article 625 mandates that EV charging circuits must be sized for continuous duty (125% of the charger\'s rated output):',
       '- A **48-amp charger** (e.g. Tesla Wall Connector or ChargePoint Home Flex) draws 48A continuously, requiring a **60-amp breaker** and #6 AWG copper THHN conductors.',
       '- A **40-amp charger** requires a **50-amp breaker** and #8 or #6 AWG copper wire.',
-      'Before installation, Andy or Jake Young performs an NEC Article 220 load calculation to ensure your main panel capacity has adequate headroom without risking main breaker trips.',
+      'Before installation, Ung Electric performs an NEC Article 220 load calculation to ensure your main panel capacity has adequate headroom without risking main breaker trips.',
       '## 4. Conduit Routing Through Concrete Block (CBS) Construction',
       'Most Boca Raton homes are constructed with solid Concrete Block Structure (CBS) exterior walls. Routing heavy-gauge wiring requires specialized techniques:',
       '- Using clean, precision-bent Electrical Metallic Tubing (EMT) or rigid schedule 80 PVC conduit.',
       '- Sealing all exterior wall penetrations with silicone and duct seal to maintain your home’s hurricane envelope and prevent moisture entry.',
       '## Schedule Your Boca Raton EV Charger Installation',
-      'Ensure your home EV charging station is installed safely and to full Florida code. Visit our [EV charger installation service in Boca Raton](/ev-charger-installation-boca-raton-fl) or call Andy and Jake Young at **561-363-0946**.'
+      'Ensure your home EV charging station is installed safely and to full Florida code. Visit our [EV charger installation service in Boca Raton](/ev-charger-installation-boca-raton-fl) or call Ung Electric at **561-363-0946**.'
     ]
   },
 
@@ -386,7 +386,7 @@ export const blogPosts: BlogPost[] = [
     date: '2026-10-17',
     readTime: '6 min read',
     category: 'Outlets & Switches',
-    author: 'Ung Electric (Andy & Jake Young)',
+    author: 'Ung Electric (Ung Electric)',
     imageUrl: images.outletInstall,
     content: [
       'Ground Fault Circuit Interrupter (GFCI) receptacles are your home’s primary defense against lethal electric shocks. Designed for wet areas like kitchens, bathrooms, laundry rooms, and outdoor lanais, a GFCI constantly monitors the balance of electrical current flowing between the hot and neutral conductors.',
@@ -413,7 +413,7 @@ export const blogPosts: BlogPost[] = [
       '- Plugs fit loosely and fall out easily.',
       '- Outdoor receptacles are not marked with the mandatory **WR (Weather-Resistant)** stamp.',
       '## Professional GFCI Installation & Repair',
-      'Need help resolving stubborn GFCI issues? Explore our [outlet repair service in Boca Raton](/outlet-repair-boca-raton-fl) or call Andy and Jake Young at **561-363-0946** for prompt flat-rate service.'
+      'Need help resolving stubborn GFCI issues? Explore our [outlet repair service in Boca Raton](/outlet-repair-boca-raton-fl) or call Ung Electric at **561-363-0946** for prompt flat-rate service.'
     ]
   },
 
@@ -427,11 +427,11 @@ export const blogPosts: BlogPost[] = [
     date: '2026-10-14',
     readTime: '7 min read',
     category: 'Panels & Breakers',
-    author: 'Ung Electric (Andy & Jake Young)',
+    author: 'Ung Electric (Ung Electric)',
     imageUrl: images.panelCloseup,
     content: [
       'Few electrical occurrences are as disruptive as a circuit breaker that repeatedly shuts down power to your living room, kitchen, or home office. While your initial reaction might be frustration with the breaker, remember: **a tripping circuit breaker is doing its job.** It is an automated safety device designed to cut power before overloaded wires reach ignition temperatures inside your walls.',
-      'However, if a circuit breaker trips repeatedly, forcing it to reset without diagnosing the underlying cause creates a severe fire hazard. Below, master electricians Andy and Jake Young explain the four distinct reasons breakers trip and how to diagnose them safely.',
+      'However, if a circuit breaker trips repeatedly, forcing it to reset without diagnosing the underlying cause creates a severe fire hazard. Below, master electricians Ung Electric explain the four distinct reasons breakers trip and how to diagnose them safely.',
       '## The 4 Primary Causes of Tripped Circuit Breakers',
       '### 1. Circuit Overload (Most Common)',
       '- **What Happens:** You are drawing more total amperage than the circuit is engineered to deliver. For example, running an 1,800-watt hair dryer (15 amps) and a space heater (12.5 amps) simultaneously on a single 15-amp branch circuit draws 27.5 amps.',
@@ -461,7 +461,7 @@ export const blogPosts: BlogPost[] = [
       '- The breaker handle feels spongy, loose, or will not latch into the ON position.',
       '- Breakers in your panel are obsolete Federal Pacific, Zinsco, or Challenger models.',
       '## Professional Diagnostic Troubleshooting',
-      'Stop guessing at mystery breaker trips. Visit our [circuit breaker repair service in Boca Raton](/breaker-repair-boca-raton-fl) or call Andy and Jake Young at **561-363-0946** for fast, reliable diagnostics.'
+      'Stop guessing at mystery breaker trips. Visit our [circuit breaker repair service in Boca Raton](/breaker-repair-boca-raton-fl) or call Ung Electric at **561-363-0946** for fast, reliable diagnostics.'
     ]
   },
 
@@ -475,7 +475,7 @@ export const blogPosts: BlogPost[] = [
     date: '2026-10-13',
     readTime: '7 min read',
     category: 'Panels & Breakers',
-    author: 'Ung Electric (Andy & Jake Young)',
+    author: 'Ung Electric (Ung Electric)',
     imageUrl: images.electricianPanel,
     content: [
       'When lights flicker or an outlet stops working, homeowners often wonder: *Can this be resolved with a simple electrical repair, or am I looking at a full electrical panel replacement?*',
@@ -516,7 +516,7 @@ export const blogPosts: BlogPost[] = [
       '- **Multiple rooms flickering when AC compressor starts:** Panel Inspection / Busbar Service ($350 – $750)',
       '- **Challenger, Zinsco, or FPE panel present:** Complete 200A Panel Replacement ($2,450 – $4,200)',
       '- **Main panel buzzing or enclosure hot to touch:** Emergency Panel Replacement ($2,600 – $4,400)',
-      '## Get an Honest Safety Evaluation from Andy & Jake Young',
+      '## Get an Honest Safety Evaluation from Ung Electric',
       'At Ung Electric, we will never sell you an expensive panel replacement when a simple repair will solve your problem safely. Call us today at **561-363-0946** to schedule an honest on-site diagnostic inspection.'
     ]
   },
@@ -531,11 +531,11 @@ export const blogPosts: BlogPost[] = [
     date: '2026-10-11',
     readTime: '8 min read',
     category: 'Surge & Storm Defense',
-    author: 'Ung Electric (Andy & Jake Young)',
+    author: 'Ung Electric (Ung Electric)',
     imageUrl: images.generator,
     content: [
       'In South Florida, hurricane season brings powerful tropical storms, intense localized flooding, and sustained utility outages. While the immediate focus during a storm is shuttering windows and staying safe, the aftermath of a major storm presents severe, hidden electrical dangers.',
-      'Electrocution and post-storm electrical fires are among the leading causes of injury after hurricanes pass. Below, master electricians Andy and Jake Young provide essential post-storm safety guidance on handling flooded electrical panels, downed power lines, and safe generator hookups.',
+      'Electrocution and post-storm electrical fires are among the leading causes of injury after hurricanes pass. Below, master electricians Ung Electric provide essential post-storm safety guidance on handling flooded electrical panels, downed power lines, and safe generator hookups.',
       '## 1. Handling Water Intrusion & Flooded Electrical Equipment',
       'Driving storm winds often force rainwater through exterior meter enclosures, damaged weatherheads, or flooded garages:',
       '- **Never Touch a Wet Electrical Panel:** If floodwaters have reached your electrical panel, or if water is actively dripping from the enclosure, **DO NOT touch the panel or stand in water near it.** The water can energize the entire surrounding area.',
@@ -559,7 +559,7 @@ export const blogPosts: BlogPost[] = [
       '- Once grid power is restored and stable, turn on your major appliances one at a time over several minutes to avoid massive inrush demand.',
       '- Ensure your home is protected with an approved [whole-house surge protective device](/surge-protection-boca-raton-fl).',
       '## Emergency Electrical Service in Boca Raton',
-      'Facing storm damage, a ripped weatherhead, or water in your electrical panel? Call Andy and Jake Young at **561-363-0946** for rapid [emergency electrical service in Boca Raton](/emergency-electrician-boca-raton-fl).'
+      'Facing storm damage, a ripped weatherhead, or water in your electrical panel? Call Ung Electric at **561-363-0946** for rapid [emergency electrical service in Boca Raton](/emergency-electrician-boca-raton-fl).'
     ]
   },
   // =========================================================================
@@ -572,7 +572,7 @@ export const blogPosts: BlogPost[] = [
     date: '2026-12-01',
     readTime: '7 min read',
     category: 'Hurricane Preparedness',
-    author: 'Ung Electric (Andy & Jake Young)',
+    author: 'Ung Electric (Ung Electric)',
     imageUrl: '/images/generator-installation-boca-raton.jpg',
     content: [
       'When tropical storms or hurricanes knock out Florida Power & Light (FPL) service across Palm Beach and Broward Counties, having a reliable home backup generator is essential—especially for keeping central air conditioning, refrigerators, and medical equipment running.',
@@ -587,9 +587,9 @@ export const blogPosts: BlogPost[] = [
       '- **Best for:** Homeowners seeking whole-panel flexibility for thousands less than a permanent standby system.',
       '- **Safety:** Physically prevents utility and generator power from being energized simultaneously, eliminating lethal backfeeding.',
       '## Permits & Florida Building Code Requirements',
-      'In Boca Raton, Parkland, and Delray Beach, both standby transfer switches and portable generator interlock kits require a municipal electrical permit and inspection. Master electricians Andy and Jake Young handle all load calculations, permitting, and testing.',
+      'In Boca Raton, Parkland, and Delray Beach, both standby transfer switches and portable generator interlock kits require a municipal electrical permit and inspection. Master electricians Ung Electric handle all load calculations, permitting, and testing.',
       '## Schedule Your Generator Consultation',
-      'Ready to prepare your home before the next storm? Call Ung Electric at **561-363-0946** or visit our [Boca Raton generator installation page](/generator-installation-boca-raton-fl) for upfront flat-rate pricing.'
+      'Ready to prepare your home before the next storm? Call Ung Electric at **561-363-0946** or visit our [Boca Raton generator installation page](/generator-installation-boca-raton-fl) for transparent estimates.'
     ]
   }
 ];

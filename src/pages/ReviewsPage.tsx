@@ -35,7 +35,7 @@ export default function ReviewsPage() {
   const [selectedFilter, setSelectedFilter] = useState<string>('all');
 
   const metaTitle = `Customer Reviews | ${site.name} | Boca Raton Electrician`;
-  const metaDescription = `Read 47+ real Google reviews with a 4.9 rating for Ung Electric See why Boca Raton homeowners trust Andy & Jake Young for residential repairs, panels, and EV chargers.`;
+  const metaDescription = `Read 47+ real Google reviews with a 4.9 rating for Ung Electric See why Boca Raton homeowners trust Ung Electric for residential repairs, panels, and EV chargers.`;
 
   const filteredReviews = selectedFilter === 'all'
     ? reviews
@@ -68,7 +68,7 @@ export default function ReviewsPage() {
             Customer Reviews & Experiences
           </h1>
           <p className="text-lg sm:text-xl text-neutral-200 max-w-2xl mx-auto mb-8 leading-relaxed">
-            Discover why homeowners across Boca Raton, Delray Beach, and South Florida trust father-and-son team Andy & Jake Young for all residential electrical needs.
+            Discover why homeowners across Boca Raton, Delray Beach, and South Florida trust father-and-son team Ung Electric for all residential electrical needs.
           </p>
           
           {/* Google Business Rating Badge */}
@@ -111,7 +111,7 @@ export default function ReviewsPage() {
             </div>
             <div className="flex items-center justify-center gap-2">
               <CheckCircle2 className="h-4 w-4 text-accent-400" />
-              <span>Upfront Flat-Rate Pricing</span>
+              <span>Transparent Estimates</span>
             </div>
           </div>
         </div>
@@ -203,7 +203,7 @@ export default function ReviewsPage() {
                 Ready for Honest, 5-Star Electrical Craftsmanship?
               </h2>
               <p className="text-neutral-200 text-sm leading-relaxed">
-                You speak directly with Andy or Jake Young. We provide clear upfront flat-rate pricing, respectful in-home service, and guaranteed code compliance on every job.
+                You speak directly with Ung Electric. We provide clear transparent estimates, respectful in-home service, and guaranteed code compliance on every job.
               </p>
             </div>
             <div className="flex flex-col sm:flex-row gap-3 w-full md:w-auto flex-shrink-0">

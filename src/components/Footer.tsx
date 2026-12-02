@@ -18,11 +18,11 @@ export default function Footer() {
               <span className="font-display font-bold text-lg text-white">Ung Electric</span>
             </Link>
             <p className="text-sm text-neutral-400 leading-relaxed mb-4">
-              Owner-operated residential electrical contractor run by father-and-son master electricians Andy & Jake Young. Serving Boca Raton and South Florida with upfront flat-rate pricing.
+              Connecting homeowners in Boca Raton and South Florida with independent local residential electrical service providers.
             </p>
             
             <div className="flex flex-col space-y-2 mb-4">
-              <Link to="/about" className="text-sm text-neutral-400 hover:text-primary-400 transition-colors">About Andy & Jake Young</Link>
+              <Link to="/about" className="text-sm text-neutral-400 hover:text-primary-400 transition-colors">About Us</Link>
               <Link to="/faqs" className="text-sm text-neutral-400 hover:text-primary-400 transition-colors">Frequently Asked Questions</Link>
             </div>
             
@@ -89,7 +89,7 @@ export default function Footer() {
               </li>
               <li className="flex items-start gap-2">
                 <MapPin className="h-4 w-4 mt-0.5 text-primary-400 flex-shrink-0" />
-                <span className="text-neutral-400">Headquarters: {site.mainLocation}, {site.mainStateAbbr} 33433 (SAB Mobile Dispatch)</span>
+                <span className="text-neutral-400">Service Area: {site.mainLocation}, {site.mainStateAbbr} & South Florida</span>
               </li>
               <li className="pt-2 border-t border-neutral-800">
                 <p className="text-neutral-300 font-medium">Operating Hours:</p>
@@ -110,13 +110,13 @@ export default function Footer() {
           <div className="flex items-start gap-3 p-4 bg-neutral-800/60 rounded-xl mb-6 border border-neutral-700/50">
             <ShieldCheck className="h-5 w-5 text-accent-400 flex-shrink-0 mt-0.5" />
             <p className="text-xs text-neutral-300 leading-relaxed">
-              <strong className="text-white">Verified Contractor Status:</strong> {site.name} is a Florida Certified Electrical Contractor ({site.licenseStatus}) carrying {site.insuranceCoverage} General Liability and Workers' Compensation coverage. Work is performed directly by owners Andy Young & Jake Young with an exclusive focus on residential single-family homes, townhomes, and condominiums across Palm Beach and Broward Counties.
+              <strong className="text-white">Referral Disclosure:</strong> {site.name} is a referral service that connects callers with independent local electrical service providers and may receive compensation from providers for calls or leads generated through this site.
             </p>
           </div>
 
           <div className="flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-neutral-500">
             <p>© {new Date().getFullYear()} {site.name}. All rights reserved.</p>
-            <p>Accurate NAP: {site.name} • {site.phone} • {site.mainLocation}, {site.mainStateAbbr} 33433</p>
+            <p>{site.name} • {site.phone} • South Florida</p>
           </div>
         </div>
       </div>

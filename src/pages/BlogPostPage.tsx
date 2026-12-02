@@ -68,7 +68,7 @@ export default function BlogPostPage() {
     image: `${site.domain}${post.imageUrl}`,
     author: {
       '@type': 'Organization',
-      name: `${site.name} (Andy & Jake Young)`,
+      name: `${site.name} (Ung Electric)`,
       url: site.domain
     },
     publisher: {
@@ -200,13 +200,13 @@ export default function BlogPostPage() {
               </div>
               <div>
                 <div className="flex items-center gap-2">
-                  <h3 className="font-bold text-lg text-neutral-900 font-display">Andy Young & Jake Young</h3>
+                  <h3 className="font-bold text-lg text-neutral-900 font-display">Ung Electric</h3>
                   <span className="text-xs px-2 py-0.5 rounded-full bg-accent-100 text-accent-800 font-semibold">
                     Master Electricians
                   </span>
                 </div>
                 <p className="text-sm text-neutral-600 mt-1 leading-relaxed">
-                  Andy and Jake are the father-and-son team behind Ung Electric, a Florida State Certified Electrical Contractor based in Boca Raton, FL. With over 10 years of hands-on experience, they specialize in residential panel upgrades, Level 2 EV charging, and whole-house surge protection.
+                  our local team are the father-and-son team behind Ung Electric, a Florida State Certified Electrical Contractor based in Boca Raton, FL. With over 10 years of hands-on experience, they specialize in residential panel upgrades, Level 2 EV charging, and whole-house surge protection.
                 </p>
                 <div className="mt-3 flex flex-wrap items-center gap-4 text-xs text-neutral-500">
                   <span>Florida Licensed & Insured</span>
@@ -227,7 +227,7 @@ export default function BlogPostPage() {
               <span className="text-xs font-bold uppercase tracking-wider text-accent-400">South Florida Electrical Services</span>
               <h2 className="text-2xl font-bold font-display mt-1 text-white">Have Questions About Your Home's Wiring?</h2>
               <p className="text-neutral-300 text-sm mt-2 max-w-xl">
-                Speak directly with Andy or Jake Young. We provide honest safety evaluations, upfront flat-rate pricing, and guaranteed workmanship throughout Boca Raton and South Florida.
+                Speak directly with Ung Electric. We provide honest safety evaluations, transparent estimates, and guaranteed workmanship throughout Boca Raton and South Florida.
               </p>
             </div>
             <div className="flex flex-col sm:flex-row items-center gap-3 w-full sm:w-auto flex-shrink-0">
