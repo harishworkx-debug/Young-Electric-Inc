@@ -30,16 +30,16 @@ export default function LocationPage({
 
   const metaDescription = isPrimary
     ? `Looking for a top-rated licensed electrician in Boca Raton, FL? Andy & Jake Young provide 200A panel upgrades, EV chargers & repairs. Call ${site.phone}.`
-    : `Looking for a licensed residential electrician in ${location.name}, ${location.stateAbbr}? Young Electric Inc provides expert home repairs, 200A panel upgrades, EV chargers, and safety inspections. Call ${site.phone}.`;
+    : `Looking for a licensed residential electrician in ${location.name}, ${location.stateAbbr}? Ung Electric provides expert home repairs, 200A panel upgrades, EV chargers, and safety inspections. Call ${site.phone}.`;
 
   const faqsToUse = location.localFaqs || [
     {
       q: `Do you provide residential electrical services in ${location.name}, ${location.stateAbbr}?`,
-      a: `Yes. Young Electric Inc is a fully licensed and insured electrical contractor dispatched directly to homes throughout ${location.name}. Call ${site.phone} to schedule service.`
+      a: `Yes. Ung Electric is a fully licensed and insured electrical contractor dispatched directly to homes throughout ${location.name}. Call ${site.phone} to schedule service.`
     },
     {
       q: `Are you a licensed and insured electrical contractor?`,
-      a: `Yes, Young Electric Inc is a Florida State Certified Electrical Contractor carrying $2,000,000 in general liability insurance and workers' compensation coverage.`
+      a: `Yes, Ung Electric is a Florida State Certified Electrical Contractor carrying $2,000,000 in general liability insurance and workers' compensation coverage.`
     },
     {
       q: `How quickly can you dispatch to ${location.name}?`,
@@ -132,7 +132,7 @@ export default function LocationPage({
             
             <p className="text-lg text-neutral-200 mb-8 leading-relaxed">
               {isPrimary
-                ? 'Searching for a licensed residential electrician in Boca Raton? Young Electric Inc is your neighborhood, family-owned electrical contractor headquartered right here in Boca Raton. Founded and operated by master electricians Andy and Jake Young, we deliver code-compliant home repairs, 200A panel upgrades, EV chargers, and 24/7 emergency service.'
+                ? 'Searching for a licensed residential electrician in Boca Raton? Ung Electric is your neighborhood, family-owned electrical contractor headquartered right here in Boca Raton. Founded and operated by master electricians Andy and Jake Young, we deliver code-compliant home repairs, 200A panel upgrades, EV chargers, and 24/7 emergency service.'
                 : location.description}
             </p>
 
@@ -192,7 +192,7 @@ export default function LocationPage({
                     Your Neighborhood Residential Electrician in Boca Raton
                   </h2>
                   <p className="text-sm text-neutral-200 leading-relaxed mb-6">
-                    Boca Raton is our home. When you call Young Electric Inc, you deal directly with master electricians Andy and Jake Young. We live, work, and operate right here in Boca Raton, meaning faster response times, zero travel surcharges, and total familiarity with the City of Boca Raton Building Division inspection requirements.
+                    Boca Raton is our home. When you call Ung Electric, you deal directly with master electricians Andy and Jake Young. We live, work, and operate right here in Boca Raton, meaning faster response times, zero travel surcharges, and total familiarity with the City of Boca Raton Building Division inspection requirements.
                   </p>
 
                   <div className="grid sm:grid-cols-2 gap-3 text-sm">

@@ -206,7 +206,7 @@ export default function ServicePage({ service }: { service: Service }) {
       <section className="section bg-white border-b border-neutral-100">
         <div className="container-page">
           <div className="text-center mb-12">
-            <span className="text-xs font-bold uppercase tracking-wider text-primary-600">Why Young Electric Inc</span>
+            <span className="text-xs font-bold uppercase tracking-wider text-primary-600">Why Ung Electric</span>
             <h2 className="mt-2 text-3xl md:text-4xl font-bold font-display text-neutral-900">
               Key Advantages for South Florida Homeowners
             </h2>
@@ -532,7 +532,7 @@ export default function ServicePage({ service }: { service: Service }) {
                       <div className="p-3 bg-white rounded-xl border border-primary-200 text-xs text-primary-900 space-y-1.5">
                         <div className="flex items-center gap-2 font-semibold">
                           <CheckCircle2 className="h-4 w-4 text-success-600 flex-shrink-0" />
-                          <span>Turn-Key Permitting: Young Electric Inc handles all municipal applications, load calculations, and inspections.</span>
+                          <span>Turn-Key Permitting: Ung Electric handles all municipal applications, load calculations, and inspections.</span>
                         </div>
                         <div className="flex items-center gap-2 font-semibold">
                           <CheckCircle2 className="h-4 w-4 text-success-600 flex-shrink-0" />

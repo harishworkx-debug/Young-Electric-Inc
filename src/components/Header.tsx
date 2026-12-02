@@ -51,7 +51,7 @@ export default function Header() {
                 <Zap className="h-6 w-6 lg:h-7 lg:w-7 text-accent-400" fill="currentColor" />
               </div>
               <div>
-                <span className="block font-display font-bold text-lg lg:text-xl text-neutral-900 leading-tight">Young Electric Inc</span>
+                <span className="block font-display font-bold text-lg lg:text-xl text-neutral-900 leading-tight">Ung Electric</span>
                 <span className="block text-xs text-neutral-500 leading-tight">Licensed Residential Electrical Contractor</span>
               </div>
             </Link>
@@ -148,9 +148,6 @@ export default function Header() {
               </Link>
               <Link to="/faqs" className="px-4 py-2 text-sm font-medium text-neutral-700 hover:text-primary-600 hover:bg-primary-50 rounded-lg transition-colors">
                 FAQs
-              </Link>
-              <Link to="/reviews" className="px-4 py-2 text-sm font-medium text-neutral-700 hover:text-primary-600 hover:bg-primary-50 rounded-lg transition-colors">
-                Reviews
               </Link>
               <Link to="/contact" className="px-4 py-2 text-sm font-medium text-neutral-700 hover:text-primary-600 hover:bg-primary-50 rounded-lg transition-colors">
                 Contact
@@ -255,13 +252,6 @@ export default function Header() {
                 FAQs
               </Link>
               <Link
-                to="/reviews"
-                onClick={() => setMobileOpen(false)}
-                className="block px-4 py-3 text-sm font-medium text-neutral-700 hover:text-primary-600 hover:bg-primary-50 rounded-lg transition-colors"
-              >
-                Reviews
-              </Link>
-              <Link
                 to="/contact"
                 onClick={() => setMobileOpen(false)}
                 className="block px-4 py-3 text-sm font-medium text-neutral-700 hover:text-primary-600 hover:bg-primary-50 rounded-lg transition-colors"
@@ -286,7 +276,7 @@ export default function Header() {
           <a
             href={site.phoneRaw}
             onClick={() => trackPhoneCall('mobile_sticky_bottom_bar')}
-            aria-label={`Call Young Electric Inc at ${site.phone}`}
+            aria-label={`Call Ung Electric at ${site.phone}`}
             className="btn-call text-xs sm:text-sm py-3 justify-center shadow-md font-bold"
           >
             <Phone className="h-4 w-4" fill="currentColor" />

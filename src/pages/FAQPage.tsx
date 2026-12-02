@@ -17,7 +17,7 @@ export default function FAQPage() {
   return (
     <>
       <SEO
-        title="Frequently Asked Questions | Young Electric Inc"
+        title="Frequently Asked Questions | Ung Electric"
         description="Find answers to common questions about our residential electrical services in Boca Raton, FL."
         canonicalPath="/faqs"
         schema={[faqSchema]}

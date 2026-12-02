@@ -31,7 +31,6 @@ const routes = [
   '/about/',
   '/faqs/',
   '/contact/',
-  '/reviews/',
   '/blog/'
 ];
 

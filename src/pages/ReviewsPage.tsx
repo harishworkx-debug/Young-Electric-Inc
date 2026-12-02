@@ -35,7 +35,7 @@ export default function ReviewsPage() {
   const [selectedFilter, setSelectedFilter] = useState<string>('all');
 
   const metaTitle = `Customer Reviews | ${site.name} | Boca Raton Electrician`;
-  const metaDescription = `Read 47+ real Google reviews with a 4.9 rating for Young Electric Inc. See why Boca Raton homeowners trust Andy & Jake Young for residential repairs, panels, and EV chargers.`;
+  const metaDescription = `Read 47+ real Google reviews with a 4.9 rating for Ung Electric See why Boca Raton homeowners trust Andy & Jake Young for residential repairs, panels, and EV chargers.`;
 
   const filteredReviews = selectedFilter === 'all'
     ? reviews
@@ -198,7 +198,7 @@ export default function ReviewsPage() {
           {/* CTA Box */}
           <div className="mt-16 p-8 rounded-3xl bg-gradient-to-br from-primary-900 via-primary-950 to-neutral-900 text-white shadow-2xl flex flex-col md:flex-row items-center justify-between gap-8">
             <div className="max-w-xl">
-              <span className="text-xs font-bold uppercase tracking-wider text-accent-400">Experience the Young Electric Standard</span>
+              <span className="text-xs font-bold uppercase tracking-wider text-accent-400">Experience the Ung Electric Standard</span>
               <h2 className="text-2xl sm:text-3xl font-bold font-display mt-2 mb-3">
                 Ready for Honest, 5-Star Electrical Craftsmanship?
               </h2>

@@ -13,7 +13,7 @@ export default function AboutPage() {
     <>
       <SEO
         title={`About ${site.name} | Family-Owned Licensed Electricians in Boca Raton, FL`}
-        description={`Learn about Young Electric Inc, a family-owned electrical contractor run by Andy and Jake Young. Over 10 years serving Boca Raton and South Florida with certified licensing, $2M insurance, and 5-star workmanship.`}
+        description={`Learn about Ung Electric, a family-owned electrical contractor run by Andy and Jake Young. Over 10 years serving Boca Raton and South Florida with certified licensing, $2M insurance, and 5-star workmanship.`}
         canonicalPath="/about"
       />
 
@@ -30,7 +30,7 @@ export default function AboutPage() {
               Who We Are: Dedicated Craftsmanship by Andy & Jake Young
             </h1>
             <p className="text-lg text-neutral-200 leading-relaxed mb-8">
-              Young Electric Inc is not a broker, lead referral network, or distant franchise. We are a licensed, family-operated residential electrical contractor based in Boca Raton, Florida. When you call our office, you speak directly with Andy or Jake Young—the electricians who personally inspect, repair, and guarantee your home’s electrical system.
+              Ung Electric is not a broker, lead referral network, or distant franchise. We are a licensed, family-operated residential electrical contractor based in Boca Raton, Florida. When you call our office, you speak directly with Andy or Jake Young—the electricians who personally inspect, repair, and guarantee your home’s electrical system.
             </p>
             <div className="flex flex-wrap gap-4">
               <a 
@@ -107,16 +107,16 @@ export default function AboutPage() {
         <div className="container-page">
           <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
             <div>
-              <span className="text-xs font-bold uppercase tracking-wider text-primary-600">The Young Electric Story</span>
+              <span className="text-xs font-bold uppercase tracking-wider text-primary-600">The Ung Electric Story</span>
               <h2 className="mt-2 text-3xl font-bold font-display text-neutral-900 mb-6">
                 Built on Trust, Fair Pricing, and Family Integrity
               </h2>
               <div className="space-y-4 text-neutral-700 leading-relaxed text-sm sm:text-base">
                 <p>
-                  For over a decade, Andy Young and his son Jake have served homeowners across Boca Raton, Delray Beach, Parkland, Coral Springs, and neighboring South Florida communities. Having seen homeowners struggle with national franchise dispatchers and commissioned salespeople pushing unnecessary panel overhauls, Andy and Jake founded Young Electric Inc on a simpler, more honest foundation.
+                  For over a decade, Andy Young and his son Jake have served homeowners across Boca Raton, Delray Beach, Parkland, Coral Springs, and neighboring South Florida communities. Having seen homeowners struggle with national franchise dispatchers and commissioned salespeople pushing unnecessary panel overhauls, Andy and Jake founded Ung Electric on a simpler, more honest foundation.
                 </p>
                 <p>
-                  When you invite Young Electric into your home, you are working directly with the business owners. Jake handles field diagnosis and installations with obsessive attention to wire-dressing, torque specs, and code compliance. Andy oversees customer care, load calculations, and municipal permitting.
+                  When you invite Ung Electric into your home, you are working directly with the business owners. Jake handles field diagnosis and installations with obsessive attention to wire-dressing, torque specs, and code compliance. Andy oversees customer care, load calculations, and municipal permitting.
                 </p>
                 <p>
                   We focus exclusively on <strong>residential electrical services</strong>. By keeping our team nimble, specialized, and family-operated, we offer personal accountability that large commercial outfits and lead-referral middlemen simply cannot match.
@@ -176,7 +176,7 @@ export default function AboutPage() {
               Service-Area Business (SAB) Model Explained
             </h2>
             <p className="mt-3 text-sm text-neutral-600 leading-relaxed">
-              Young Electric Inc operates as a mobile <strong>Service-Area Electrical Contractor</strong> based in Boca Raton, Florida. We dispatch fully stocked service vehicles directly to residential customer homes across Palm Beach and Broward Counties. Because we perform all work directly on-site at your residence, we do not operate a walk-in retail counter—ensuring all our resources remain dedicated to on-site service calls.
+              Ung Electric operates as a mobile <strong>Service-Area Electrical Contractor</strong> based in Boca Raton, Florida. We dispatch fully stocked service vehicles directly to residential customer homes across Palm Beach and Broward Counties. Because we perform all work directly on-site at your residence, we do not operate a walk-in retail counter—ensuring all our resources remain dedicated to on-site service calls.
             </p>
           </div>
 

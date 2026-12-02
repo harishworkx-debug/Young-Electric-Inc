@@ -8,7 +8,7 @@ export default function BlogPage() {
   return (
     <>
       <SEO
-        title="Electrical Tips & Resources | Young Electric Inc"
+        title="Electrical Tips & Resources | Ung Electric"
         description="Helpful guides and resources about residential electrical systems, safety tips, and maintaining your home's electrical panel."
         canonicalPath="/blog"
       />

@@ -27,7 +27,7 @@ export default function ContactPage() {
     <>
       <SEO
         title={`Contact ${site.name} | Licensed Electrician Boca Raton, FL`}
-        description={`Contact Young Electric Inc directly at 561-363-0946. Speak with owners Andy or Jake Young. Licensed Florida electrical contractor serving Boca Raton, Delray Beach, Parkland, Coral Springs, and South Florida.`}
+        description={`Contact Ung Electric directly at 561-363-0946. Speak with owners Andy or Jake Young. Licensed Florida electrical contractor serving Boca Raton, Delray Beach, Parkland, Coral Springs, and South Florida.`}
         canonicalPath="/contact"
         schema={[localBusinessSchema]}
       />
@@ -43,7 +43,7 @@ export default function ContactPage() {
               Direct Owner Contact • Speak With Andy or Jake
             </span>
             <h1 className="font-display text-3xl sm:text-4xl lg:text-5xl font-bold mb-4 text-balance leading-tight">
-              Contact Young Electric Inc
+              Contact Ung Electric
             </h1>
             <p className="text-lg text-neutral-200 mb-8 leading-relaxed">
               Have an electrical emergency, planning a 200A panel upgrade, or need an EV charger installed? Speak directly with master electricians Andy or Jake Young.
@@ -52,7 +52,7 @@ export default function ContactPage() {
               <a 
                 href={site.phoneRaw} 
                 onClick={() => trackPhoneCall('contact_page_hero')}
-                aria-label={`Call Young Electric Inc at ${site.phone}`}
+                aria-label={`Call Ung Electric at ${site.phone}`}
                 className="btn-call text-base sm:text-lg px-8 py-4 justify-center shadow-lg"
               >
                 <Phone className="h-5 w-5" />
@@ -79,7 +79,7 @@ export default function ContactPage() {
                   Fast, Dependable Communication
                 </h2>
                 <p className="text-neutral-600 text-sm leading-relaxed mb-6">
-                  At Young Electric Inc, you speak directly with the electricians who evaluate and complete the work. We provide upfront flat-rate pricing, clear timelines, and immediate phone diagnostics.
+                  At Ung Electric, you speak directly with the electricians who evaluate and complete the work. We provide upfront flat-rate pricing, clear timelines, and immediate phone diagnostics.
                 </p>
               </div>
 
@@ -88,7 +88,7 @@ export default function ContactPage() {
                 <a 
                   href={site.phoneRaw} 
                   onClick={() => trackPhoneCall('contact_page_card')}
-                  aria-label={`Call Young Electric Inc at ${site.phone}`}
+                  aria-label={`Call Ung Electric at ${site.phone}`}
                   className="flex items-center gap-4 p-5 card-hover border border-neutral-200 shadow-sm rounded-2xl group"
                 >
                   <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-success-100 flex-shrink-0 group-hover:scale-105 transition-transform">
@@ -306,20 +306,8 @@ export default function ContactPage() {
                 )}
               </div>
 
-              {/* Map & Google Business Profile Card */}
+              {/* Service Area Card */}
               <div className="card overflow-hidden border border-neutral-200 shadow-sm rounded-3xl">
-                <div className="aspect-w-16 aspect-h-9 w-full">
-                  <iframe
-                    src={site.mapEmbed}
-                    width="100%"
-                    height="320"
-                    style={{ border: 0 }}
-                    allowFullScreen
-                    loading="lazy"
-                    referrerPolicy="no-referrer-when-downgrade"
-                    title={`Google Maps - ${site.name} in ${site.mainLocation}, ${site.mainStateAbbr}`}
-                  />
-                </div>
                 <div className="p-6 bg-white flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
                   <div>
                     <h4 className="font-bold text-base text-neutral-900">Boca Raton Dispatch Base</h4>
@@ -328,13 +316,10 @@ export default function ContactPage() {
                     </p>
                   </div>
                   <a
-                    href={site.mapsUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
+                    href={site.phoneRaw}
                     className="btn-outline text-xs px-4 py-2.5 flex-shrink-0"
                   >
-                    <ExternalLink className="h-3.5 w-3.5" />
-                    Verify Google Listing
+                    Call {site.phone}
                   </a>
                 </div>
               </div>

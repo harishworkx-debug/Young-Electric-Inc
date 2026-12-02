@@ -30,7 +30,7 @@ export default function CTASection({
             <a 
               href={site.phoneRaw} 
               onClick={() => trackPhoneCall('cta_section')}
-              aria-label={`Call Young Electric Inc at ${site.phone}`}
+              aria-label={`Call Ung Electric at ${site.phone}`}
               className="btn-call text-base sm:text-lg px-8 py-4 w-full sm:w-auto justify-center shadow-xl"
             >
               <Phone className="h-5 w-5" />

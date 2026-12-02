@@ -1,7 +1,6 @@
 import { Link } from 'react-router-dom';
-import { Phone, Zap, Mail, MapPin, ShieldCheck, Star } from 'lucide-react';
+import { Phone, Zap, Mail, MapPin, ShieldCheck } from 'lucide-react';
 import { site, services, locations } from '@/data/siteData';
-import { reviewStats } from '@/data/reviews';
 import { trackPhoneCall } from '@/utils/analytics';
 
 export default function Footer() {
@@ -16,33 +15,14 @@ export default function Footer() {
               <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-primary-600">
                 <Zap className="h-6 w-6 text-accent-400" fill="currentColor" />
               </div>
-              <span className="font-display font-bold text-lg text-white">Young Electric Inc</span>
+              <span className="font-display font-bold text-lg text-white">Ung Electric</span>
             </Link>
             <p className="text-sm text-neutral-400 leading-relaxed mb-4">
               Owner-operated residential electrical contractor run by father-and-son master electricians Andy & Jake Young. Serving Boca Raton and South Florida with upfront flat-rate pricing.
             </p>
             
-            {/* Reviews Trust Badge */}
-            <div className="mb-4 p-3 bg-neutral-800/80 rounded-xl border border-neutral-700/60 inline-block">
-              <div className="flex items-center gap-1.5 mb-1">
-                <div className="flex text-amber-400">
-                  {[...Array(5)].map((_, i) => (
-                    <Star key={i} className="h-3.5 w-3.5 fill-current" />
-                  ))}
-                </div>
-                <span className="text-xs font-bold text-white">{reviewStats.rating} / 5.0</span>
-              </div>
-              <Link 
-                to="/reviews" 
-                className="text-xs text-neutral-300 hover:text-accent-400 transition-colors underline underline-offset-2"
-              >
-                Based on {reviewStats.count} Verified Google Reviews
-              </Link>
-            </div>
-
             <div className="flex flex-col space-y-2 mb-4">
               <Link to="/about" className="text-sm text-neutral-400 hover:text-primary-400 transition-colors">About Andy & Jake Young</Link>
-              <Link to="/reviews" className="text-sm text-neutral-400 hover:text-primary-400 transition-colors">Customer Reviews</Link>
               <Link to="/faqs" className="text-sm text-neutral-400 hover:text-primary-400 transition-colors">Frequently Asked Questions</Link>
             </div>
             

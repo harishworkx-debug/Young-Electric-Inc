@@ -23,7 +23,7 @@ export const blogPosts: BlogPost[] = [
     date: '2026-10-20',
     readTime: '8 min read',
     category: 'Safety & Inspections',
-    author: 'Young Electric Inc (Andy & Jake Young)',
+    author: 'Ung Electric (Andy & Jake Young)',
     imageUrl: '/images/electrical-safety-inspection-checklist.jpg',
     content: [
       'Your home’s electrical system is almost entirely concealed behind drywall, above ceiling insulation, and within metal enclosures. Because wiring problems are hidden from plain sight, electrical hazards frequently smolder undetected until a breaker fails to trip, an outlet sparks, or an insurance underwriting inspector issues a cancellation notice.',
@@ -82,7 +82,7 @@ export const blogPosts: BlogPost[] = [
     date: '2026-10-18',
     readTime: '7 min read',
     category: 'Surge & Storm Defense',
-    author: 'Young Electric Inc (Andy & Jake Young)',
+    author: 'Ung Electric (Andy & Jake Young)',
     imageUrl: '/images/whole-home-surge-protector.jpg',
     content: [
       'South Florida is officially recognized by the National Oceanic and Atmospheric Administration (NOAA) as the lightning capital of North America. With over 1.2 million cloud-to-ground lightning strikes recorded annually across the state, homeowners in Palm Beach and Broward Counties face extreme risks from transient voltage spikes.',
@@ -114,7 +114,7 @@ export const blogPosts: BlogPost[] = [
       '- **Ultra-Short Lead Lengths:** The National Electrical Code requires leads connecting the SPD to the panel busbars to be as short and straight as possible (ideally under 3 inches). Excess wire length introduces inductive reactance, slowing response times by crucial nanoseconds.',
       '- **Direct Proximity to Main Breaker:** The SPD breaker must be installed in the two closest slots directly adjacent to the main service disconnect lugs.',
       '- **Low-Resistance Grounding Electrode System:** A surge protector cannot stop electricity; it diverts energy into the earth. If your home has corroded ground rods or high ground resistance (>25 ohms), the surge cannot discharge safely.',
-      '- **Connected-Equipment Warranties:** Commercial-grade units installed by Young Electric Inc include manufacturer warranties reimbursing up to $50,000 to $75,000 in damaged appliances if an SPD fails to stop a surge.',
+      '- **Connected-Equipment Warranties:** Commercial-grade units installed by Ung Electric include manufacturer warranties reimbursing up to $50,000 to $75,000 in damaged appliances if an SPD fails to stop a surge.',
       '## The 2020/2023 NEC Code Mandate',
       'Recognizing the critical importance of surge suppression, the **National Electrical Code (NEC Article 230.67)** mandated that all new residential electrical services and panel upgrades must include an approved Type 1 or Type 2 surge protective device. Florida Building Codes enforce this mandate.',
       '## Safeguard Your South Florida Home',
@@ -132,20 +132,20 @@ export const blogPosts: BlogPost[] = [
     date: '2026-10-15',
     readTime: '9 min read',
     category: 'Pricing & Guides',
-    author: 'Young Electric Inc (Andy & Jake Young)',
+    author: 'Ung Electric (Andy & Jake Young)',
     imageUrl: images.floridaHome,
     content: [
       'One of the most common questions homeowners ask when facing an electrical problem is: *"How much will an electrician cost to fix this?"*',
-      'Because contractors utilize different billing structures—from open-ended hourly rates to flat-rate pricing—getting clear figures can feel frustrating. At Young Electric Inc, we believe total price transparency is essential. Below is our verified 2026 pricing guide for residential electrical services across Boca Raton, Delray Beach, Parkland, Coral Springs, and Palm Beach/Broward Counties.',
+      'Because contractors utilize different billing structures—from open-ended hourly rates to flat-rate pricing—getting clear figures can feel frustrating. At Ung Electric, we believe total price transparency is essential. Below is our verified 2026 pricing guide for residential electrical services across Boca Raton, Delray Beach, Parkland, Coral Springs, and Palm Beach/Broward Counties.',
       '## Understanding Pricing Models: Flat-Rate vs. Hourly Billing',
       '### The Pitfalls of Open-Ended Hourly Rates ("Time & Materials")',
       'Some contractors quote an hourly rate (typically $125 to $195 per hour) plus parts. The fundamental problem for the homeowner is financial uncertainty: you have no way of knowing whether a technician will take 1 hour or 5 hours to trace a circuit fault. If a technician works slowly, is inexperienced, or makes multiple trips to the supply warehouse, you pay for their inefficiency.',
-      '### The Upfront Flat-Rate Advantage (What Young Electric Inc Uses)',
-      'At Young Electric Inc, we operate exclusively on **Upfront Flat-Rate Pricing**. After Andy or Jake evaluates your electrical issue on-site, we quote you a firm, guaranteed price before any tools touch your wiring. You know the exact total cost down to the penny—regardless of how long the repair takes.',
+      '### The Upfront Flat-Rate Advantage (What Ung Electric Uses)',
+      'At Ung Electric, we operate exclusively on **Upfront Flat-Rate Pricing**. After Andy or Jake evaluates your electrical issue on-site, we quote you a firm, guaranteed price before any tools touch your wiring. You know the exact total cost down to the penny—regardless of how long the repair takes.',
       '## Distinguishing the Diagnostic Service-Call Fee From Job Costs',
       'A common area of customer confusion is the difference between a **diagnostic service fee** and the **actual repair cost**:',
       '- **Diagnostic Service-Call Fee ($99):** Covers sending a fully equipped mobile service vehicle operated by a licensed master electrician to your home with diagnostic instrumentation (thermal imaging cameras, digital circuit analyzers, multi-meters). Our master electrician evaluates your circuits, identifies the root cause, and provides a guaranteed flat-rate solution.',
-      '- **Fee Waiver Policy:** At Young Electric Inc, when you proceed with the recommended repair, your $99 diagnostic fee is credited directly toward the repair cost.',
+      '- **Fee Waiver Policy:** At Ung Electric, when you proceed with the recommended repair, your $99 diagnostic fee is credited directly toward the repair cost.',
       '- **Job / Repair Cost:** The fixed flat-rate price covering all labor, commercial-grade materials, cleanup, and warranty protection.',
       '## 2026 Cost Ranges for Common Residential Electrical Projects',
       'Below are realistic, verified price ranges for residential electrical projects in South Florida for 2026:',
@@ -200,7 +200,7 @@ export const blogPosts: BlogPost[] = [
     date: '2026-10-12',
     readTime: '8 min read',
     category: 'Panels & Breakers',
-    author: 'Young Electric Inc (Andy & Jake Young)',
+    author: 'Ung Electric (Andy & Jake Young)',
     imageUrl: images.panelCloseup,
     content: [
       'Your electrical panel (breaker box) is the central nervous system of your home’s power infrastructure. Every kilowatt of electricity powering your air conditioning, kitchen appliances, water heater, and electronics flows through this single metal enclosure.',
@@ -227,7 +227,7 @@ export const blogPosts: BlogPost[] = [
       '- **The Defect:** Challenger panels widely installed in South Florida during the 1980s and 1990s used defective 15A and 20A breakers that overheat and melt their plastic casing, damaging the interior busbar.',
       '- **Insurance Status:** Most Florida carriers now issue 30-day remediation notices requiring replacement.',
       '## The Professional Panel Evaluation Process',
-      'When Young Electric Inc inspects a residential panel in Boca Raton, we follow a rigorous, non-destructive diagnostic protocol:',
+      'When Ung Electric inspects a residential panel in Boca Raton, we follow a rigorous, non-destructive diagnostic protocol:',
       '1. **Deadfront Removal & Thermal Imaging:** We safely remove the deadfront cover to scan busbars, main lugs, and branch breakers with infrared thermal imaging to identify hot spots exceeding safe operating temperatures.',
       '2. **NEC Article 220 Load Calculation:** We calculate whole-home connected demand taking into account square footage, AC tonnage, pool pumps, water heaters, and modern appliance loads.',
       '3. **Grounding & Bonding Verification:** We test the connection to exterior copper ground rods and verify cold-water pipe bonding.',
@@ -235,7 +235,7 @@ export const blogPosts: BlogPost[] = [
       '## Key Factors When Upgrading Your Panel',
       'When upgrading your electrical service, several critical factors must be engineered correctly:',
       '- **Service Sizing (200A vs 400A):** Standard single-family homes (up to 3,500 sq ft) thrive on a modern 200A service. Larger estates with dual AC units, pool heat pumps, and multiple EV chargers require a 400A split-bus service.',
-      '- **FPL Utility Coordination:** Young Electric Inc coordinates with Florida Power & Light (FPL) to verify service lateral wire gauge and schedule disconnect/reconnect timing.',
+      '- **FPL Utility Coordination:** Ung Electric coordinates with Florida Power & Light (FPL) to verify service lateral wire gauge and schedule disconnect/reconnect timing.',
       '- **Municipal Permitting:** All panel replacements legally require permits from the City of Boca Raton Building Department or Palm Beach County. We prepare calculations, pull permits, and attend the city inspector walkthrough.',
       '- **HOA Documentation:** We provide stamped technical load diagrams and specification cut sheets for your HOA Architectural Review Board.',
       '## Schedule Your Panel Evaluation Today',
@@ -253,7 +253,7 @@ export const blogPosts: BlogPost[] = [
     date: '2026-10-10',
     readTime: '8 min read',
     category: 'EV Charging',
-    author: 'Young Electric Inc (Andy & Jake Young)',
+    author: 'Ung Electric (Andy & Jake Young)',
     imageUrl: images.floridaHome2,
     content: [
       'Congratulations on purchasing your new electric vehicle! Whether you drive a Tesla Model Y, Rivian R1T, Ford Mustang Mach-E, Porsche Taycan, or Hyundai Ioniq, driving electric in South Florida is clean, convenient, and cost-effective.',
@@ -283,7 +283,7 @@ export const blogPosts: BlogPost[] = [
       '- Capped at 40-amp charging (9.6 kW / 30 miles per hour).',
       '- **Warning on Builder-Grade Outlets:** Cheap $12–$15 hardware store dryer outlets are engineered for clothes dryers that cycle on and off, NOT for 8 continuous hours of EV charging. They regularly melt under EV loads. We exclusively install industrial-grade Bryant or Hubbell receptacles engineered with high-temperature thermoset bodies.',
       '## Professional Installation Steps',
-      'When Young Electric Inc installs an EV charging station in Boca Raton:',
+      'When Ung Electric installs an EV charging station in Boca Raton:',
       '1. We perform an NEC Article 220 load calculation to verify panel capacity.',
       '2. We install a dedicated double-pole breaker in your main panel.',
       '3. We route heavy-gauge THHN copper conductors inside clean EMT conduit to your garage or exterior stall.',
@@ -291,7 +291,7 @@ export const blogPosts: BlogPost[] = [
       '5. We configure internal dip switches/Wi-Fi settings and test charging rates.',
       '6. We handle City of Boca Raton permit filing and final inspection scheduling.',
       '## Municipal Permitting in Boca Raton & South Florida',
-      'The City of Boca Raton Building Department, Palm Beach County, and Broward County legally require an electrical building permit for all new 240V EV charging circuits. Young Electric Inc handles all permit paperwork and meets the city inspector for sign-off. Permitted installation also ensures eligibility for FPL EVolution off-peak charging rebates.',
+      'The City of Boca Raton Building Department, Palm Beach County, and Broward County legally require an electrical building permit for all new 240V EV charging circuits. Ung Electric handles all permit paperwork and meets the city inspector for sign-off. Permitted installation also ensures eligibility for FPL EVolution off-peak charging rebates.',
       '## Schedule Your Professional EV Charger Installation',
       'Protect your home and vehicle with professional installation. Explore our [EV charger installation service in Boca Raton](/ev-charger-installation-boca-raton-fl) or call Andy and Jake Young at **561-363-0946** for an upfront flat-rate quote.'
     ]
@@ -307,13 +307,13 @@ export const blogPosts: BlogPost[] = [
     date: '2026-10-21',
     readTime: '8 min read',
     category: 'Pricing & Guides',
-    author: 'Young Electric Inc (Andy & Jake Young)',
+    author: 'Ung Electric (Andy & Jake Young)',
     imageUrl: images.heroPanel,
     content: [
       'Replacing an electrical panel is one of the most critical structural and safety investments you can make in your Boca Raton home. Whether your panel is buzzing, maxed out with tandem breakers, or flagged for mandatory replacement by an insurance underwriting inspection, knowing the exact investment required is essential.',
       'In Boca Raton and South Florida, a standard residential **200-amp electrical panel replacement typically costs between $2,450 and $4,200**, while a high-capacity **400-amp split-bus estate service upgrade ranges from $4,500 to $7,800**. Below is an itemized breakdown of what drives these costs in our local market.',
       '## Itemized Cost Breakdown: What is Included in a Professional Upgrade?',
-      'When you receive an upfront flat-rate quote from Young Electric Inc, it covers the complete turnkey process with zero hidden surprise charges:',
+      'When you receive an upfront flat-rate quote from Ung Electric, it covers the complete turnkey process with zero hidden surprise charges:',
       '1. **New Commercial-Grade Load Center ($650 – $1,200 materials):** Premium copper-bus panels (Square D QO or Siemens) engineered to resist South Florida coastal humidity, equipped with a heavy-duty main circuit breaker.',
       '2. **AFCI & GFCI Dual-Function Breakers ($400 – $900 materials):** Modern Florida Building Code requires Arc-Fault Circuit Interrupter (AFCI) and Ground-Fault (GFCI) protection on residential circuits to prevent wall fires and shock hazards.',
       '3. **Dual Grounding Electrode System ($250 – $450):** Driving two new 8-foot copper-clad grounding rods spaced at least 6 feet apart, bonded with heavy copper conductor per NEC Article 250.',
@@ -345,7 +345,7 @@ export const blogPosts: BlogPost[] = [
     date: '2026-10-19',
     readTime: '7 min read',
     category: 'EV Charging',
-    author: 'Young Electric Inc (Andy & Jake Young)',
+    author: 'Ung Electric (Andy & Jake Young)',
     imageUrl: images.evCharger,
     content: [
       'Electric vehicle adoption is skyrocketing in Boca Raton, from downtown condos to master-planned communities like The Bridges, Woodfield Country Club, and Boca Falls. However, installing a high-voltage Level 2 charging station involves specific municipal building codes, utility rules, and HOA covenants.',
@@ -356,12 +356,12 @@ export const blogPosts: BlogPost[] = [
       '- The circuit conductor gauge matches the breaker rating under the 125% continuous load rule.',
       '- Conduits are properly secured and grounded.',
       '- A certified City of Boca Raton municipal electrical inspector inspects and signs off on the installation.',
-      '- Young Electric Inc handles the entire permitting lifecycle—from initial load calculations to scheduling the final inspector walkthrough.',
+      '- Ung Electric handles the entire permitting lifecycle—from initial load calculations to scheduling the final inspector walkthrough.',
       '## 2. Navigating HOA Architectural Review Boards (ARB)',
       'Under Florida Statute § 720.3075, homeowners\' associations cannot prohibit homeowners from installing an EV charging station within their garage or designated parking stall. However, HOAs have the legal right to enforce reasonable architectural standards regarding:',
       '- **Concealed Conduit Routing:** Requiring electrical conduit to be painted to match exterior wall stucco or routed through interior attic spaces.',
       '- **Exterior Station Placement:** Prohibiting unsightly pedestals in front yards when garage or side-wall placement is feasible.',
-      '- Young Electric Inc provides homeowners with certified single-line electrical diagrams, product specification sheets, and contractor credentials to ensure smooth, fast HOA approval.',
+      '- Ung Electric provides homeowners with certified single-line electrical diagrams, product specification sheets, and contractor credentials to ensure smooth, fast HOA approval.',
       '## 3. NEC 625 Continuous Load Electrical Calculations',
       'National Electrical Code Article 625 mandates that EV charging circuits must be sized for continuous duty (125% of the charger\'s rated output):',
       '- A **48-amp charger** (e.g. Tesla Wall Connector or ChargePoint Home Flex) draws 48A continuously, requiring a **60-amp breaker** and #6 AWG copper THHN conductors.',
@@ -386,7 +386,7 @@ export const blogPosts: BlogPost[] = [
     date: '2026-10-17',
     readTime: '6 min read',
     category: 'Outlets & Switches',
-    author: 'Young Electric Inc (Andy & Jake Young)',
+    author: 'Ung Electric (Andy & Jake Young)',
     imageUrl: images.outletInstall,
     content: [
       'Ground Fault Circuit Interrupter (GFCI) receptacles are your home’s primary defense against lethal electric shocks. Designed for wet areas like kitchens, bathrooms, laundry rooms, and outdoor lanais, a GFCI constantly monitors the balance of electrical current flowing between the hot and neutral conductors.',
@@ -427,7 +427,7 @@ export const blogPosts: BlogPost[] = [
     date: '2026-10-14',
     readTime: '7 min read',
     category: 'Panels & Breakers',
-    author: 'Young Electric Inc (Andy & Jake Young)',
+    author: 'Ung Electric (Andy & Jake Young)',
     imageUrl: images.panelCloseup,
     content: [
       'Few electrical occurrences are as disruptive as a circuit breaker that repeatedly shuts down power to your living room, kitchen, or home office. While your initial reaction might be frustration with the breaker, remember: **a tripping circuit breaker is doing its job.** It is an automated safety device designed to cut power before overloaded wires reach ignition temperatures inside your walls.',
@@ -475,11 +475,11 @@ export const blogPosts: BlogPost[] = [
     date: '2026-10-13',
     readTime: '7 min read',
     category: 'Panels & Breakers',
-    author: 'Young Electric Inc (Andy & Jake Young)',
+    author: 'Ung Electric (Andy & Jake Young)',
     imageUrl: images.electricianPanel,
     content: [
       'When lights flicker or an outlet stops working, homeowners often wonder: *Can this be resolved with a simple electrical repair, or am I looking at a full electrical panel replacement?*',
-      'Because dishonest or aggressive contractors sometimes push expensive panel upgrades for minor circuit issues, knowing the difference between an isolated branch fault and a systemic panel failure is essential. At Young Electric Inc, we believe in honest diagnostics. Below is how master electricians determine whether you need a targeted repair or a full panel modernization.',
+      'Because dishonest or aggressive contractors sometimes push expensive panel upgrades for minor circuit issues, knowing the difference between an isolated branch fault and a systemic panel failure is essential. At Ung Electric, we believe in honest diagnostics. Below is how master electricians determine whether you need a targeted repair or a full panel modernization.',
       '## When a Problem is an Isolated Electrical Repair',
       'The vast majority of everyday electrical glitches are localized to a single branch circuit and do NOT require replacing your entire electrical panel:',
       '### 1. Single Outlet or Switch Not Working',
@@ -517,7 +517,7 @@ export const blogPosts: BlogPost[] = [
       '- **Challenger, Zinsco, or FPE panel present:** Complete 200A Panel Replacement ($2,450 – $4,200)',
       '- **Main panel buzzing or enclosure hot to touch:** Emergency Panel Replacement ($2,600 – $4,400)',
       '## Get an Honest Safety Evaluation from Andy & Jake Young',
-      'At Young Electric Inc, we will never sell you an expensive panel replacement when a simple repair will solve your problem safely. Call us today at **561-363-0946** to schedule an honest on-site diagnostic inspection.'
+      'At Ung Electric, we will never sell you an expensive panel replacement when a simple repair will solve your problem safely. Call us today at **561-363-0946** to schedule an honest on-site diagnostic inspection.'
     ]
   },
 
@@ -531,7 +531,7 @@ export const blogPosts: BlogPost[] = [
     date: '2026-10-11',
     readTime: '8 min read',
     category: 'Surge & Storm Defense',
-    author: 'Young Electric Inc (Andy & Jake Young)',
+    author: 'Ung Electric (Andy & Jake Young)',
     imageUrl: images.generator,
     content: [
       'In South Florida, hurricane season brings powerful tropical storms, intense localized flooding, and sustained utility outages. While the immediate focus during a storm is shuttering windows and staying safe, the aftermath of a major storm presents severe, hidden electrical dangers.',
@@ -572,7 +572,7 @@ export const blogPosts: BlogPost[] = [
     date: '2026-12-01',
     readTime: '7 min read',
     category: 'Hurricane Preparedness',
-    author: 'Young Electric Inc (Andy & Jake Young)',
+    author: 'Ung Electric (Andy & Jake Young)',
     imageUrl: '/images/generator-installation-boca-raton.jpg',
     content: [
       'When tropical storms or hurricanes knock out Florida Power & Light (FPL) service across Palm Beach and Broward Counties, having a reliable home backup generator is essential—especially for keeping central air conditioning, refrigerators, and medical equipment running.',
@@ -589,7 +589,7 @@ export const blogPosts: BlogPost[] = [
       '## Permits & Florida Building Code Requirements',
       'In Boca Raton, Parkland, and Delray Beach, both standby transfer switches and portable generator interlock kits require a municipal electrical permit and inspection. Master electricians Andy and Jake Young handle all load calculations, permitting, and testing.',
       '## Schedule Your Generator Consultation',
-      'Ready to prepare your home before the next storm? Call Young Electric Inc at **561-363-0946** or visit our [Boca Raton generator installation page](/generator-installation-boca-raton-fl) for upfront flat-rate pricing.'
+      'Ready to prepare your home before the next storm? Call Ung Electric at **561-363-0946** or visit our [Boca Raton generator installation page](/generator-installation-boca-raton-fl) for upfront flat-rate pricing.'
     ]
   }
 ];

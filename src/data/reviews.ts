@@ -15,7 +15,7 @@ export const reviews = [
     name: 'Marc Rosen',
     date: '4 months ago',
     rating: 5,
-    text: 'Just had had all LED high hats and kitchen counter lights installed as well as landscape lighting. Jake was terrific for both jobs. He’s precise on measurements etc., as well as a gentleman in speaking with you. I highly recommend Young Electric & Jake for all your indoor and outdoor needs.'
+    text: 'Just had had all LED high hats and kitchen counter lights installed as well as landscape lighting. Jake was terrific for both jobs. He’s precise on measurements etc., as well as a gentleman in speaking with you. I highly recommend Ung Electric & Jake for all your indoor and outdoor needs.'
   },
   {
     name: 'MB W',
@@ -33,7 +33,7 @@ export const reviews = [
     name: 'Katt',
     date: '10 months ago',
     rating: 5,
-    text: 'I am new to Florida and have been looking for an electrician to replace a light and a light switch. My neighbor recommended Young Electric. I called them and within days Jake showed up. He was very prompt, professional and friendly. I would definitely recommend Young Electric.'
+    text: 'I am new to Florida and have been looking for an electrician to replace a light and a light switch. My neighbor recommended Ung Electric. I called them and within days Jake showed up. He was very prompt, professional and friendly. I would definitely recommend Ung Electric.'
   },
   {
     name: 'Nancy Methot',
@@ -45,13 +45,13 @@ export const reviews = [
     name: 'Emy Delmonaco',
     date: '11 months ago',
     rating: 5,
-    text: 'I have had many great experiences working with Young Electric. They are incredibly knowledgable and clearly understand state and local codes inside and out. In one case, I was in a pinch and they stepped in quickly, offering guidance & support with no guarantee of getting the job. Professional, reliable and truly skilled. Highly recommend for anyone looking for a company who knows their stuff and goes above and beyond.'
+    text: 'I have had many great experiences working with Ung Electric. They are incredibly knowledgable and clearly understand state and local codes inside and out. In one case, I was in a pinch and they stepped in quickly, offering guidance & support with no guarantee of getting the job. Professional, reliable and truly skilled. Highly recommend for anyone looking for a company who knows their stuff and goes above and beyond.'
   },
   {
     name: 'Contessa',
     date: '8 months ago',
     rating: 5,
-    text: 'Jake from Young Electric recently took care of a long list of electrical updates I needed for some renovations. He was on time, friendly, and neat with his work. He answered my questions and provided recommendations so I would be ready for the next set of needed work. I\'ll keep using Young Electric.'
+    text: 'Jake from Ung Electric recently took care of a long list of electrical updates I needed for some renovations. He was on time, friendly, and neat with his work. He answered my questions and provided recommendations so I would be ready for the next set of needed work. I\'ll keep using Ung Electric.'
   },
   {
     name: 'paul rasmussen',
@@ -63,19 +63,19 @@ export const reviews = [
     name: 'Cindi Woodrum',
     date: 'a year ago',
     rating: 5,
-    text: 'Since moving to South Florida - have been using Young Electric for nearly 10 years. Andy & Jake are always professional, deliver prompt service and extremely knowledgeable. Jake is super efficient, an excellent troubleshooter, and always cost conscious. Call them! , you will not be disappointed and never need to call another electrician.'
+    text: 'Since moving to South Florida - have been using Ung Electric for nearly 10 years. Andy & Jake are always professional, deliver prompt service and extremely knowledgeable. Jake is super efficient, an excellent troubleshooter, and always cost conscious. Call them! , you will not be disappointed and never need to call another electrician.'
   },
   {
     name: 'Debra Hill',
     date: 'a year ago',
     rating: 5,
-    text: 'I have hired Young Electric for probably around 10 years for my electrical needs. I Initially started working with Andy Young but now with his son Jake. Often wary of people in the trades, I trusted them from the beginning. Why? They would always explain why something wasn’t working and how they were going to fix it, kept their word, were efficient, and reasonably priced especially for the value. I consider Young Electric my go to electricians and Recommend them highly!'
+    text: 'I have hired Ung Electric for probably around 10 years for my electrical needs. I Initially started working with Andy Young but now with his son Jake. Often wary of people in the trades, I trusted them from the beginning. Why? They would always explain why something wasn’t working and how they were going to fix it, kept their word, were efficient, and reasonably priced especially for the value. I consider Ung Electric my go to electricians and Recommend them highly!'
   },
   {
     name: 'Barbara Fuchs',
     date: 'a year ago',
     rating: 5,
-    text: 'We have used Young Electric Inc. exclusively for years! Starting with Andy, the father, and now Jake, the son, so delighted with their work. What a pleasure!! They are extremely professional, punctual, prepared, knowledgeable and very neat. I trust them completely to do safe and thorough work. Very fair pricing, availability for scheduling and willingness to explain and answer any questions. They are the only electrician I trust and use. Don\'t hesitate to call them. Lovely people who know what they are doing.'
+    text: 'We have used Ung Electric exclusively for years! Starting with Andy, the father, and now Jake, the son, so delighted with their work. What a pleasure!! They are extremely professional, punctual, prepared, knowledgeable and very neat. I trust them completely to do safe and thorough work. Very fair pricing, availability for scheduling and willingness to explain and answer any questions. They are the only electrician I trust and use. Don\'t hesitate to call them. Lovely people who know what they are doing.'
   },
   {
     name: 'Deborah Garcia',
@@ -93,7 +93,7 @@ export const reviews = [
     name: 'Michael R Rigolizzo',
     date: 'a year ago',
     rating: 5,
-    text: 'Much to our delight, Jake, Mr. Andrew Youngs very knowledgeable son and coworker, was able to install a new ceiling fan for us... Jake was prompt, courteous and very efficient. He wasted no time at installing this fan and briefed us on the operational use of the remote.. We are so very glad that we found Young Electric for our home needs and will be using them again.'
+    text: 'Much to our delight, Jake, Mr. Andrew Youngs very knowledgeable son and coworker, was able to install a new ceiling fan for us... Jake was prompt, courteous and very efficient. He wasted no time at installing this fan and briefed us on the operational use of the remote.. We are so very glad that we found Ung Electric for our home needs and will be using them again.'
   },
   {
     name: 'Jessica O',
@@ -123,7 +123,7 @@ export const reviews = [
     name: 'Ron Jarrell',
     date: 'a year ago',
     rating: 5,
-    text: 'Great service and excellent communication. I’ve used Young Electric twice now and they thoroughly explain the work and do their work exceptionally well. Highly recommend them!'
+    text: 'Great service and excellent communication. I’ve used Ung Electric twice now and they thoroughly explain the work and do their work exceptionally well. Highly recommend them!'
   },
   {
     name: 'Salvatore Tosi',
@@ -135,7 +135,7 @@ export const reviews = [
     name: 'Gabe R.',
     date: '2 years ago',
     rating: 5,
-    text: 'I had an incredible experience with Young Electric! They were prompt, professional, and highly skilled. They first set up a Level 2 Tesla charger and later set up a generator outlet for me. They have now been my go to company for anything.'
+    text: 'I had an incredible experience with Ung Electric! They were prompt, professional, and highly skilled. They first set up a Level 2 Tesla charger and later set up a generator outlet for me. They have now been my go to company for anything.'
   }
 ];
 

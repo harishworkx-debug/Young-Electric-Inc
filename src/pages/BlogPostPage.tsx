@@ -206,7 +206,7 @@ export default function BlogPostPage() {
                   </span>
                 </div>
                 <p className="text-sm text-neutral-600 mt-1 leading-relaxed">
-                  Andy and Jake are the father-and-son team behind Young Electric Inc, a Florida State Certified Electrical Contractor based in Boca Raton, FL. With over 10 years of hands-on experience, they specialize in residential panel upgrades, Level 2 EV charging, and whole-house surge protection.
+                  Andy and Jake are the father-and-son team behind Ung Electric, a Florida State Certified Electrical Contractor based in Boca Raton, FL. With over 10 years of hands-on experience, they specialize in residential panel upgrades, Level 2 EV charging, and whole-house surge protection.
                 </p>
                 <div className="mt-3 flex flex-wrap items-center gap-4 text-xs text-neutral-500">
                   <span>Florida Licensed & Insured</span>
