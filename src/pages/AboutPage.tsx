@@ -13,7 +13,7 @@ export default function AboutPage() {
     <>
       <SEO
         title={`About ${site.name} | Family-Owned Licensed Electricians in Boca Raton, FL`}
-        description={`Learn about Ung Electric, a family-owned electrical contractor run by Ung Electric. Over 10 years serving Boca Raton and South Florida with certified licensing, $2M insurance, and 5-star workmanship.`}
+        description={`Learn about Young Electric Inc, a family-owned electrical contractor run by Young Electric Inc. Over 10 years serving Boca Raton and South Florida with certified licensing, $2M insurance, and 5-star workmanship.`}
         canonicalPath="/about"
       />
 
@@ -27,10 +27,10 @@ export default function AboutPage() {
               Family-Owned & Operated Electrical Contractor
             </span>
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold font-display leading-tight mb-6 text-balance">
-              Who We Are: Dedicated Craftsmanship by Ung Electric
+              Who We Are: Dedicated Craftsmanship by Young Electric Inc
             </h1>
             <p className="text-lg text-neutral-200 leading-relaxed mb-8">
-              Ung Electric is not a broker, lead referral network, or distant franchise. We are a licensed, family-operated residential electrical contractor based in Boca Raton, Florida. When you call our office, you speak directly with Ung Electric—the electricians who personally inspect, repair, and guarantee your home’s electrical system.
+              Young Electric Inc is not a broker, lead referral network, or distant franchise. We are a licensed, family-operated residential electrical contractor based in Boca Raton, Florida. When you call our office, you speak directly with Young Electric Inc—the electricians who personally inspect, repair, and guarantee your home’s electrical system.
             </p>
             <div className="flex flex-wrap gap-4">
               <a 
@@ -107,16 +107,16 @@ export default function AboutPage() {
         <div className="container-page">
           <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
             <div>
-              <span className="text-xs font-bold uppercase tracking-wider text-primary-600">The Ung Electric Story</span>
+              <span className="text-xs font-bold uppercase tracking-wider text-primary-600">The Young Electric Inc Story</span>
               <h2 className="mt-2 text-3xl font-bold font-display text-neutral-900 mb-6">
                 Built on Trust, Fair Pricing, and Family Integrity
               </h2>
               <div className="space-y-4 text-neutral-700 leading-relaxed text-sm sm:text-base">
                 <p>
-                  For over a decade, Ung Electric and his son our team have served homeowners across Boca Raton, Delray Beach, Parkland, Coral Springs, and neighboring South Florida communities. Having seen homeowners struggle with national franchise dispatchers and commissioned salespeople pushing unnecessary panel overhauls, our local team founded Ung Electric on a simpler, more honest foundation.
+                  For over a decade, Young Electric Inc and his son our team have served homeowners across Boca Raton, Delray Beach, Parkland, Coral Springs, and neighboring South Florida communities. Having seen homeowners struggle with national franchise dispatchers and commissioned salespeople pushing unnecessary panel overhauls, our local team founded Young Electric Inc on a simpler, more honest foundation.
                 </p>
                 <p>
-                  When you invite Ung Electric into your home, you are working directly with the business owners. our team handles field diagnosis and installations with obsessive attention to wire-dressing, torque specs, and code compliance. our team oversees customer care, load calculations, and municipal permitting.
+                  When you invite Young Electric Inc into your home, you are working directly with the business owners. our team handles field diagnosis and installations with obsessive attention to wire-dressing, torque specs, and code compliance. our team oversees customer care, load calculations, and municipal permitting.
                 </p>
                 <p>
                   We focus exclusively on <strong>residential electrical services</strong>. By keeping our team nimble, specialized, and family-operated, we offer personal accountability that large commercial outfits and lead-referral middlemen simply cannot match.
@@ -145,7 +145,7 @@ export default function AboutPage() {
               <div className="absolute -inset-4 bg-gradient-to-br from-primary-100 to-accent-100 rounded-3xl -z-10 blur-2xl opacity-60" />
               <img
                 src={images.heroElectrician}
-                alt="Master electrician Ung Electric inspecting residential electrical panel in South Florida"
+                alt="Master electrician Young Electric Inc inspecting residential electrical panel in South Florida"
                 className="rounded-2xl shadow-2xl w-full aspect-[4/3] object-cover"
                 loading="eager"
                 width="800"
@@ -176,7 +176,7 @@ export default function AboutPage() {
               Service-Area Business (SAB) Model Explained
             </h2>
             <p className="mt-3 text-sm text-neutral-600 leading-relaxed">
-              Ung Electric operates as a mobile <strong>Service-Area Electrical Contractor</strong> based in Boca Raton, Florida. We dispatch fully stocked service vehicles directly to residential customer homes across Palm Beach and Broward Counties. Because we perform all work directly on-site at your residence, we do not operate a walk-in retail counter—ensuring all our resources remain dedicated to on-site service calls.
+              Young Electric Inc operates as a mobile <strong>Service-Area Electrical Contractor</strong> based in Boca Raton, Florida. We dispatch fully stocked service vehicles directly to residential customer homes across Palm Beach and Broward Counties. Because we perform all work directly on-site at your residence, we do not operate a walk-in retail counter—ensuring all our resources remain dedicated to on-site service calls.
             </p>
           </div>
 
@@ -238,7 +238,7 @@ export default function AboutPage() {
 
       <CTASection
         title="Ready to Work with Licensed Professionals Who Care?"
-        description="Call 561-363-0946 now to speak directly with Ung Electric. We provide prompt diagnostics, transparent estimates, and guaranteed electrical workmanship."
+        description="Call +15614701433 now to speak directly with Young Electric Inc. We provide prompt diagnostics, transparent estimates, and guaranteed electrical workmanship."
       />
     </>
   );

@@ -35,7 +35,7 @@ export default function ReviewsPage() {
   const [selectedFilter, setSelectedFilter] = useState<string>('all');
 
   const metaTitle = `Customer Reviews | ${site.name} | Boca Raton Electrician`;
-  const metaDescription = `Read 47+ real Google reviews with a 4.9 rating for Ung Electric See why Boca Raton homeowners trust Ung Electric for residential repairs, panels, and EV chargers.`;
+  const metaDescription = `Read 47+ real Google reviews with a 4.9 rating for Young Electric Inc See why Boca Raton homeowners trust Young Electric Inc for residential repairs, panels, and EV chargers.`;
 
   const filteredReviews = selectedFilter === 'all'
     ? reviews
@@ -68,7 +68,7 @@ export default function ReviewsPage() {
             Customer Reviews & Experiences
           </h1>
           <p className="text-lg sm:text-xl text-neutral-200 max-w-2xl mx-auto mb-8 leading-relaxed">
-            Discover why homeowners across Boca Raton, Delray Beach, and South Florida trust father-and-son team Ung Electric for all residential electrical needs.
+            Discover why homeowners across Boca Raton, Delray Beach, and South Florida trust father-and-son team Young Electric Inc for all residential electrical needs.
           </p>
           
           {/* Google Business Rating Badge */}
@@ -198,12 +198,12 @@ export default function ReviewsPage() {
           {/* CTA Box */}
           <div className="mt-16 p-8 rounded-3xl bg-gradient-to-br from-primary-900 via-primary-950 to-neutral-900 text-white shadow-2xl flex flex-col md:flex-row items-center justify-between gap-8">
             <div className="max-w-xl">
-              <span className="text-xs font-bold uppercase tracking-wider text-accent-400">Experience the Ung Electric Standard</span>
+              <span className="text-xs font-bold uppercase tracking-wider text-accent-400">Experience the Young Electric Inc Standard</span>
               <h2 className="text-2xl sm:text-3xl font-bold font-display mt-2 mb-3">
                 Ready for Honest, 5-Star Electrical Craftsmanship?
               </h2>
               <p className="text-neutral-200 text-sm leading-relaxed">
-                You speak directly with Ung Electric. We provide clear transparent estimates, respectful in-home service, and guaranteed code compliance on every job.
+                You speak directly with Young Electric Inc. We provide clear transparent estimates, respectful in-home service, and guaranteed code compliance on every job.
               </p>
             </div>
             <div className="flex flex-col sm:flex-row gap-3 w-full md:w-auto flex-shrink-0">

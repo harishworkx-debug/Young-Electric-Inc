@@ -15,7 +15,7 @@ export default function Footer() {
               <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-primary-600">
                 <Zap className="h-6 w-6 text-accent-400" fill="currentColor" />
               </div>
-              <span className="font-display font-bold text-lg text-white">Ung Electric</span>
+              <span className="font-display font-bold text-lg text-white">Young Electric Inc</span>
             </Link>
             <p className="text-sm text-neutral-400 leading-relaxed mb-4">
               Connecting homeowners in Boca Raton and South Florida with independent local residential electrical service providers.

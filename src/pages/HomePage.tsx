@@ -42,8 +42,8 @@ export default function HomePage() {
   return (
     <>
       <SEO
-        title="Ung Electric | Licensed Electrician in Boca Raton, FL"
-        description="Looking for a licensed electrician in Boca Raton, FL? Master electricians Ung Electric offer same-day repairs, 200A panel upgrades, EV chargers & Generac backup generators. Upfront flat pricing. Call 561-363-0946."
+        title="Young Electric Inc | Licensed Electrician in Boca Raton, FL"
+        description="Looking for a licensed electrician in Boca Raton, FL? Master electricians Young Electric Inc offer same-day repairs, 200A panel upgrades, EV chargers & Generac backup generators. Upfront flat pricing. Call +15614701433."
         canonicalPath="/"
         schema={[localBusinessSchema, faqSchema, serviceSchema]}
       />
@@ -72,10 +72,10 @@ export default function HomePage() {
               Boca Raton & South Florida
             </div>
             <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl font-bold text-white mb-6 text-balance leading-tight">
-              <span className="text-accent-400">Ung Electric</span> — Residential Electrician in Boca Raton
+              <span className="text-accent-400">Young Electric Inc</span> — Residential Electrician in Boca Raton
             </h1>
             <p className="text-lg lg:text-xl text-neutral-200 mb-8 leading-relaxed max-w-2xl">
-              Ung Electric is your top-rated residential electrical contractor in Boca Raton. Founded and operated by master electricians Ung Electric, we provide reliable home repairs, 200A panel upgrades, EV chargers, and 24/7 emergency service.
+              Young Electric Inc is your top-rated residential electrical contractor in Boca Raton. Founded and operated by master electricians Young Electric Inc, we provide reliable home repairs, 200A panel upgrades, EV chargers, and 24/7 emergency service.
             </p>
 
             <div className="flex flex-col sm:flex-row items-start sm:items-center gap-4 mb-10">
@@ -116,8 +116,12 @@ export default function HomePage() {
         <div className="container-page py-6">
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 text-center">
             <div className="flex flex-col items-center gap-1">
-              <ShieldCheck className="h-6 w-6 text-primary-600" />
-              <p className="text-sm text-neutral-600 font-medium">Local Provider Network</p>
+              <div className="flex items-center gap-1 text-accent-400">
+                {[...Array(5)].map((_, i) => <Star key={i} className="h-5 w-5" fill="currentColor" />)}
+              </div>
+              <Link to="/reviews" className="text-sm text-neutral-700 font-semibold hover:text-primary-600 transition-colors">
+                4.9 ★ (49 Google Reviews)
+              </Link>
             </div>
             <div className="flex flex-col items-center gap-1">
               <Zap className="h-6 w-6 text-primary-600" />
@@ -140,13 +144,13 @@ export default function HomePage() {
         <div className="container-page">
           <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
             <div>
-              <span className="text-sm font-bold uppercase tracking-wider text-primary-600">About Ung Electric</span>
+              <span className="text-sm font-bold uppercase tracking-wider text-primary-600">About Young Electric Inc</span>
               <h2 className="mt-2 text-3xl md:text-4xl font-bold text-neutral-900 mb-6">
                 Expert Residential Electricians in South Florida
               </h2>
               <div className="space-y-4 text-neutral-600 leading-relaxed">
                 <p>
-                  Ung Electric is a premier residential electrical contractor serving South Florida homeowners. Run by Ung Electric, we provide professional, reliable, and code-compliant electrical craftsmanship. Our experienced team is ready to handle all your home electrical needs.
+                  Young Electric Inc is a premier residential electrical contractor serving South Florida homeowners. Run by Young Electric Inc, we provide professional, reliable, and code-compliant electrical craftsmanship. Our experienced team is ready to handle all your home electrical needs.
                 </p>
                 <p>
                   Whether you need <Link to="/electrical-repair-boca-raton-fl" className="text-primary-600 hover:underline">electrical repair in Boca Raton</Link>, a full <Link to="/electrical-panel-service-boca-raton-fl" className="text-primary-600 hover:underline">electrical panel replacement in Boca Raton</Link>, an EV charger installed, or emergency assistance, you work directly with our master electricians.
@@ -243,13 +247,13 @@ export default function HomePage() {
             <span className="text-sm font-bold uppercase tracking-wider text-primary-600">Simple Process</span>
             <h2 className="mt-2 text-3xl md:text-4xl font-bold text-neutral-900">How It Works</h2>
             <p className="mt-4 text-lg text-neutral-600 max-w-2xl mx-auto">
-              Scheduling professional electrical service with Ung Electric is straightforward:
+              Scheduling professional electrical service with Young Electric Inc is straightforward:
             </p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {[
-              { num: '1', title: 'Call Us', desc: 'Dial 561-363-0946 and tell us about your electrical repair or project.', icon: Phone },
+              { num: '1', title: 'Call Us', desc: 'Dial +15614701433 and tell us about your electrical repair or project.', icon: Phone },
               { num: '2', title: 'Direct Assessment', desc: 'Speak directly with master electricians our local team for upfront pricing.', icon: Zap },
               { num: '3', title: 'Expert Service', desc: 'We complete the job cleanly, safely to code, and provide full warranty coverage.', icon: CheckCircle2 },
             ].map((step) => (
@@ -336,7 +340,7 @@ export default function HomePage() {
           <div className="flex items-start gap-3">
             <CheckCircle2 className="h-5 w-5 text-primary-600 flex-shrink-0 mt-0.5" />
             <p className="text-sm text-neutral-700 leading-relaxed">
-              <strong>Professional Electrical Services:</strong> Ung Electric provides top-tier residential electrical services. As a licensed, family-owned electrical contractor, we focus exclusively on homes, ensuring your property receives specialized care, safety, and guaranteed quality.
+              <strong>Professional Electrical Services:</strong> Young Electric Inc provides top-tier residential electrical services. As a licensed, family-owned electrical contractor, we focus exclusively on homes, ensuring your property receives specialized care, safety, and guaranteed quality.
             </p>
           </div>
         </div>

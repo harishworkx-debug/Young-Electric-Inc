@@ -1,5 +1,5 @@
 /**
- * Conversion & Click-to-Call Tracking Utility for Ung Electric
+ * Conversion & Click-to-Call Tracking Utility for Young Electric Inc
  * 
  * Provides unified measurement for phone calls and lead form submissions
  * across Google Analytics (gtag.js), Google Tag Manager (dataLayer),
@@ -18,7 +18,7 @@ declare global {
  * @param source Identifier of the button/component clicked (e.g., 'header_desktop', 'mobile_sticky_bar', 'service_hero')
  * @param phoneNumber The phone number being dialed
  */
-export function trackPhoneCall(source: string, phoneNumber: string = '561-363-0946'): void {
+export function trackPhoneCall(source: string, phoneNumber: string = '+15614701433'): void {
   if (typeof window === 'undefined') return;
 
   const eventData = {
@@ -59,7 +59,7 @@ export function trackPhoneCall(source: string, phoneNumber: string = '561-363-09
   }
 
   if (import.meta.env.DEV) {
-    console.log(`[Ung Electric Analytics] Click-to-call triggered from "${source}" dialing ${phoneNumber}`);
+    console.log(`[Young Electric Inc Analytics] Click-to-call triggered from "${source}" dialing ${phoneNumber}`);
   }
 }
 
@@ -105,6 +105,6 @@ export function trackFormSubmission(service: string, city: string): void {
   }
 
   if (import.meta.env.DEV) {
-    console.log(`[Ung Electric Analytics] Lead form submitted for "${service}" in "${city}"`);
+    console.log(`[Young Electric Inc Analytics] Lead form submitted for "${service}" in "${city}"`);
   }
 }

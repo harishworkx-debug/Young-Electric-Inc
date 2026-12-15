@@ -29,17 +29,17 @@ export default function LocationPage({
     : `Electrician ${location.name} FL | ${site.name}`;
 
   const metaDescription = isPrimary
-    ? `Looking for a top-rated licensed electrician in Boca Raton, FL? Ung Electric provide 200A panel upgrades, EV chargers & repairs. Call ${site.phone}.`
-    : `Looking for a licensed residential electrician in ${location.name}, ${location.stateAbbr}? Ung Electric provides expert home repairs, 200A panel upgrades, EV chargers, and safety inspections. Call ${site.phone}.`;
+    ? `Looking for a top-rated licensed electrician in Boca Raton, FL? Young Electric Inc provide 200A panel upgrades, EV chargers & repairs. Call ${site.phone}.`
+    : `Looking for a licensed residential electrician in ${location.name}, ${location.stateAbbr}? Young Electric Inc provides expert home repairs, 200A panel upgrades, EV chargers, and safety inspections. Call ${site.phone}.`;
 
   const faqsToUse = location.localFaqs || [
     {
       q: `Do you provide residential electrical services in ${location.name}, ${location.stateAbbr}?`,
-      a: `Yes. Ung Electric is a fully licensed and insured electrical contractor dispatched directly to homes throughout ${location.name}. Call ${site.phone} to schedule service.`
+      a: `Yes. Young Electric Inc is a fully licensed and insured electrical contractor dispatched directly to homes throughout ${location.name}. Call ${site.phone} to schedule service.`
     },
     {
       q: `Are you a licensed and insured electrical contractor?`,
-      a: `Yes, Ung Electric is a Florida State Certified Electrical Contractor carrying $2,000,000 in general liability insurance and workers' compensation coverage.`
+      a: `Yes, Young Electric Inc is a Florida State Certified Electrical Contractor carrying $2,000,000 in general liability insurance and workers' compensation coverage.`
     },
     {
       q: `How quickly can you dispatch to ${location.name}?`,
@@ -132,7 +132,7 @@ export default function LocationPage({
             
             <p className="text-lg text-neutral-200 mb-8 leading-relaxed">
               {isPrimary
-                ? 'Searching for a licensed residential electrician in Boca Raton? Ung Electric is your neighborhood, family-owned electrical contractor headquartered right here in Boca Raton. Founded and operated by master electricians Ung Electric, we deliver code-compliant home repairs, 200A panel upgrades, EV chargers, and 24/7 emergency service.'
+                ? 'Searching for a licensed residential electrician in Boca Raton? Young Electric Inc is your neighborhood, family-owned electrical contractor headquartered right here in Boca Raton. Founded and operated by master electricians Young Electric Inc, we deliver code-compliant home repairs, 200A panel upgrades, EV chargers, and 24/7 emergency service.'
                 : location.description}
             </p>
 
@@ -192,7 +192,7 @@ export default function LocationPage({
                     Your Neighborhood Residential Electrician in Boca Raton
                   </h2>
                   <p className="text-sm text-neutral-200 leading-relaxed mb-6">
-                    Boca Raton is our home. When you call Ung Electric, you deal directly with master electricians Ung Electric. We live, work, and operate right here in Boca Raton, meaning faster response times, zero travel surcharges, and total familiarity with the City of Boca Raton Building Division inspection requirements.
+                    Boca Raton is our home. When you call Young Electric Inc, you deal directly with master electricians Young Electric Inc. We live, work, and operate right here in Boca Raton, meaning faster response times, zero travel surcharges, and total familiarity with the City of Boca Raton Building Division inspection requirements.
                   </p>
 
                   <div className="grid sm:grid-cols-2 gap-3 text-sm">
@@ -285,7 +285,7 @@ export default function LocationPage({
                     Recent Residential Projects in {location.name}
                   </h2>
                   <p className="text-neutral-600 text-sm mb-6">
-                    Every installation is performed directly by Ung Electric to strict National Electrical Code and Florida standards.
+                    Every installation is performed directly by Young Electric Inc to strict National Electrical Code and Florida standards.
                   </p>
 
                   <div className="grid gap-6">
@@ -488,7 +488,7 @@ export default function LocationPage({
       {/* Final Call to Action */}
       <CTASection
         title={`Need a Licensed Residential Electrician in ${location.name}?`}
-        description={`Call ${site.phone} today for safe, reliable home electrical service in ${location.name}. Upfront flat-rate pricing and guaranteed workmanship by Ung Electric.`}
+        description={`Call ${site.phone} today for safe, reliable home electrical service in ${location.name}. Upfront flat-rate pricing and guaranteed workmanship by Young Electric Inc.`}
       />
     </>
   );

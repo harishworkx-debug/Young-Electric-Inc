@@ -27,7 +27,7 @@ export default function ContactPage() {
     <>
       <SEO
         title={`Contact ${site.name} | Licensed Electrician Boca Raton, FL`}
-        description={`Contact Ung Electric directly at 561-363-0946. Speak with owners Ung Electric. Licensed Florida electrical contractor serving Boca Raton, Delray Beach, Parkland, Coral Springs, and South Florida.`}
+        description={`Contact Young Electric Inc directly at +15614701433. Speak with owners Young Electric Inc. Licensed Florida electrical contractor serving Boca Raton, Delray Beach, Parkland, Coral Springs, and South Florida.`}
         canonicalPath="/contact"
         schema={[localBusinessSchema]}
       />
@@ -43,16 +43,16 @@ export default function ContactPage() {
               Direct Owner Contact • Speak With our local team
             </span>
             <h1 className="font-display text-3xl sm:text-4xl lg:text-5xl font-bold mb-4 text-balance leading-tight">
-              Contact Ung Electric
+              Contact Young Electric Inc
             </h1>
             <p className="text-lg text-neutral-200 mb-8 leading-relaxed">
-              Have an electrical emergency, planning a 200A panel upgrade, or need an EV charger installed? Speak directly with master electricians Ung Electric.
+              Have an electrical emergency, planning a 200A panel upgrade, or need an EV charger installed? Speak directly with master electricians Young Electric Inc.
             </p>
             <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
               <a 
                 href={site.phoneRaw} 
                 onClick={() => trackPhoneCall('contact_page_hero')}
-                aria-label={`Call Ung Electric at ${site.phone}`}
+                aria-label={`Call Young Electric Inc at ${site.phone}`}
                 className="btn-call text-base sm:text-lg px-8 py-4 justify-center shadow-lg"
               >
                 <Phone className="h-5 w-5" />
@@ -79,7 +79,7 @@ export default function ContactPage() {
                   Fast, Dependable Communication
                 </h2>
                 <p className="text-neutral-600 text-sm leading-relaxed mb-6">
-                  At Ung Electric, you speak directly with the electricians who evaluate and complete the work. We provide transparent estimates, clear timelines, and immediate phone diagnostics.
+                  At Young Electric Inc, you speak directly with the electricians who evaluate and complete the work. We provide transparent estimates, clear timelines, and immediate phone diagnostics.
                 </p>
               </div>
 
@@ -88,7 +88,7 @@ export default function ContactPage() {
                 <a 
                   href={site.phoneRaw} 
                   onClick={() => trackPhoneCall('contact_page_card')}
-                  aria-label={`Call Ung Electric at ${site.phone}`}
+                  aria-label={`Call Young Electric Inc at ${site.phone}`}
                   className="flex items-center gap-4 p-5 card-hover border border-neutral-200 shadow-sm rounded-2xl group"
                 >
                   <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-success-100 flex-shrink-0 group-hover:scale-105 transition-transform">
@@ -152,7 +152,7 @@ export default function ContactPage() {
                   Request an Upfront Quote or Service Walkthrough
                 </h3>
                 <p className="text-xs sm:text-sm text-neutral-600 mb-6 leading-relaxed">
-                  Fill out this brief form and Ung Electric will call you directly to discuss your project, confirm details, and provide transparent flat-rate pricing.
+                  Fill out this brief form and Young Electric Inc will call you directly to discuss your project, confirm details, and provide transparent flat-rate pricing.
                 </p>
 
                 {submitted ? (
@@ -162,7 +162,7 @@ export default function ContactPage() {
                     </div>
                     <h4 className="text-lg font-bold text-success-900">Thank You, {formData.name || 'Valued Customer'}!</h4>
                     <p className="text-sm text-success-800 leading-relaxed max-w-md mx-auto">
-                      Your request has been received directly by master electricians Ung Electric. We will review your project details and contact you shortly at <strong>{formData.phone || 'your phone number'}</strong>.
+                      Your request has been received directly by master electricians Young Electric Inc. We will review your project details and contact you shortly at <strong>{formData.phone || 'your phone number'}</strong>.
                     </p>
                     <p className="text-xs text-neutral-600 pt-2">
                       Need immediate help? Call us directly at <a href={site.phoneRaw} className="font-bold text-primary-700 underline">{site.phone}</a>.
@@ -193,7 +193,7 @@ export default function ContactPage() {
                           required
                           value={formData.phone}
                           onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                          placeholder="e.g. 561-363-0946"
+                          placeholder="e.g. +15614701433"
                           className="w-full px-4 py-3 rounded-xl border border-neutral-300 text-sm focus:outline-none focus:ring-2 focus:ring-primary-500 bg-white"
                         />
                       </div>
@@ -274,8 +274,20 @@ export default function ContactPage() {
                 )}
               </div>
 
-              {/* Service Area Card */}
+              {/* Map & Google Business Profile Card */}
               <div className="card overflow-hidden border border-neutral-200 shadow-sm rounded-3xl">
+                <div className="aspect-w-16 aspect-h-9 w-full">
+                  <iframe
+                    src={site.mapEmbed}
+                    width="100%"
+                    height="320"
+                    style={{ border: 0 }}
+                    allowFullScreen
+                    loading="lazy"
+                    referrerPolicy="strict-origin-when-cross-origin"
+                    title={`Google Maps - ${site.name} in ${site.mainLocation}, ${site.mainStateAbbr}`}
+                  />
+                </div>
                 <div className="p-6 bg-white flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
                   <div>
                     <h4 className="font-bold text-base text-neutral-900">Boca Raton Dispatch Base</h4>
@@ -284,10 +296,13 @@ export default function ContactPage() {
                     </p>
                   </div>
                   <a
-                    href={site.phoneRaw}
+                    href={site.mapsUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="btn-outline text-xs px-4 py-2.5 flex-shrink-0"
                   >
-                    Call {site.phone}
+                    <ExternalLink className="h-3.5 w-3.5" />
+                    Verify Google Listing
                   </a>
                 </div>
               </div>

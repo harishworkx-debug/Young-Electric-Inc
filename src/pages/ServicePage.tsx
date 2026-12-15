@@ -206,7 +206,7 @@ export default function ServicePage({ service }: { service: Service }) {
       <section className="section bg-white border-b border-neutral-100">
         <div className="container-page">
           <div className="text-center mb-12">
-            <span className="text-xs font-bold uppercase tracking-wider text-primary-600">Why Ung Electric</span>
+            <span className="text-xs font-bold uppercase tracking-wider text-primary-600">Why Young Electric Inc</span>
             <h2 className="mt-2 text-3xl md:text-4xl font-bold font-display text-neutral-900">
               Key Advantages for South Florida Homeowners
             </h2>
@@ -301,7 +301,7 @@ export default function ServicePage({ service }: { service: Service }) {
               Our 4-Step Professional Service Process
             </h2>
             <p className="mt-3 text-neutral-600 text-sm">
-              We eliminate guesswork with a proven, transparent workflow executed directly by Ung Electric:
+              We eliminate guesswork with a proven, transparent workflow executed directly by Young Electric Inc:
             </p>
           </div>
 
@@ -340,7 +340,7 @@ export default function ServicePage({ service }: { service: Service }) {
                 Recent {service.shortTitle} Projects in South Florida
               </h2>
               <p className="text-sm text-neutral-600 leading-relaxed">
-                Genuine residential projects completed by Ung Electric across Boca Raton and neighboring communities:
+                Genuine residential projects completed by Young Electric Inc across Boca Raton and neighboring communities:
               </p>
             </div>
 
@@ -415,10 +415,10 @@ export default function ServicePage({ service }: { service: Service }) {
                 </h2>
               </div>
               <Link 
-                to="/contact"
+                to="/reviews"
                 className="inline-flex items-center gap-1.5 text-sm font-semibold text-primary-600 hover:text-primary-800 transition-colors"
               >
-                Request Service <ArrowRight className="h-4 w-4" />
+                Read All 49 Google Reviews <ArrowRight className="h-4 w-4" />
               </Link>
             </div>
 
@@ -532,7 +532,7 @@ export default function ServicePage({ service }: { service: Service }) {
                       <div className="p-3 bg-white rounded-xl border border-primary-200 text-xs text-primary-900 space-y-1.5">
                         <div className="flex items-center gap-2 font-semibold">
                           <CheckCircle2 className="h-4 w-4 text-success-600 flex-shrink-0" />
-                          <span>Turn-Key Permitting: Ung Electric handles all municipal applications, load calculations, and inspections.</span>
+                          <span>Turn-Key Permitting: Young Electric Inc handles all municipal applications, load calculations, and inspections.</span>
                         </div>
                         <div className="flex items-center gap-2 font-semibold">
                           <CheckCircle2 className="h-4 w-4 text-success-600 flex-shrink-0" />
@@ -564,7 +564,7 @@ export default function ServicePage({ service }: { service: Service }) {
                 {/* Direct Call Card */}
                 <div className="card p-6 bg-primary-900 text-white shadow-xl">
                   <span className="text-xs font-bold uppercase tracking-wider text-accent-400">Direct Contractor Contact</span>
-                  <h3 className="font-display font-bold text-xl mt-1 mb-2">Speak With Ung Electric</h3>
+                  <h3 className="font-display font-bold text-xl mt-1 mb-2">Speak With Young Electric Inc</h3>
                   <p className="text-primary-100 text-xs mb-5 leading-relaxed">
                     Have questions about {service.shortTitle.toLowerCase()}? Get honest advice and an upfront quote directly from our master electricians.
                   </p>
@@ -654,7 +654,7 @@ export default function ServicePage({ service }: { service: Service }) {
       {/* CTA Section */}
       <CTASection
         title={`Need ${service.shortTitle} in Boca Raton?`}
-        description="Call 561-363-0946 now to speak directly with Ung Electric. Upfront flat-rate pricing, 1-year workmanship warranty, and prompt residential service."
+        description="Call +15614701433 now to speak directly with Young Electric Inc. Upfront flat-rate pricing, 1-year workmanship warranty, and prompt residential service."
       />
     </>
   );
