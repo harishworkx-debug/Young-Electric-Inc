@@ -32,7 +32,18 @@ const routes = [
   '/faqs/',
   '/contact/',
   '/reviews/',
-  '/blog/'
+  '/blog/',
+  '/locations/',
+  '/locations/a-b/',
+  '/locations/c-d/',
+  '/locations/e-f/',
+  '/locations/g-h/',
+  '/locations/i-l/',
+  '/locations/m-n/',
+  '/locations/o-p/',
+  '/locations/q-r/',
+  '/locations/s/',
+  '/locations/t-z/'
 ];
 
 // Add blog posts

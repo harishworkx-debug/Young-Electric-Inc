@@ -12,8 +12,10 @@ import FAQPage from '@/pages/FAQPage';
 import ReviewsPage from '@/pages/ReviewsPage';
 import BlogPage from '@/pages/BlogPage';
 import BlogPostPage from '@/pages/BlogPostPage';
+import LocationsDirectoryPage from '@/pages/LocationsDirectoryPage';
 import NotFoundPage from '@/pages/NotFoundPage';
 import { services, locations } from '@/data/siteData';
+import { locationGroups } from '@/data/directoryLocations';
 
 export function AppContent() {
   return (
@@ -34,6 +36,22 @@ export function AppContent() {
           <Route path="/blog/" element={<BlogPage />} />
           <Route path="/blog/:slug" element={<BlogPostPage />} />
           <Route path="/blog/:slug/" element={<BlogPostPage />} />
+          <Route path="/locations" element={<LocationsDirectoryPage />} />
+          <Route path="/locations/" element={<LocationsDirectoryPage />} />
+          {locationGroups.map((group) => (
+            <Route
+              key={group.slug}
+              path={`/locations/${group.slug}`}
+              element={<LocationsDirectoryPage groupSlug={group.slug} />}
+            />
+          ))}
+          {locationGroups.map((group) => (
+            <Route
+              key={`${group.slug}-slash`}
+              path={`/locations/${group.slug}/`}
+              element={<LocationsDirectoryPage groupSlug={group.slug} />}
+            />
+          ))}
 
           {/* Service pages */}
           {services.map((service) => (

@@ -23,6 +23,7 @@ export default function Footer() {
             
             <div className="flex flex-col space-y-2 mb-4">
               <Link to="/about" className="text-sm text-neutral-400 hover:text-primary-400 transition-colors">About Us</Link>
+              <Link to="/locations" className="text-sm text-neutral-400 hover:text-primary-400 transition-colors">All Locations</Link>
               <Link to="/faqs" className="text-sm text-neutral-400 hover:text-primary-400 transition-colors">Frequently Asked Questions</Link>
             </div>
             
