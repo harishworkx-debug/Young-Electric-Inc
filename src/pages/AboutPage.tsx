@@ -34,12 +34,12 @@ export default function AboutPage() {
             </p>
             <div className="flex flex-wrap gap-4">
               <a 
-                href={site.phoneRaw} 
+                href="/contact" 
                 onClick={() => trackPhoneCall('about_hero')}
                 className="btn-call text-lg px-8 py-4"
               >
                 <Phone className="h-5 w-5" />
-                Call our local team: {site.phone}
+                Request Service Online
               </a>
               <Link to="/contact" className="btn-outline text-white border-white/40 hover:border-accent-400 hover:text-accent-400 text-lg px-8 py-4">
                 Verify Credentials
@@ -238,7 +238,7 @@ export default function AboutPage() {
 
       <CTASection
         title="Ready to Work with Licensed Professionals Who Care?"
-        description="Call +15614701433 now to speak directly with Young Electric Inc. We provide prompt diagnostics, transparent estimates, and guaranteed electrical workmanship."
+        description="Contact us online now to speak directly with Young Electric Inc. We provide prompt diagnostics, transparent estimates, and guaranteed electrical workmanship."
       />
     </>
   );

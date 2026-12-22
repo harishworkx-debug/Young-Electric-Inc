@@ -28,12 +28,12 @@ export default function Footer() {
             </div>
             
             <a 
-              href={site.phoneRaw} 
+              href="/contact" 
               onClick={() => trackPhoneCall('footer_brand')}
               className="inline-flex items-center gap-2 text-success-400 font-semibold hover:text-success-300 transition-colors"
             >
               <Phone className="h-4 w-4" />
-              {site.phone}
+              Contact Us
             </a>
           </div>
 
@@ -77,11 +77,11 @@ export default function Footer() {
               <li className="flex items-start gap-2">
                 <Phone className="h-4 w-4 mt-0.5 text-primary-400 flex-shrink-0" />
                 <a 
-                  href={site.phoneRaw} 
+                  href="/contact" 
                   onClick={() => trackPhoneCall('footer_contact_list')}
                   className="text-neutral-300 hover:text-primary-400 transition-colors font-medium"
                 >
-                  {site.phone}
+                  Contact Us
                 </a>
               </li>
               <li className="flex items-start gap-2">
@@ -117,7 +117,7 @@ export default function Footer() {
 
           <div className="flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-neutral-500">
             <p>© {new Date().getFullYear()} {site.name}. All rights reserved.</p>
-            <p>{site.name} • {site.phone} • South Florida</p>
+            <p>{site.name} • Contact Us • South Florida</p>
           </div>
         </div>
       </div>

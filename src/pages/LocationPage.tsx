@@ -29,13 +29,13 @@ export default function LocationPage({
     : `Electrician ${location.name} FL | ${site.name}`;
 
   const metaDescription = isPrimary
-    ? `Looking for a top-rated licensed electrician in Boca Raton, FL? Young Electric Inc provide 200A panel upgrades, EV chargers & repairs. Call ${site.phone}.`
-    : `Looking for a licensed residential electrician in ${location.name}, ${location.stateAbbr}? Young Electric Inc provides expert home repairs, 200A panel upgrades, EV chargers, and safety inspections. Call ${site.phone}.`;
+    ? `Looking for a top-rated licensed electrician in Boca Raton, FL? Young Electric Inc provide 200A panel upgrades, EV chargers & repairs. Call $Contact Us.`
+    : `Looking for a licensed residential electrician in ${location.name}, ${location.stateAbbr}? Young Electric Inc provides expert home repairs, 200A panel upgrades, EV chargers, and safety inspections. Call $Contact Us.`;
 
   const faqsToUse = location.localFaqs || [
     {
       q: `Do you provide residential electrical services in ${location.name}, ${location.stateAbbr}?`,
-      a: `Yes. Young Electric Inc is a fully licensed and insured electrical contractor dispatched directly to homes throughout ${location.name}. Call ${site.phone} to schedule service.`
+      a: `Yes. Young Electric Inc is a fully licensed and insured electrical contractor dispatched directly to homes throughout ${location.name}. Call $Contact Us to schedule service.`
     },
     {
       q: `Are you a licensed and insured electrical contractor?`,
@@ -61,8 +61,7 @@ export default function LocationPage({
     '@context': 'https://schema.org',
     '@type': 'Electrician',
     name: `${site.name} - ${location.name}`,
-    telephone: site.phone,
-    url: `${site.domain}/${slug}`,
+        url: `${site.domain}/${slug}`,
     areaServed: {
       '@type': 'City',
       name: location.name,
@@ -138,12 +137,12 @@ export default function LocationPage({
 
             <div className="flex flex-col sm:flex-row items-start sm:items-center gap-4">
               <a 
-                href={site.phoneRaw} 
+                href="/contact" 
                 onClick={() => trackPhoneCall(`location_hero_${location.slug}`)}
                 className="btn-call text-lg px-8 py-4 w-full sm:w-auto"
               >
                 <Phone className="h-5 w-5" />
-                Call our local team: {site.phone}
+                Request Service Online
               </a>
               <Link to="/contact" className="btn-outline text-white border-white/40 hover:border-accent-400 hover:text-accent-400 w-full sm:w-auto">
                 Request Service
@@ -426,9 +425,9 @@ export default function LocationPage({
                   <p className="text-primary-100 text-sm mb-5 leading-relaxed">
                     No middlemen or automated call centers. Call now to discuss your electrical project directly with our licensed owners.
                   </p>
-                  <a href={site.phoneRaw} className="btn-accent w-full justify-center text-base py-3.5 shadow-lg">
+                  <a href="/contact" className="btn-accent w-full justify-center text-base py-3.5 shadow-lg">
                     <Phone className="h-5 w-5" />
-                    Call {site.phone}
+                    Request Service
                   </a>
                   <p className="text-xs text-primary-200 text-center mt-3">
                     Fast response • Same-day emergency service available
@@ -488,7 +487,7 @@ export default function LocationPage({
       {/* Final Call to Action */}
       <CTASection
         title={`Need a Licensed Residential Electrician in ${location.name}?`}
-        description={`Call ${site.phone} today for safe, reliable home electrical service in ${location.name}. Upfront flat-rate pricing and guaranteed workmanship by Young Electric Inc.`}
+        description={`Call $Contact Us today for safe, reliable home electrical service in ${location.name}. Upfront flat-rate pricing and guaranteed workmanship by Young Electric Inc.`}
       />
     </>
   );

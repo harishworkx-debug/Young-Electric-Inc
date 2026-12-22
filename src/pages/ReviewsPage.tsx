@@ -207,9 +207,9 @@ export default function ReviewsPage() {
               </p>
             </div>
             <div className="flex flex-col sm:flex-row gap-3 w-full md:w-auto flex-shrink-0">
-              <a href={site.phoneRaw} className="btn-call text-base justify-center py-3.5 px-7">
+              <a href="/contact" className="btn-call text-base justify-center py-3.5 px-7">
                 <Phone className="h-4 w-4" />
-                Call {site.phone}
+                Request Service
               </a>
               <Link to="/contact" className="btn-outline text-white border-white/40 hover:border-accent-400 hover:text-accent-400 text-base justify-center py-3.5 px-7">
                 Schedule Service

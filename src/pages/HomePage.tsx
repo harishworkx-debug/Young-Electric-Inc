@@ -25,8 +25,7 @@ const serviceSchema = {
   team: {
     '@type': 'LocalBusiness',
     name: site.name,
-    telephone: site.phone,
-  },
+      },
   areaServed: locations.map((l) => `${l.name}, ${l.stateAbbr}`),
   hasOfferCatalog: {
     '@type': 'OfferCatalog',
@@ -43,7 +42,7 @@ export default function HomePage() {
     <>
       <SEO
         title="Young Electric Inc | Licensed Electrician in Boca Raton, FL"
-        description="Looking for a licensed electrician in Boca Raton, FL? Master electricians Young Electric Inc offer same-day repairs, 200A panel upgrades, EV chargers & Generac backup generators. Upfront flat pricing. Call +15614701433."
+        description="Looking for a licensed electrician in Boca Raton, FL? Master electricians Young Electric Inc offer same-day repairs, 200A panel upgrades, EV chargers & Generac backup generators. Upfront flat pricing. Contact us online."
         canonicalPath="/"
         schema={[localBusinessSchema, faqSchema, serviceSchema]}
       />
@@ -80,12 +79,12 @@ export default function HomePage() {
 
             <div className="flex flex-col sm:flex-row items-start sm:items-center gap-4 mb-10">
               <a 
-                href={site.phoneRaw} 
+                href="/contact" 
                 onClick={() => trackPhoneCall('home_hero')}
                 className="btn-call text-lg px-8 py-4 w-full sm:w-auto"
               >
                 <Phone className="h-5 w-5" />
-                Call {site.phone}
+                Request Service
               </a>
               <Link to="/#services" className="btn-outline text-white border-white/40 hover:border-accent-400 hover:text-accent-400 w-full sm:w-auto">
                 Explore Services
@@ -174,9 +173,9 @@ export default function HomePage() {
                 ))}
               </div>
 
-              <a href={site.phoneRaw} className="btn-call mt-8">
+              <a href="/contact" className="btn-call mt-8">
                 <Phone className="h-4 w-4" />
-                Call Now: {site.phone}
+                Request Service
               </a>
             </div>
 
@@ -253,7 +252,7 @@ export default function HomePage() {
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {[
-              { num: '1', title: 'Call Us', desc: 'Dial +15614701433 and tell us about your electrical repair or project.', icon: Phone },
+              { num: '1', title: 'Call Us', desc: 'Submit a request and tell us about your electrical repair or project.', icon: Phone },
               { num: '2', title: 'Direct Assessment', desc: 'Speak directly with master electricians our local team for upfront pricing.', icon: Zap },
               { num: '3', title: 'Expert Service', desc: 'We complete the job cleanly, safely to code, and provide full warranty coverage.', icon: CheckCircle2 },
             ].map((step) => (

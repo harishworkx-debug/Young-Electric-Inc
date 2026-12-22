@@ -23,8 +23,7 @@ export default function SEO({ title, description, canonicalPath, schema = [] }: 
     '@context': 'https://schema.org',
     '@type': 'LocalBusiness',
     name: site.name,
-    telephone: site.phone,
-    url: site.domain,
+        url: site.domain,
     image: `${site.domain}/og-image.jpg`,
     priceRange: '$$',
     address: {

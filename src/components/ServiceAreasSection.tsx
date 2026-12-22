@@ -37,9 +37,9 @@ export default function ServiceAreasSection() {
           <p className="text-neutral-600 mb-4">
             Don&apos;t see your city? Call us and we will try to connect you with our team in your area.
           </p>
-          <a href={site.phoneRaw} className="btn-call">
+          <a href="/contact" className="btn-call">
             <Phone className="h-4 w-4" />
-            Call {site.phone}
+            Request Service
           </a>
         </div>
       </div>

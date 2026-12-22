@@ -213,8 +213,8 @@ export default function BlogPostPage() {
                   <span>•</span>
                   <span>Palm Beach & Broward Counties</span>
                   <span>•</span>
-                  <a href={site.phoneRaw} className="font-bold text-primary-600 hover:underline">
-                    Call: {site.phone}
+                  <a href="/contact" className="font-bold text-primary-600 hover:underline">
+                    Request Service
                   </a>
                 </div>
               </div>
@@ -231,9 +231,9 @@ export default function BlogPostPage() {
               </p>
             </div>
             <div className="flex flex-col sm:flex-row items-center gap-3 w-full sm:w-auto flex-shrink-0">
-              <a href={site.phoneRaw} className="btn-call w-full sm:w-auto text-base justify-center py-3.5 px-6">
+              <a href="/contact" className="btn-call w-full sm:w-auto text-base justify-center py-3.5 px-6">
                 <Phone className="h-4 w-4" />
-                Call {site.phone}
+                Request Service
               </a>
               <Link to="/contact" className="btn-outline text-white border-white/40 hover:border-accent-400 hover:text-accent-400 w-full sm:w-auto text-base justify-center py-3.5 px-6">
                 Contact Us

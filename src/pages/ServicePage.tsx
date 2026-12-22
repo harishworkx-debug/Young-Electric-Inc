@@ -44,8 +44,7 @@ export default function ServicePage({ service }: { service: Service }) {
     provider: {
       '@type': 'LocalBusiness',
       name: site.name,
-      telephone: site.phone,
-      url: site.domain,
+            url: site.domain,
     },
     areaServed: [
       { '@type': 'City', name: 'Boca Raton' },
@@ -167,12 +166,12 @@ export default function ServicePage({ service }: { service: Service }) {
             {/* Primary Action & Visible Phone Number */}
             <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
               <a 
-                href={site.phoneRaw} 
+                href="/contact" 
                 onClick={() => trackPhoneCall('service_hero')}
                 className="btn-call text-base sm:text-lg px-8 py-4 justify-center shadow-lg"
               >
                 <Phone className="h-5 w-5" />
-                {service.ctaText || `Call for ${service.shortTitle}`}: {site.phone}
+                {service.ctaText || `Call for ${service.shortTitle}`}: Contact Us
               </a>
               <Link to="/contact" className="btn-outline text-white border-white/40 hover:border-accent-400 hover:text-accent-400 justify-center py-4 px-6">
                 Online Inquiry
@@ -569,12 +568,12 @@ export default function ServicePage({ service }: { service: Service }) {
                     Have questions about {service.shortTitle.toLowerCase()}? Get honest advice and an upfront quote directly from our master electricians.
                   </p>
                   <a 
-                    href={site.phoneRaw} 
+                    href="/contact" 
                     onClick={() => trackPhoneCall('service_sidebar')}
                     className="btn-call w-full justify-center text-base py-3.5 shadow-md"
                   >
                     <Phone className="h-4 w-4" />
-                    Call {site.phone}
+                    Request Service
                   </a>
                   <p className="text-xs text-primary-200 text-center mt-3">
                     Mon–Sat 8AM–5PM • Emergency Service Available
@@ -654,7 +653,7 @@ export default function ServicePage({ service }: { service: Service }) {
       {/* CTA Section */}
       <CTASection
         title={`Need ${service.shortTitle} in Boca Raton?`}
-        description="Call +15614701433 now to speak directly with Young Electric Inc. Upfront flat-rate pricing, 1-year workmanship warranty, and prompt residential service."
+        description="Contact us online now to speak directly with Young Electric Inc. Upfront flat-rate pricing, 1-year workmanship warranty, and prompt residential service."
       />
     </>
   );

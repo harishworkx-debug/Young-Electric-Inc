@@ -9,7 +9,7 @@ type CTASectionProps = {
 
 export default function CTASection({
   title = 'Need a Residential Electrician in Boca Raton?',
-  description = 'Call +15614701433 now to speak directly with master electricians Young Electric Inc. Honest diagnostics, transparent flat-rate pricing, and guaranteed code compliance.',
+  description = 'Contact us online now to speak directly with master electricians Young Electric Inc. Honest diagnostics, transparent flat-rate pricing, and guaranteed code compliance.',
 }: CTASectionProps) {
   return (
     <section className="relative overflow-hidden bg-gradient-to-br from-primary-800 via-primary-900 to-neutral-900 py-16 md:py-20">
@@ -28,13 +28,13 @@ export default function CTASection({
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <a 
-              href={site.phoneRaw} 
+              href="/contact" 
               onClick={() => trackPhoneCall('cta_section')}
-              aria-label={`Call Young Electric Inc at ${site.phone}`}
+              aria-label={`Call Young Electric Inc at $Contact Us`}
               className="btn-call text-base sm:text-lg px-8 py-4 w-full sm:w-auto justify-center shadow-xl"
             >
               <Phone className="h-5 w-5" />
-              Call {site.phone}
+              Request Service
             </a>
           </div>
 

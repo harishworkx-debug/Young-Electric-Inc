@@ -27,7 +27,7 @@ export default function ContactPage() {
     <>
       <SEO
         title={`Contact ${site.name} | Licensed Electrician Boca Raton, FL`}
-        description={`Contact Young Electric Inc directly at +15614701433. Speak with owners Young Electric Inc. Licensed Florida electrical contractor serving Boca Raton, Delray Beach, Parkland, Coral Springs, and South Florida.`}
+        description={`Contact Young Electric Inc directly online. Speak with owners Young Electric Inc. Licensed Florida electrical contractor serving Boca Raton, Delray Beach, Parkland, Coral Springs, and South Florida.`}
         canonicalPath="/contact"
         schema={[localBusinessSchema]}
       />
@@ -50,13 +50,13 @@ export default function ContactPage() {
             </p>
             <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
               <a 
-                href={site.phoneRaw} 
+                href="/contact" 
                 onClick={() => trackPhoneCall('contact_page_hero')}
-                aria-label={`Call Young Electric Inc at ${site.phone}`}
+                aria-label={`Call Young Electric Inc at $Contact Us`}
                 className="btn-call text-base sm:text-lg px-8 py-4 justify-center shadow-lg"
               >
                 <Phone className="h-5 w-5" />
-                Call {site.phone}
+                Request Service
               </a>
               <span className="text-xs text-neutral-300 sm:text-left text-center">
                 Mon–Sat 8:00 AM – 5:00 PM • 24/7 Emergency Dispatch
@@ -86,9 +86,9 @@ export default function ContactPage() {
               <div className="space-y-4">
                 {/* Phone Card with Click-to-Call */}
                 <a 
-                  href={site.phoneRaw} 
+                  href="/contact" 
                   onClick={() => trackPhoneCall('contact_page_card')}
-                  aria-label={`Call Young Electric Inc at ${site.phone}`}
+                  aria-label={`Call Young Electric Inc at $Contact Us`}
                   className="flex items-center gap-4 p-5 card-hover border border-neutral-200 shadow-sm rounded-2xl group"
                 >
                   <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-success-100 flex-shrink-0 group-hover:scale-105 transition-transform">
@@ -96,7 +96,7 @@ export default function ContactPage() {
                   </div>
                   <div>
                     <p className="text-xs text-neutral-500 font-medium">Direct Phone (Fastest Response)</p>
-                    <p className="text-xl font-bold text-neutral-900 group-hover:text-primary-600 transition-colors">{site.phone}</p>
+                    <p className="text-xl font-bold text-neutral-900 group-hover:text-primary-600 transition-colors">Contact Us</p>
                     <p className="text-xs text-success-700 font-semibold mt-0.5">Call or Text • Speak with our local team</p>
                   </div>
                 </a>
@@ -165,7 +165,7 @@ export default function ContactPage() {
                       Your request has been received directly by master electricians Young Electric Inc. We will review your project details and contact you shortly at <strong>{formData.phone || 'your phone number'}</strong>.
                     </p>
                     <p className="text-xs text-neutral-600 pt-2">
-                      Need immediate help? Call us directly at <a href={site.phoneRaw} className="font-bold text-primary-700 underline">{site.phone}</a>.
+                      Need immediate help? Call us directly at <a href="/contact" className="font-bold text-primary-700 underline">Contact Us</a>.
                     </p>
                   </div>
                 ) : (
@@ -193,7 +193,7 @@ export default function ContactPage() {
                           required
                           value={formData.phone}
                           onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                          placeholder="e.g. +15614701433"
+                          placeholder="e.g. "
                           className="w-full px-4 py-3 rounded-xl border border-neutral-300 text-sm focus:outline-none focus:ring-2 focus:ring-primary-500 bg-white"
                         />
                       </div>

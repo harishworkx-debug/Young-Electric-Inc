@@ -8,8 +8,8 @@ export const site = {
   insuranceCoverage: '$2,000,000 General Liability & Workers’ Compensation Insured',
   yearsInBusiness: '10+ Years Serving South Florida',
   domain: 'https://www.youngelectricincfl.com',
-  phone: '+15614701433',
-  phoneRaw: 'tel:+15614701433',
+  phone: '',
+  phoneRaw: 'tel:',
   email: 'info@youngelectricincfl.com',
   mainLocation: 'Boca Raton',
   mainState: 'Florida',
@@ -129,7 +129,7 @@ export const services: Service[] = [
     shortTitle: 'Electrical Repair',
     h1: 'Electrical Repair in Boca Raton, FL',
     metaTitle: 'Electrical Repair Boca Raton, FL | Same-Day Service | Young Electric Inc',
-    metaDescription: 'Need fast, reliable electrical repair in Boca Raton, FL? Licensed master electricians Young Electric Inc fix flickering lights, dead outlets & tripped breakers with upfront pricing. Call +15614701433.',
+    metaDescription: 'Need fast, reliable electrical repair in Boca Raton, FL? Licensed master electricians Young Electric Inc fix flickering lights, dead outlets & tripped breakers with upfront pricing. Contact us online.',
     heroImage: images.electricianDrill,
     heroImageAlt: 'Electrician performing electrical repair work on a residential panel in Boca Raton, FL',
     icon: 'Wrench',
@@ -257,7 +257,7 @@ export const services: Service[] = [
       { q: 'How much does a typical electrical repair cost in Boca Raton?', a: 'Most common residential repairs (such as replacing failed GFCI outlets, resolving loose neutral connections, or replacing weak circuit breakers) range between $175 and $450. We provide an exact, flat-rate quote before any work starts so you never face surprise bills.' },
       { q: 'Is a warm wall outlet dangerous?', a: 'Yes. Receptacles should never feel noticeably warm or hot to the touch. Warmth indicates electrical resistance and arcing behind the wall plate, typically from loose wire nuts or deteriorated backstabbed connections. Switch off the breaker controlling that circuit and call us for an inspection.' },
       { q: 'Why does my circuit breaker keep tripping even when nothing is plugged in?', a: 'If a breaker trips immediately upon resetting with nothing connected, there is likely a direct short circuit (hot wire contacting a bare ground or neutral) or a defective breaker mechanism. Forcing the breaker to stay on can cause wire insulation to melt.' },
-      { q: 'Do you offer same-day electrical repair in Boca Raton?', a: 'Yes. We prioritize urgent residential repair calls throughout Boca Raton, Delray Beach, and neighboring communities. When you call +15614701433, you speak directly with our local team to arrange fast dispatch.' }
+      { q: 'Do you offer same-day electrical repair in Boca Raton?', a: 'Yes. We prioritize urgent residential repair calls throughout Boca Raton, Delray Beach, and neighboring communities. When you contact us online, you speak directly with our local team to arrange fast dispatch.' }
     ],
     relatedServices: ['electrical-panel-service-boca-raton-fl', 'breaker-repair-boca-raton-fl', 'outlet-repair-boca-raton-fl', 'electrical-troubleshooting-boca-raton-fl']
   },
@@ -271,7 +271,7 @@ export const services: Service[] = [
     shortTitle: 'Electrical Panel Replacement',
     h1: 'Electrical Panel Replacement in Boca Raton, FL',
     metaTitle: 'Electrical Panel Replacement Boca Raton, FL | 200A Upgrades | Young Electric Inc',
-    metaDescription: 'Need an electrical panel replacement or 200A upgrade in Boca Raton, FL? Licensed contractor Young Electric Inc handle load calculations, City permits & FPL coordination. Call +15614701433.',
+    metaDescription: 'Need an electrical panel replacement or 200A upgrade in Boca Raton, FL? Licensed contractor Young Electric Inc handle load calculations, City permits & FPL coordination. Contact us online.',
     heroImage: images.panelCloseup,
     heroImageAlt: 'Close-up of a modern 200-amp residential electrical panel with circuit breakers in a Boca Raton, FL home',
     icon: 'LayoutGrid',
@@ -399,11 +399,11 @@ export const services: Service[] = [
     shortTitle: 'Emergency Electrician',
     h1: 'Emergency Electrician in Boca Raton, FL',
     metaTitle: 'Emergency Electrician Boca Raton, FL | 24/7 Rapid Dispatch | Young Electric Inc',
-    metaDescription: 'Need an emergency electrician in Boca Raton, FL? Burning smells, sparking outlets, or power loss? Call licensed master electricians Young Electric Inc 24/7 at +15614701433.',
+    metaDescription: 'Need an emergency electrician in Boca Raton, FL? Burning smells, sparking outlets, or power loss? Call licensed master electricians Young Electric Inc 24/7 online.',
     heroImage: '/images/friendly-local-electrician.jpg',
     heroImageAlt: 'Emergency electrician arriving quickly in Boca Raton for urgent electrical repairs',
     icon: 'Clock',
-    ctaText: 'Call Emergency Dispatch: +15614701433',
+    ctaText: 'Request Emergency Dispatch',
     intro: 'Electrical emergencies present real risks of shock, structural fire, and catastrophic damage. Whether you are experiencing an acrid burning odor from your breaker box, violent arcing from a wall outlet, or a sudden loss of power during a tropical storm, Young Electric Inc provides rapid, dependable residential emergency response in Boca Raton. You speak directly with Young Electric Inc—licensed master electricians who guide you through emergency shut-off steps over the phone and dispatch immediately with fully stocked service vehicles.',
     benefits: [
       { title: 'Immediate Contractor Contact', desc: 'No call centers or third-party answering services. Speak directly with owners Young Electric Inc.', icon: 'Phone' },
@@ -500,7 +500,7 @@ export const services: Service[] = [
           '2. Safely De-Energize Power: If it is safe to approach the panel (no standing water on the floor, no smoke or active sparks emitting from the enclosure), firmly flip the Main Circuit Breaker to the OFF position.',
           '3. Do Not Touch Compromised Appliances: If an appliance or cord is sizzling, do not attempt to yank the plug with bare hands. Shut down the breaker controlling that specific branch first.',
           '4. Identify Utility Responsibilities: If overhead power lines connecting from the street pole to your home weatherhead are torn down or sparking on your lawn, keep at least 30 feet away and call FPL immediately at 1-800-4-OUTAGE (1-800-468-8243).',
-          '5. Call Young Electric Inc: For all internal wiring hazards, panel meltdowns, and sparking circuits, call +15614701433 for immediate expert contractor guidance.'
+          '5. Call Young Electric Inc: For all internal wiring hazards, panel meltdowns, and sparking circuits, contact us online for immediate expert contractor guidance.'
         ]
       },
       {
@@ -513,7 +513,7 @@ export const services: Service[] = [
     faqs: [
       { q: 'What is considered an electrical emergency?', a: 'Any situation presenting an immediate threat of fire or shock is an emergency. This includes acrid burning odors, buzzing panels, sparking outlets, water entering electrical enclosures, or exposed live wires. Intermittent light flickering can usually be scheduled during normal hours.' },
       { q: 'Can I reset a breaker that tripped with a loud bang?', a: 'No. A loud bang indicates a severe short circuit or dead ground fault. Resetting the breaker forces it to close into an active fault, which can cause arc flash, vaporize copper, and ruin the panel busbar. Leave it off until diagnosed.' },
-      { q: 'Who do I call if my power goes out completely?', a: 'First, check if your neighbors have power. If the entire street is dark, report the outage to FPL at 1-800-4-OUTAGE. If your neighbors have power but your home is completely dead—or only half the circuits work—call Young Electric Inc at +15614701433.' },
+      { q: 'Who do I call if my power goes out completely?', a: 'First, check if your neighbors have power. If the entire street is dark, report the outage to FPL at 1-800-4-OUTAGE. If your neighbors have power but your home is completely dead—or only half the circuits work—call Young Electric Inc online.' },
       { q: 'Do you charge extra for emergency service calls?', a: 'We maintain clear, upfront flat-rate emergency pricing. We explain our diagnostic fee and repair rates before dispatching so you have complete visibility and peace of mind.' }
     ],
     relatedServices: ['electrical-repair-boca-raton-fl', 'breaker-repair-boca-raton-fl', 'electrical-panel-service-boca-raton-fl', 'electrical-troubleshooting-boca-raton-fl']
@@ -528,7 +528,7 @@ export const services: Service[] = [
     shortTitle: 'Residential Electrician',
     h1: 'Residential Electrician in Boca Raton, FL',
     metaTitle: 'Licensed Residential Electrician Boca Raton, FL | Young Electric Inc',
-    metaDescription: 'Trusted residential electrician in Boca Raton, FL. Young Electric Inc deliver expert home electrical repairs, panel upgrades, and EV charger installations. Call +15614701433.',
+    metaDescription: 'Trusted residential electrician in Boca Raton, FL. Young Electric Inc deliver expert home electrical repairs, panel upgrades, and EV charger installations. Contact us online.',
     heroImage: images.heroElectrician,
     heroImageAlt: 'Residential electrician working on an electrical panel in a Boca Raton, FL home',
     icon: 'Home',
@@ -564,7 +564,7 @@ export const services: Service[] = [
       {
         step: 1,
         title: 'Direct Consultation With our local team',
-        description: 'Call +15614701433. We listen to your specific home electrical goals or concerns and schedule a prompt, convenient home walkthrough.'
+        description: 'Contact us online. We listen to your specific home electrical goals or concerns and schedule a prompt, convenient home walkthrough.'
       },
       {
         step: 2,
@@ -639,7 +639,7 @@ export const services: Service[] = [
     faqs: [
       { q: 'Are you licensed and insured in the State of Florida?', a: 'Yes. Young Electric Inc is a State of Florida Certified Electrical Contractor. We carry $2,000,000 in commercial general liability insurance and full workers\' compensation coverage to protect you and your property completely.' },
       { q: 'Do you work on commercial buildings or rental properties?', a: 'We exclusively serve residential homeowners, including single-family residences, townhomes, and private condominiums. We do not take on commercial office buildings, industrial warehouses, or retail projects, allowing us to deliver unmatched residential specialization.' },
-      { q: 'How do I schedule an appointment with our local team?', a: 'Simply call us at +15614701433 or submit an inquiry through our contact form. You speak directly with our team, and we will schedule a convenient time to assess your home.' },
+      { q: 'How do I schedule an appointment with our local team?', a: 'Simply call us online or submit an inquiry through our contact form. You speak directly with our team, and we will schedule a convenient time to assess your home.' },
       { q: 'What areas in South Florida do you serve?', a: 'Our primary dispatch hub is Boca Raton, and we regularly serve homeowners throughout Delray Beach, Boynton Beach, Parkland, Coral Springs, Deerfield Beach, Coconut Creek, and Pompano Beach.' }
     ],
     relatedServices: ['electrical-repair-boca-raton-fl', 'electrical-panel-service-boca-raton-fl', 'ev-charger-installation-boca-raton-fl', 'electrical-inspection-boca-raton-fl']
@@ -654,7 +654,7 @@ export const services: Service[] = [
     shortTitle: 'EV Charger Installation',
     h1: 'EV Charger Installation in Boca Raton, FL',
     metaTitle: 'EV Charger Installation Boca Raton, FL | Tesla & Level 2 | Young Electric Inc',
-    metaDescription: 'Licensed EV charger installation in Boca Raton, FL. Young Electric Inc install Tesla Wall Connectors & Level 2 240V circuits with full City permits & load calculations. Call +15614701433.',
+    metaDescription: 'Licensed EV charger installation in Boca Raton, FL. Young Electric Inc install Tesla Wall Connectors & Level 2 240V circuits with full City permits & load calculations. Contact us online.',
     heroImage: images.evCharger,
     heroImageAlt: 'Level 2 home EV charging station installed in a modern Boca Raton, FL garage',
     icon: 'BatteryCharging',
@@ -779,7 +779,7 @@ export const services: Service[] = [
     shortTitle: 'Outlet Repair',
     h1: 'Outlet Repair & Replacement in Boca Raton, FL',
     metaTitle: 'GFCI Outlet Repair & Replacement Boca Raton, FL | Young Electric Inc',
-    metaDescription: 'GFCI outlet not working or tripping? Licensed electricians Young Electric Inc provide same-day GFCI repair, outlet replacement & 240V installations in Boca Raton & Delray Beach. Call +15614701433.',
+    metaDescription: 'GFCI outlet not working or tripping? Licensed electricians Young Electric Inc provide same-day GFCI repair, outlet replacement & 240V installations in Boca Raton & Delray Beach. Contact us online.',
     heroImage: images.outletInstall,
     heroImageAlt: 'Electrician repairing a wall receptacle in a residential Boca Raton, FL home',
     icon: 'Plug',
@@ -894,7 +894,7 @@ export const services: Service[] = [
     shortTitle: 'Light Switch Repair',
     h1: 'Light Switch Repair & Replacement in Boca Raton, FL',
     metaTitle: 'Light Switch Repair & Dimmer Installation Boca Raton, FL | Young Electric Inc',
-    metaDescription: 'Need light switch repair or smart dimmer installation in Boca Raton, FL? Young Electric Inc fix sparking switches, 3-way faults, and buzzing dimmers. Call +15614701433.',
+    metaDescription: 'Need light switch repair or smart dimmer installation in Boca Raton, FL? Young Electric Inc fix sparking switches, 3-way faults, and buzzing dimmers. Contact us online.',
     heroImage: images.switchWall,
     heroImageAlt: 'Modern decora light switch installation in a Boca Raton, FL home',
     icon: 'ToggleLeft',
@@ -998,7 +998,7 @@ export const services: Service[] = [
     shortTitle: 'Electrical Inspection',
     h1: 'Electrical Inspection in Boca Raton, FL',
     metaTitle: 'Home Electrical Inspection Boca Raton FL | Young Electric Inc',
-    metaDescription: 'Need a residential electrical inspection in Boca Raton, FL? Young Electric Inc deliver comprehensive home safety & insurance 4-point electrical inspections. Call +15614701433.',
+    metaDescription: 'Need a residential electrical inspection in Boca Raton, FL? Young Electric Inc deliver comprehensive home safety & insurance 4-point electrical inspections. Contact us online.',
     heroImage: images.inspection,
     heroImageAlt: 'Home electrical inspection checklist being reviewed for a residential property in Boca Raton, FL',
     icon: 'ClipboardCheck',
@@ -1106,7 +1106,7 @@ export const services: Service[] = [
     shortTitle: 'Lighting Installation',
     h1: 'Lighting Installation in Boca Raton, FL',
     metaTitle: 'Lighting Installation Boca Raton FL | Young Electric Inc',
-    metaDescription: 'Upgrade your home with custom lighting installation in Boca Raton, FL. Recessed LED wafer lights, chandeliers, and landscape lighting by Young Electric Inc. Call +15614701433.',
+    metaDescription: 'Upgrade your home with custom lighting installation in Boca Raton, FL. Recessed LED wafer lights, chandeliers, and landscape lighting by Young Electric Inc. Contact us online.',
     heroImage: images.lightingLivingRoom,
     heroImageAlt: 'Beautiful modern living room with elegant lighting installation in a Boca Raton, FL home',
     icon: 'Lightbulb',
@@ -1204,7 +1204,7 @@ export const services: Service[] = [
     shortTitle: 'Residential Wiring',
     h1: 'Residential Wiring & Rewiring in Boca Raton, FL',
     metaTitle: 'Residential Electrical Wiring & Rewiring Boca Raton, FL | Young Electric Inc',
-    metaDescription: 'Complete residential wiring, dedicated appliance circuits, and home rewiring in Boca Raton, FL. Young Electric Inc deliver master-level code-compliant wiring. Call +15614701433.',
+    metaDescription: 'Complete residential wiring, dedicated appliance circuits, and home rewiring in Boca Raton, FL. Young Electric Inc deliver master-level code-compliant wiring. Contact us online.',
     heroImage: images.wiring,
     heroImageAlt: 'Electrician installing new residential electrical wiring in a Boca Raton, FL home',
     icon: 'Cable',
@@ -1298,7 +1298,7 @@ export const services: Service[] = [
     shortTitle: 'Breaker Repair',
     h1: 'Circuit Breaker Repair & Replacement in Boca Raton, FL',
     metaTitle: 'Circuit Breaker Repair & Tripping Breaker Fix Boca Raton, FL | Young Electric Inc',
-    metaDescription: 'Circuit breaker keeps tripping? Licensed master electricians Young Electric Inc diagnose tripped breakers, replace faulty OEM breakers & repair panels in Boca Raton. Call +15614701433.',
+    metaDescription: 'Circuit breaker keeps tripping? Licensed master electricians Young Electric Inc diagnose tripped breakers, replace faulty OEM breakers & repair panels in Boca Raton. Contact us online.',
     heroImage: images.panelCloseup,
     heroImageAlt: 'Close-up of circuit breakers in an electrical panel in a Boca Raton, FL home',
     icon: 'Cpu',
@@ -1401,7 +1401,7 @@ export const services: Service[] = [
     shortTitle: 'Ceiling Fan Installation',
     h1: 'Ceiling Fan Installation in Boca Raton, FL',
     metaTitle: 'Ceiling Fan Installation & Replacement Boca Raton, FL | Young Electric Inc',
-    metaDescription: 'Professional ceiling fan installation in Boca Raton, FL. Secure fan-rated boxes, high-ceiling downrods, and patio fans installed by Young Electric Inc. Call +15614701433.',
+    metaDescription: 'Professional ceiling fan installation in Boca Raton, FL. Secure fan-rated boxes, high-ceiling downrods, and patio fans installed by Young Electric Inc. Contact us online.',
     heroImage: images.ceilingFanRoom,
     heroImageAlt: 'Modern ceiling fan installed in a residential living room in Boca Raton, FL',
     icon: 'Fan',
@@ -1495,7 +1495,7 @@ export const services: Service[] = [
     shortTitle: 'Surge Protection',
     h1: 'Whole-Home Surge Protection in Boca Raton, FL',
     metaTitle: 'Whole-Home Surge Protection Boca Raton, FL | Lightning Defense | Young Electric Inc',
-    metaDescription: 'Protect your appliances and electronics from Florida lightning surges. Young Electric Inc install Type 2 whole-home surge protectors in Boca Raton. Call +15614701433.',
+    metaDescription: 'Protect your appliances and electronics from Florida lightning surges. Young Electric Inc install Type 2 whole-home surge protectors in Boca Raton. Contact us online.',
     heroImage: images.surgeProtection,
     heroImageAlt: 'Whole-home surge protection device installed beside a residential electrical panel in Boca Raton, FL',
     icon: 'Shield',
@@ -1593,7 +1593,7 @@ export const services: Service[] = [
     shortTitle: 'Generator Installation',
     h1: 'Home Backup, Generac & Standby Generator Installation in Boca Raton, FL',
     metaTitle: 'Generator Installation Boca Raton, FL | Generac & Backup Power | Young Electric Inc',
-    metaDescription: 'Need a home backup or Generac standby generator in Boca Raton or Parkland? Young Electric Inc handle generator installation, transfer switches, interlocks & service. Call +15614701433.',
+    metaDescription: 'Need a home backup or Generac standby generator in Boca Raton or Parkland? Young Electric Inc handle generator installation, transfer switches, interlocks & service. Contact us online.',
     heroImage: images.generator,
     heroImageAlt: 'Residential Generac standby and backup generator installation in Boca Raton, FL',
     icon: 'Flame',
@@ -1692,7 +1692,7 @@ export const services: Service[] = [
     shortTitle: 'Electrical Troubleshooting',
     h1: 'Electrical Troubleshooting & Diagnostics in Boca Raton, FL',
     metaTitle: 'Master Electrical Troubleshooting Boca Raton, FL | Young Electric Inc',
-    metaDescription: 'Struggling with elusive electrical problems in Boca Raton, FL? Young Electric Inc use advanced diagnostic tools to trace intermittent faults and hidden shorts. Call +15614701433.',
+    metaDescription: 'Struggling with elusive electrical problems in Boca Raton, FL? Young Electric Inc use advanced diagnostic tools to trace intermittent faults and hidden shorts. Contact us online.',
     heroImage: images.electricianPanel,
     heroImageAlt: 'Electrician inspecting breaker box for electrical troubleshooting in a Boca Raton, FL home',
     icon: 'HelpCircle',
@@ -2515,7 +2515,7 @@ export const homeFaqs = [
   { q: 'Is Young Electric Inc an electrical contractor?', a: 'Yes. Young Electric Inc is a fully licensed and insured electrical contractor. Our in-house team performs all electrical work. When you call us, you speak directly with our team who handles all service, scheduling, and pricing directly with you.' },
   { q: 'What areas do you serve?', a: 'We provide homeowners with residential electrical team members serving Boca Raton and surrounding communities in Palm Beach and Broward Counties, including Delray Beach, Deerfield Beach, Coral Springs, Parkland, Pompano Beach, Coconut Creek, and Boynton Beach.' },
   { q: 'Do you handle commercial electrical work?', a: 'No. We exclusively provide homeowners with residential electrical services. We do not facilitate commercial, industrial, office, retail, restaurant, warehouse, or business electrical services of any kind.' },
-  { q: 'How quickly can I be connected with a local electrician?', a: 'When you call +15614701433, you speak with an available residential electrician. Same-day connections are common, though availability depends on the time of your call and our schedule.' },
+  { q: 'How quickly can I be connected with a local electrician?', a: 'When you contact us online, you speak with an available residential electrician. Same-day connections are common, though availability depends on the time of your call and our schedule.' },
   { q: 'Am I obligated to hire our team I am connected with?', a: 'No. The initial connection carries no obligation. You speak with our team, get the information you need, and decide whether to schedule service. The choice is always yours.' },
   { q: 'What types of home electrical services can I request?', a: 'We provide homeowners with team members who handle a wide range of residential electrical needs, including electrical repair, outlet and switch repair, lighting installation, electrical panel service, residential wiring, ceiling fan installation, EV charger installation, electrical inspections, surge protection, and generator electrical service.' },
   { q: 'How does your pricing work?', a: 'We provide transparent estimates. After our local team diagnoses your electrical issue on-site, we give you an exact, guaranteed price before any work begins. There are no open-ended hourly fees or unexpected surprise charges.' },
@@ -2528,8 +2528,7 @@ export const localBusinessSchema = {
   name: site.name,
   legalName: site.legalName,
   url: site.domain,
-  telephone: site.phone,
-  image: images.heroElectrician,
+    image: images.heroElectrician,
   priceRange: '$$',
   openingHoursSpecification: [
     {

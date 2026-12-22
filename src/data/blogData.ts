@@ -68,7 +68,7 @@ export const blogPosts: BlogPost[] = [
       'If your home is over 20 to 30 years old, Florida property insurers (Citizens, Heritage, Florida Peninsula, Universal) mandate a satisfactory 4-Point Inspection before issuing coverage. Electrical systems represent the #1 reason homes fail.',
       'If your panel contains Federal Pacific, Zinsco, or Challenger hardware, underwriters will reject coverage until a certified [electrical panel replacement](/electrical-panel-service-boca-raton-fl) is completed.',
       '## Schedule Your South Florida Safety Inspection',
-      'Whether you are buying a home, selling property, or securing insurance renewal, don\'t leave your electrical safety to chance. Schedule a comprehensive [electrical inspection in Boca Raton](/electrical-inspection-boca-raton-fl) with Young Electric Inc by calling **+15614701433**.'
+      'Whether you are buying a home, selling property, or securing insurance renewal, don\'t leave your electrical safety to chance. Schedule a comprehensive [electrical inspection in Boca Raton](/electrical-inspection-boca-raton-fl) with Young Electric Inc by calling ****.'
     ]
   },
 
@@ -118,7 +118,7 @@ export const blogPosts: BlogPost[] = [
       '## The 2020/2023 NEC Code Mandate',
       'Recognizing the critical importance of surge suppression, the **National Electrical Code (NEC Article 230.67)** mandated that all new residential electrical services and panel upgrades must include an approved Type 1 or Type 2 surge protective device. Florida Building Codes enforce this mandate.',
       '## Safeguard Your South Florida Home',
-      'Don\'t wait for a summer lightning storm to destroy your air conditioner and appliances. Explore our [whole-home surge protection service in Boca Raton](/surge-protection-boca-raton-fl) or call Young Electric Inc at **+15614701433** to schedule your installation.'
+      'Don\'t wait for a summer lightning storm to destroy your air conditioner and appliances. Explore our [whole-home surge protection service in Boca Raton](/surge-protection-boca-raton-fl) or call Young Electric Inc at **** to schedule your installation.'
     ]
   },
 
@@ -186,7 +186,7 @@ export const blogPosts: BlogPost[] = [
       'While hiring an unlicensed handyman may appear to save $50, electrical work carries extreme liability in Florida. Unlicensed handymen cannot legally pull permits, cannot coordinate FPL utility disconnects, and carry no workers’ compensation insurance—leaving you personally liable for jobsite injuries.',
       'Crucially, unpermitted electrical work can **void your Florida property insurance coverage** if an electrical fire occurs. Always hire a State of Florida Certified Electrical Contractor.',
       '## Request an Honest Upfront Quote',
-      'For dependable, upfront pricing with zero surprises, call Young Electric Inc at **+15614701433** or visit our [electrical repair service in Boca Raton](/electrical-repair-boca-raton-fl).'
+      'For dependable, upfront pricing with zero surprises, call Young Electric Inc at **** or visit our [electrical repair service in Boca Raton](/electrical-repair-boca-raton-fl).'
     ]
   },
 
@@ -239,7 +239,7 @@ export const blogPosts: BlogPost[] = [
       '- **Municipal Permitting:** All panel replacements legally require permits from the City of Boca Raton Building Department or Palm Beach County. We prepare calculations, pull permits, and attend the city inspector walkthrough.',
       '- **HOA Documentation:** We provide stamped technical load diagrams and specification cut sheets for your HOA Architectural Review Board.',
       '## Schedule Your Panel Evaluation Today',
-      'Don’t risk insurance cancellation or an electrical fire. Explore our [electrical panel replacement service in Boca Raton](/electrical-panel-service-boca-raton-fl) or call Young Electric Inc at **+15614701433** for an upfront, honest evaluation.'
+      'Don’t risk insurance cancellation or an electrical fire. Explore our [electrical panel replacement service in Boca Raton](/electrical-panel-service-boca-raton-fl) or call Young Electric Inc at **** for an upfront, honest evaluation.'
     ]
   },
 
@@ -293,7 +293,7 @@ export const blogPosts: BlogPost[] = [
       '## Municipal Permitting in Boca Raton & South Florida',
       'The City of Boca Raton Building Department, Palm Beach County, and Broward County legally require an electrical building permit for all new 240V EV charging circuits. Young Electric Inc handles all permit paperwork and meets the city inspector for sign-off. Permitted installation also ensures eligibility for FPL EVolution off-peak charging rebates.',
       '## Schedule Your Professional EV Charger Installation',
-      'Protect your home and vehicle with professional installation. Explore our [EV charger installation service in Boca Raton](/ev-charger-installation-boca-raton-fl) or call Young Electric Inc at **+15614701433** for an upfront flat-rate quote.'
+      'Protect your home and vehicle with professional installation. Explore our [EV charger installation service in Boca Raton](/ev-charger-installation-boca-raton-fl) or call Young Electric Inc at **** for an upfront flat-rate quote.'
     ]
   },
 
@@ -331,7 +331,7 @@ export const blogPosts: BlogPost[] = [
       'Many Boca Raton homeowners replace their electrical panels specifically because Citizens Property Insurance or private carriers threaten cancellation over Federal Pacific, Zinsco, or Challenger panels.',
       'Postponing replacement often results in forced placement into expensive high-risk surplus lines insurance policies that cost $2,000 to $4,000 *more* annually. Upgrading your panel pays for itself quickly through lower insurance premiums and guaranteed policy renewal.',
       '## Schedule Your Upfront Panel Estimate',
-      'Ready to upgrade your home’s electrical foundation? Visit our [electrical panel replacement service in Boca Raton](/electrical-panel-service-boca-raton-fl) or call Young Electric Inc at **+15614701433** to schedule your free on-site load evaluation.'
+      'Ready to upgrade your home’s electrical foundation? Visit our [electrical panel replacement service in Boca Raton](/electrical-panel-service-boca-raton-fl) or call Young Electric Inc at **** to schedule your free on-site load evaluation.'
     ]
   },
 
@@ -372,7 +372,7 @@ export const blogPosts: BlogPost[] = [
       '- Using clean, precision-bent Electrical Metallic Tubing (EMT) or rigid schedule 80 PVC conduit.',
       '- Sealing all exterior wall penetrations with silicone and duct seal to maintain your home’s hurricane envelope and prevent moisture entry.',
       '## Schedule Your Boca Raton EV Charger Installation',
-      'Ensure your home EV charging station is installed safely and to full Florida code. Visit our [EV charger installation service in Boca Raton](/ev-charger-installation-boca-raton-fl) or call Young Electric Inc at **+15614701433**.'
+      'Ensure your home EV charging station is installed safely and to full Florida code. Visit our [EV charger installation service in Boca Raton](/ev-charger-installation-boca-raton-fl) or call Young Electric Inc at ****.'
     ]
   },
 
@@ -413,7 +413,7 @@ export const blogPosts: BlogPost[] = [
       '- Plugs fit loosely and fall out easily.',
       '- Outdoor receptacles are not marked with the mandatory **WR (Weather-Resistant)** stamp.',
       '## Professional GFCI Installation & Repair',
-      'Need help resolving stubborn GFCI issues? Explore our [outlet repair service in Boca Raton](/outlet-repair-boca-raton-fl) or call Young Electric Inc at **+15614701433** for prompt flat-rate service.'
+      'Need help resolving stubborn GFCI issues? Explore our [outlet repair service in Boca Raton](/outlet-repair-boca-raton-fl) or call Young Electric Inc at **** for prompt flat-rate service.'
     ]
   },
 
@@ -461,7 +461,7 @@ export const blogPosts: BlogPost[] = [
       '- The breaker handle feels spongy, loose, or will not latch into the ON position.',
       '- Breakers in your panel are obsolete Federal Pacific, Zinsco, or Challenger models.',
       '## Professional Diagnostic Troubleshooting',
-      'Stop guessing at mystery breaker trips. Visit our [circuit breaker repair service in Boca Raton](/breaker-repair-boca-raton-fl) or call Young Electric Inc at **+15614701433** for fast, reliable diagnostics.'
+      'Stop guessing at mystery breaker trips. Visit our [circuit breaker repair service in Boca Raton](/breaker-repair-boca-raton-fl) or call Young Electric Inc at **** for fast, reliable diagnostics.'
     ]
   },
 
@@ -517,7 +517,7 @@ export const blogPosts: BlogPost[] = [
       '- **Challenger, Zinsco, or FPE panel present:** Complete 200A Panel Replacement ($2,450 – $4,200)',
       '- **Main panel buzzing or enclosure hot to touch:** Emergency Panel Replacement ($2,600 – $4,400)',
       '## Get an Honest Safety Evaluation from Young Electric Inc',
-      'At Young Electric Inc, we will never sell you an expensive panel replacement when a simple repair will solve your problem safely. Call us today at **+15614701433** to schedule an honest on-site diagnostic inspection.'
+      'At Young Electric Inc, we will never sell you an expensive panel replacement when a simple repair will solve your problem safely. Call us today at **** to schedule an honest on-site diagnostic inspection.'
     ]
   },
 
@@ -559,7 +559,7 @@ export const blogPosts: BlogPost[] = [
       '- Once grid power is restored and stable, turn on your major appliances one at a time over several minutes to avoid massive inrush demand.',
       '- Ensure your home is protected with an approved [whole-house surge protective device](/surge-protection-boca-raton-fl).',
       '## Emergency Electrical Service in Boca Raton',
-      'Facing storm damage, a ripped weatherhead, or water in your electrical panel? Call Young Electric Inc at **+15614701433** for rapid [emergency electrical service in Boca Raton](/emergency-electrician-boca-raton-fl).'
+      'Facing storm damage, a ripped weatherhead, or water in your electrical panel? Call Young Electric Inc at **** for rapid [emergency electrical service in Boca Raton](/emergency-electrician-boca-raton-fl).'
     ]
   },
   // =========================================================================
@@ -589,7 +589,7 @@ export const blogPosts: BlogPost[] = [
       '## Permits & Florida Building Code Requirements',
       'In Boca Raton, Parkland, and Delray Beach, both standby transfer switches and portable generator interlock kits require a municipal electrical permit and inspection. Master electricians Young Electric Inc handle all load calculations, permitting, and testing.',
       '## Schedule Your Generator Consultation',
-      'Ready to prepare your home before the next storm? Call Young Electric Inc at **+15614701433** or visit our [Boca Raton generator installation page](/generator-installation-boca-raton-fl) for transparent estimates.'
+      'Ready to prepare your home before the next storm? Call Young Electric Inc at **** or visit our [Boca Raton generator installation page](/generator-installation-boca-raton-fl) for transparent estimates.'
     ]
   }
 ];

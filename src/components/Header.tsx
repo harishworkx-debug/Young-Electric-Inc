@@ -34,12 +34,12 @@ export default function Header() {
           <div className="container-page flex items-center justify-between">
             <p className="font-medium">Serving Boca Raton & South Florida Residential Homes</p>
             <a 
-              href={site.phoneRaw} 
+              href="/contact" 
               onClick={() => trackPhoneCall('header_top_bar')}
               className="flex items-center gap-1.5 font-semibold hover:text-accent-300 transition-colors"
             >
               <Phone className="h-3.5 w-3.5" />
-              {site.phone}
+              Contact Us
             </a>
           </div>
         </div>
@@ -161,7 +161,7 @@ export default function Header() {
 
             <div className="hidden lg:flex items-center gap-3">
               <a 
-                href={site.phoneRaw} 
+                href="/contact" 
                 onClick={() => trackPhoneCall('header_desktop')}
                 className="btn-call"
               >
@@ -278,12 +278,12 @@ export default function Header() {
                 Contact
               </Link>
               <a 
-                href={site.phoneRaw} 
+                href="/contact" 
                 onClick={() => trackPhoneCall('header_mobile_menu')}
                 className="btn-call w-full mt-2"
               >
                 <Phone className="h-4 w-4" />
-                Call {site.phone}
+                Request Service
               </a>
             </nav>
           </div>
@@ -293,13 +293,13 @@ export default function Header() {
       <div className="lg:hidden fixed bottom-0 inset-x-0 z-50 bg-primary-950/95 backdrop-blur-md border-t border-white/10 shadow-2xl p-2.5">
         <div className="grid grid-cols-2 gap-2 max-w-sm mx-auto">
           <a
-            href={site.phoneRaw}
+            href="/contact"
             onClick={() => trackPhoneCall('mobile_sticky_bottom_bar')}
-            aria-label={`Call Young Electric Inc at ${site.phone}`}
+            aria-label={`Call Young Electric Inc at $Contact Us`}
             className="btn-call text-xs sm:text-sm py-3 justify-center shadow-md font-bold"
           >
             <Phone className="h-4 w-4" fill="currentColor" />
-            Call {site.phone}
+            Request Service
           </a>
           <Link
             to="/contact"

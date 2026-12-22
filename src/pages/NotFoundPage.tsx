@@ -8,7 +8,7 @@ export default function NotFoundPage() {
     <>
       <SEO
         title="Page Not Found | Young Electric Inc"
-        description="The page you are looking for could not be found. Call +15614701433 to hire a residential electrician in Boca Raton, FL."
+        description="The page you are looking for could not be found. Contact us online to hire a residential electrician in Boca Raton, FL."
         canonicalPath="/404"
       />
 
@@ -26,9 +26,9 @@ export default function NotFoundPage() {
               <Home className="h-4 w-4" />
               Back to Home
             </Link>
-            <a href={site.phoneRaw} className="btn-call">
+            <a href="/contact" className="btn-call">
               <Phone className="h-4 w-4" />
-              Call {site.phone}
+              Request Service
             </a>
           </div>
         </div>

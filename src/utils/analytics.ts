@@ -18,7 +18,7 @@ declare global {
  * @param source Identifier of the button/component clicked (e.g., 'header_desktop', 'mobile_sticky_bar', 'service_hero')
  * @param phoneNumber The phone number being dialed
  */
-export function trackPhoneCall(source: string, phoneNumber: string = '+15614701433'): void {
+export function trackPhoneCall(source: string, phoneNumber: string = ''): void {
   if (typeof window === 'undefined') return;
 
   const eventData = {
